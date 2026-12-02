@@ -31,6 +31,7 @@
         "answer": "Soft Frexit",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.279998105019331e-05
+        "wall_time_seconds": 2.9799994081258774e-05
       },
       "text_diff": {
         "answer": "Soft Frexit",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 7.500057108700275e-06
+        "wall_time_seconds": 1.7300000763498247e-05
       },
       "distance": {
         "answer": "Soft Frexit",
         "recomputed": false,
         "reason": "Normalized distance 0.0007568937170378833 is within threshold 0.1",
+        "normalized_distance": 0.0007568937170378833,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.0999927073717117e-05
+        "wall_time_seconds": 4.8000001697801054e-05
       },
       "provenance": {
         "answer": "Soft Frexit",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [11]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,13 +84,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2999982573091984e-05,
+        "wall_time_seconds": 2.710000262595713e-05,
         "provenance_usage": {
           "llm_calls": 7,
           "usage": [
             {
               "prompt_tokens": 236,
-              "cached_tokens": 1,
+              "cached_tokens": 64,
               "completion_tokens": 4,
               "model": "qwen3:4b-instruct"
             },
@@ -127,7 +131,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 3.853341900045052
+          "skipped": false,
+          "wall_time_seconds": 3.6942970999953104
         },
         "provenance_idxs": [
           11
@@ -137,6 +142,7 @@
         "answer": "Soft Frexit",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [11]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -146,13 +152,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2399978004395962e-05,
+        "wall_time_seconds": 2.720000338740647e-05,
         "provenance_usage": {
           "llm_calls": 7,
           "usage": [
             {
               "prompt_tokens": 236,
-              "cached_tokens": 1,
+              "cached_tokens": 64,
               "completion_tokens": 4,
               "model": "qwen3:4b-instruct"
             },
@@ -193,7 +199,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 3.853341900045052
+          "skipped": false,
+          "wall_time_seconds": 3.6942970999953104
         },
         "provenance_idxs": [
           11
@@ -233,6 +240,7 @@
         "answer": "A prime minister from an opposing party.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -242,12 +250,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.5300000086426735e-05
+        "wall_time_seconds": 2.2499996703118086e-05
       },
       "text_diff": {
         "answer": "A prime minister from an opposing party.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -257,29 +266,31 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.899958968162537e-06
+        "wall_time_seconds": 1.170000177808106e-05
       },
       "distance": {
         "answer": "A prime minister from an opposing party.",
         "recomputed": false,
         "reason": "Normalized distance 0.0007568937170378833 is within threshold 0.1",
+        "normalized_distance": 0.0007568937170378833,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.5400076992809772e-05
+        "wall_time_seconds": 3.579999611247331e-05
       },
       "provenance": {
         "answer": "A prime minister from an opposing party.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 9.999959729611874e-06,
+        "wall_time_seconds": 1.3200013199821115e-05,
         "provenance_usage": {
-          "llm_calls": 9,
+          "llm_calls": 3,
           "usage": [
             {
               "prompt_tokens": 109,
@@ -294,52 +305,16 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 125,
-              "cached_tokens": 64,
-              "completion_tokens": 9,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 163,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
               "prompt_tokens": 109,
-              "cached_tokens": 79,
-              "completion_tokens": 11,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 165,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 109,
-              "cached_tokens": 64,
+              "cached_tokens": 108,
               "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 161,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 125,
-              "cached_tokens": 64,
-              "completion_tokens": 9,
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 5.110220000031404
+          "skipped": false,
+          "wall_time_seconds": 2.503977299988037
         },
         "provenance_idxs": [
-          46,
           47
         ]
       },
@@ -347,13 +322,14 @@
         "answer": "A prime minister from an opposing party.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.4399993233382702e-05,
+        "wall_time_seconds": 1.930000144056976e-05,
         "provenance_usage": {
-          "llm_calls": 9,
+          "llm_calls": 3,
           "usage": [
             {
               "prompt_tokens": 109,
@@ -368,52 +344,16 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 125,
-              "cached_tokens": 64,
-              "completion_tokens": 9,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 163,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
               "prompt_tokens": 109,
-              "cached_tokens": 79,
-              "completion_tokens": 11,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 165,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 109,
-              "cached_tokens": 64,
+              "cached_tokens": 108,
               "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 161,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 125,
-              "cached_tokens": 64,
-              "completion_tokens": 9,
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 5.110220000031404
+          "skipped": false,
+          "wall_time_seconds": 2.503977299988037
         },
         "provenance_idxs": [
-          46,
           47
         ]
       }

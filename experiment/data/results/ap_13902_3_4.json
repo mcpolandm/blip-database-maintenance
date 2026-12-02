@@ -31,6 +31,7 @@
         "answer": "Anita Hill",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4999997802078724e-05
+        "wall_time_seconds": 1.8999999156221747e-05
       },
       "text_diff": {
         "answer": "Anita Hill",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,27 +57,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 6.6999346017837524e-06
+        "wall_time_seconds": 8.300004992634058e-06
       },
       "distance": {
         "answer": "Anita Hill",
         "recomputed": false,
         "reason": "Normalized distance 0.07112097712499153 is within threshold 0.1",
+        "normalized_distance": 0.07112097712499153,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.5699962861835957e-05
+        "wall_time_seconds": 3.029999788850546e-05
       },
       "provenance": {
         "answer": "Anita Hill",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 8.00006091594696e-06,
+        "wall_time_seconds": 9.800001862458885e-06,
         "provenance_usage": {
           "llm_calls": 8,
           "usage": [
@@ -128,7 +132,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.4784837999613956
+          "skipped": false,
+          "wall_time_seconds": 2.3827072999993106
         },
         "provenance_idxs": [
           0
@@ -138,11 +143,12 @@
         "answer": "Anita Hill",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.4199991710484028e-05,
+        "wall_time_seconds": 1.5300000086426735e-05,
         "provenance_usage": {
           "llm_calls": 8,
           "usage": [
@@ -195,7 +201,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.4784837999613956
+          "skipped": false,
+          "wall_time_seconds": 2.3827072999993106
         },
         "provenance_idxs": [
           0

@@ -11,7 +11,7 @@
         "llm_calls": 1,
         "usage": {
           "prompt_tokens": 988,
-          "cached_tokens": 64,
+          "cached_tokens": 1,
           "completion_tokens": 9,
           "model": "qwen3:4b-instruct"
         }
@@ -31,6 +31,7 @@
         "answer": "Her brash-but-engaging attitude.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2399978004395962e-05
+        "wall_time_seconds": 2.1700005163438618e-05
       },
       "text_diff": {
         "answer": "Her brash-but-engaging attitude.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 7.999944500625134e-06
+        "wall_time_seconds": 8.400005754083395e-06
       },
       "distance": {
         "answer": "Her brash-but-engaging attitude.",
         "recomputed": false,
         "reason": "Normalized distance 0.0014518045678618078 is within threshold 0.1",
+        "normalized_distance": 0.0014518045678618078,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.2900057956576347e-05
+        "wall_time_seconds": 2.609999501146376e-05
       },
       "provenance": {
         "answer": "Her brash-but-engaging attitude.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [22]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,13 +84,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4099990949034691e-05,
+        "wall_time_seconds": 1.5999990864656866e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
             {
               "prompt_tokens": 139,
-              "cached_tokens": 64,
+              "cached_tokens": 1,
               "completion_tokens": 8,
               "model": "qwen3:4b-instruct"
             },
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.286416899994947
+          "skipped": false,
+          "wall_time_seconds": 2.0179043999960413
         },
         "provenance_idxs": [
           22
@@ -113,6 +118,7 @@
         "answer": "Her brash-but-engaging attitude.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [22]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -122,13 +128,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4599994756281376e-05,
+        "wall_time_seconds": 1.5099998563528061e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
             {
               "prompt_tokens": 139,
-              "cached_tokens": 64,
+              "cached_tokens": 1,
               "completion_tokens": 8,
               "model": "qwen3:4b-instruct"
             },
@@ -145,7 +151,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.286416899994947
+          "skipped": false,
+          "wall_time_seconds": 2.0179043999960413
         },
         "provenance_idxs": [
           22
@@ -185,6 +192,7 @@
         "answer": "1:30 into the fourth round.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -194,12 +202,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.8999987989664078e-05
+        "wall_time_seconds": 1.5199999324977398e-05
       },
       "text_diff": {
         "answer": "1:30 into the fourth round.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -209,27 +218,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4099990949034691e-05
+        "wall_time_seconds": 9.300012607127428e-06
       },
       "distance": {
         "answer": "1:30 into the fourth round.",
         "recomputed": false,
         "reason": "Normalized distance 0.0014518045678618078 is within threshold 0.1",
+        "normalized_distance": 0.0014518045678618078,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.730001091957092e-05
+        "wall_time_seconds": 2.7300004148855805e-05
       },
       "provenance": {
         "answer": "1:30 into the fourth round.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.5900004655122757e-05,
+        "wall_time_seconds": 9.700001101009548e-06,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -252,7 +263,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.377401400008239
+          "skipped": false,
+          "wall_time_seconds": 1.9592023999866797
         },
         "provenance_idxs": [
           2
@@ -262,11 +274,12 @@
         "answer": "1:30 into the fourth round.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.390002530068159e-05,
+        "wall_time_seconds": 1.440000778529793e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -289,7 +302,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.377401400008239
+          "skipped": false,
+          "wall_time_seconds": 1.9592023999866797
         },
         "provenance_idxs": [
           2

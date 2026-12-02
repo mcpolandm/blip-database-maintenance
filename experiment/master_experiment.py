@@ -57,9 +57,9 @@ def run_task(pair, task, strategy, ranker, llm):
         policy_results[policy] = result
 
     policy_results["provenance"]["provenance_usage"] = provenance_usage
-    policy_results["provenance"]["provenance_idxs"] = sorted(provenance)
+    policy_results["provenance"]["provenance_idxs"] = sorted(provenance) if provenance is not None else None
     policy_results["provenance_aware"]["provenance_usage"] = provenance_usage
-    policy_results["provenance_aware"]["provenance_idxs"] = sorted(provenance)
+    policy_results["provenance_aware"]["provenance_idxs"] = sorted(provenance) if provenance is not None else None
 
     return {
         "pair_id": pair["pair_id"],
@@ -96,8 +96,6 @@ def master():
                 raise ValueError(f"Pair {pair['pair_id']} has no tasks.")
         
         for task in tasks:
-            if task["type"] == "boolean_reasoning":
-                continue
             task_result = run_task(pair, task, strategy, ranker, llm)
             results[task["task_id"]] = task_result
 

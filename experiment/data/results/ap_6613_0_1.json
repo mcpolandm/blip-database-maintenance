@@ -31,6 +31,7 @@
         "answer": "One dose per week.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.050003968179226e-05
+        "wall_time_seconds": 2.8800001018680632e-05
       },
       "text_diff": {
         "answer": "One dose per week.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.109996810555458e-05
+        "wall_time_seconds": 1.960000372491777e-05
       },
       "distance": {
         "answer": "One dose per week.",
         "recomputed": false,
         "reason": "Normalized distance 0.00124835144128553 is within threshold 0.1",
+        "normalized_distance": 0.00124835144128553,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.270001616328955e-05
+        "wall_time_seconds": 4.539999645203352e-05
       },
       "provenance": {
         "answer": "One dose per week.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [29]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.859990879893303e-05,
+        "wall_time_seconds": 2.5900008040480316e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.1787031999556348
+          "skipped": false,
+          "wall_time_seconds": 2.1353106000024127
         },
         "provenance_idxs": [
           29
@@ -113,6 +118,7 @@
         "answer": "One dose per week.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [29]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -122,7 +128,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.7300015315413475e-05,
+        "wall_time_seconds": 2.5200002710334957e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -145,7 +151,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.1787031999556348
+          "skipped": false,
+          "wall_time_seconds": 2.1353106000024127
         },
         "provenance_idxs": [
           29
@@ -185,6 +192,7 @@
         "answer": "One in five (20%).",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -194,12 +202,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.759997732937336e-05
+        "wall_time_seconds": 2.649999805726111e-05
       },
       "text_diff": {
         "answer": "One in five (20%).",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -209,27 +218,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.5600002370774746e-05
+        "wall_time_seconds": 1.5400000847876072e-05
       },
       "distance": {
         "answer": "One in five (20%).",
         "recomputed": false,
         "reason": "Normalized distance 0.00124835144128553 is within threshold 0.1",
+        "normalized_distance": 0.00124835144128553,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.980002995580435e-05
+        "wall_time_seconds": 4.4899992644786835e-05
       },
       "provenance": {
         "answer": "One in five (20%).",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.6600009985268116e-05,
+        "wall_time_seconds": 1.649999467190355e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -252,7 +263,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.9656060000415891
+          "skipped": false,
+          "wall_time_seconds": 1.9204900999902748
         },
         "provenance_idxs": [
           8
@@ -262,11 +274,12 @@
         "answer": "One in five (20%).",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.350006252527237e-05,
+        "wall_time_seconds": 2.340000355616212e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -289,7 +302,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.9656060000415891
+          "skipped": false,
+          "wall_time_seconds": 1.9204900999902748
         },
         "provenance_idxs": [
           8

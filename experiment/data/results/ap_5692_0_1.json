@@ -31,6 +31,7 @@
         "answer": "Kimilsungia flower show",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.0799925550818443e-05
+        "wall_time_seconds": 3.4900003811344504e-05
       },
       "text_diff": {
         "answer": "Kimilsungia flower show",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,12 +57,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.600073099136353e-06
+        "wall_time_seconds": 1.0700008715502918e-05
       },
       "distance": {
         "answer": "Kimilsungia flower show",
         "recomputed": true,
         "reason": "Normalized distance 0.1681596370124103 exceeds threshold 0.1",
+        "normalized_distance": 0.1681596370124103,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -70,17 +73,18 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 5.440006498247385e-05
+        "wall_time_seconds": 3.840000135824084e-05
       },
       "provenance": {
         "answer": "Kimilsungia flower show",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.0399922505021095e-05,
+        "wall_time_seconds": 1.960000372491777e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.6144797999877483
+          "skipped": false,
+          "wall_time_seconds": 1.6547851999930572
         },
         "provenance_idxs": [
           6
@@ -113,11 +118,12 @@
         "answer": "Kimilsungia flower show",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.23000131174922e-05,
+        "wall_time_seconds": 2.1200001356191933e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -140,7 +146,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.6144797999877483
+          "skipped": false,
+          "wall_time_seconds": 1.6547851999930572
         },
         "provenance_idxs": [
           6
@@ -180,6 +187,7 @@
         "answer": "Yes",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -189,12 +197,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.8300022929906845e-05
+        "wall_time_seconds": 2.0499996026046574e-05
       },
       "text_diff": {
         "answer": "Yes",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -204,12 +213,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.499955922365189e-06
+        "wall_time_seconds": 9.800001862458885e-06
       },
       "distance": {
         "answer": "Yes",
         "recomputed": true,
         "reason": "Normalized distance 0.1681596370124103 exceeds threshold 0.1",
+        "normalized_distance": 0.1681596370124103,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -219,12 +229,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.0800001695752144e-05
+        "wall_time_seconds": 3.399999695830047e-05
       },
       "provenance": {
         "answer": "Yes",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [15]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -234,7 +245,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.9300030544400215e-05,
+        "wall_time_seconds": 2.0199993741698563e-05,
         "provenance_usage": {
           "llm_calls": 13,
           "usage": [
@@ -317,7 +328,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 5.076547899981961
+          "skipped": false,
+          "wall_time_seconds": 5.1237269999983255
         },
         "provenance_idxs": [
           13,
@@ -327,7 +339,8 @@
       "provenance_aware": {
         "answer": "Yes",
         "recomputed": true,
-        "reason": "Old answer was not found; document contains changes",
+        "reason": "Old answer was negative or not found; document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -337,7 +350,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.220001235604286e-05,
+        "wall_time_seconds": 3.0399998649954796e-05,
         "provenance_usage": {
           "llm_calls": 13,
           "usage": [
@@ -420,7 +433,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 5.076547899981961
+          "skipped": false,
+          "wall_time_seconds": 5.1237269999983255
         },
         "provenance_idxs": [
           13,

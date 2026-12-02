@@ -31,6 +31,7 @@
         "answer": "The Walled Off Hotel",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.3899989426136017e-05
+        "wall_time_seconds": 1.8000006093643606e-05
       },
       "text_diff": {
         "answer": "The Walled Off Hotel",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 5.199923180043697e-06
+        "wall_time_seconds": 1.759998849593103e-05
       },
       "distance": {
         "answer": "The Walled Off Hotel",
         "recomputed": false,
         "reason": "Normalized distance 0.0014608123721701134 is within threshold 0.1",
+        "normalized_distance": 0.0014608123721701134,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.629996743053198e-05
+        "wall_time_seconds": 3.3499993151053786e-05
       },
       "provenance": {
         "answer": "The Walled Off Hotel",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4299992471933365e-05,
+        "wall_time_seconds": 2.6000008801929653e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.7492539000231773
+          "skipped": false,
+          "wall_time_seconds": 1.5531385999929626
         },
         "provenance_idxs": [
           0
@@ -113,6 +118,7 @@
         "answer": "The Walled Off Hotel",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -122,7 +128,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4099990949034691e-05,
+        "wall_time_seconds": 1.7099999240599573e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -145,7 +151,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.7492539000231773
+          "skipped": false,
+          "wall_time_seconds": 1.5531385999929626
         },
         "provenance_idxs": [
           0
@@ -185,6 +192,7 @@
         "answer": "$1.8 million",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -194,12 +202,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2800097465515137e-05
+        "wall_time_seconds": 1.5700003132224083e-05
       },
       "text_diff": {
         "answer": "$1.8 million",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -209,27 +218,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 5.00003807246685e-06
+        "wall_time_seconds": 7.800001185387373e-06
       },
       "distance": {
         "answer": "$1.8 million",
         "recomputed": false,
         "reason": "Normalized distance 0.0014608123721701134 is within threshold 0.1",
+        "normalized_distance": 0.0014608123721701134,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.7099973522126675e-05
+        "wall_time_seconds": 2.849999873433262e-05
       },
       "provenance": {
         "answer": "$1.8 million",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 7.500057108700275e-06,
+        "wall_time_seconds": 8.500006515532732e-06,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -252,7 +263,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.5314906999701634
+          "skipped": false,
+          "wall_time_seconds": 1.5159370000037597
         },
         "provenance_idxs": [
           17
@@ -262,11 +274,12 @@
         "answer": "$1.8 million",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.3199984095990658e-05,
+        "wall_time_seconds": 1.7700003809295595e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -289,7 +302,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.5314906999701634
+          "skipped": false,
+          "wall_time_seconds": 1.5159370000037597
         },
         "provenance_idxs": [
           17

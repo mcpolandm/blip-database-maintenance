@@ -31,6 +31,7 @@
         "answer": "Fall short of projections.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.3600103557109833e-05
+        "wall_time_seconds": 2.0100007532164454e-05
       },
       "text_diff": {
         "answer": "Fall short of projections.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 6.700051017105579e-06
+        "wall_time_seconds": 9.399998816661537e-06
       },
       "distance": {
         "answer": "Fall shy of predictions.",
         "recomputed": false,
         "reason": "Normalized distance 0.006243467391990766 is within threshold 0.1",
+        "normalized_distance": 0.006243467391990766,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.4399952962994576e-05
+        "wall_time_seconds": 3.369999467395246e-05
       },
       "provenance": {
         "answer": "Fall short of projections.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [14]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.5700003132224083e-05,
+        "wall_time_seconds": 2.1400002879090607e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.578903300105594
+          "skipped": false,
+          "wall_time_seconds": 1.5240322000026936
         },
         "provenance_idxs": [
           14
@@ -113,6 +118,7 @@
         "answer": "Fall short of projections.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [14]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -122,7 +128,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.550000160932541e-05,
+        "wall_time_seconds": 1.9799990695901215e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -145,7 +151,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.578903300105594
+          "skipped": false,
+          "wall_time_seconds": 1.5240322000026936
         },
         "provenance_idxs": [
           14
@@ -165,7 +172,7 @@
         "llm_calls": 1,
         "usage": {
           "prompt_tokens": 519,
-          "cached_tokens": 64,
+          "cached_tokens": 461,
           "completion_tokens": 5,
           "model": "qwen3:4b-instruct"
         }
@@ -185,6 +192,7 @@
         "answer": "June 9.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -194,12 +202,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.8900027498602867e-05
+        "wall_time_seconds": 2.3600005079060793e-05
       },
       "text_diff": {
         "answer": "June 9.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -209,33 +218,35 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 6.800051778554916e-06
+        "wall_time_seconds": 1.0899995686486363e-05
       },
       "distance": {
         "answer": "June 9.",
         "recomputed": false,
         "reason": "Normalized distance 0.006243467391990766 is within threshold 0.1",
+        "normalized_distance": 0.006243467391990766,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.9999995604157448e-05
+        "wall_time_seconds": 4.1799998143687844e-05
       },
       "provenance": {
         "answer": "June 9.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 8.79995059221983e-06,
+        "wall_time_seconds": 1.309999788645655e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
             {
               "prompt_tokens": 129,
-              "cached_tokens": 1,
+              "cached_tokens": 64,
               "completion_tokens": 4,
               "model": "qwen3:4b-instruct"
             },
@@ -252,7 +263,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.3983004000037909
+          "skipped": false,
+          "wall_time_seconds": 1.2823561999975936
         },
         "provenance_idxs": [
           3
@@ -262,17 +274,18 @@
         "answer": "June 9.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.5400000847876072e-05,
+        "wall_time_seconds": 2.239999594166875e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
             {
               "prompt_tokens": 129,
-              "cached_tokens": 1,
+              "cached_tokens": 64,
               "completion_tokens": 4,
               "model": "qwen3:4b-instruct"
             },
@@ -289,7 +302,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.3983004000037909
+          "skipped": false,
+          "wall_time_seconds": 1.2823561999975936
         },
         "provenance_idxs": [
           3

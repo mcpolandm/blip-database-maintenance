@@ -31,6 +31,7 @@
         "answer": "Fewer than 45 percent.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.6799971237778664e-05
+        "wall_time_seconds": 4.2400002712383866e-05
       },
       "text_diff": {
         "answer": "Fewer than 45 percent.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,27 +57,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.1399970389902592e-05
+        "wall_time_seconds": 9.400013368576765e-06
       },
       "distance": {
         "answer": "Fewer than 45 percent.",
         "recomputed": false,
         "reason": "Normalized distance 0.001716047901335403 is within threshold 0.1",
+        "normalized_distance": 0.001716047901335403,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.7200010158121586e-05
+        "wall_time_seconds": 5.019998934585601e-05
       },
       "provenance": {
         "answer": "Fewer than 45 percent.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.5199999324977398e-05,
+        "wall_time_seconds": 1.6399993910454214e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -98,7 +102,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.2344598000636324
+          "skipped": false,
+          "wall_time_seconds": 2.1368186000036076
         },
         "provenance_idxs": [
           23
@@ -108,11 +113,12 @@
         "answer": "Fewer than 45 percent.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.3400061763823032e-05,
+        "wall_time_seconds": 1.4999997802078724e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -135,7 +141,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.2344598000636324
+          "skipped": false,
+          "wall_time_seconds": 2.1368186000036076
         },
         "provenance_idxs": [
           23

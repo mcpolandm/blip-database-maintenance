@@ -31,6 +31,7 @@
         "answer": "June 8",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2299977242946625e-05
+        "wall_time_seconds": 1.720000000204891e-05
       },
       "text_diff": {
         "answer": "June 8",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 5.799927748739719e-06
+        "wall_time_seconds": 9.300012607127428e-06
       },
       "distance": {
         "answer": "June 8",
         "recomputed": false,
         "reason": "Normalized distance 0.004610824378677432 is within threshold 0.1",
+        "normalized_distance": 0.004610824378677432,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.080004196614027e-05
+        "wall_time_seconds": 2.849999873433262e-05
       },
       "provenance": {
         "answer": "June 8",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2499978765845299e-05,
+        "wall_time_seconds": 1.649999467190355e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.5345763999503106
+          "skipped": false,
+          "wall_time_seconds": 1.4993810000014491
         },
         "provenance_idxs": [
           0
@@ -113,6 +118,7 @@
         "answer": "June 8",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -122,7 +128,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.1999974958598614e-05,
+        "wall_time_seconds": 1.720000000204891e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -145,7 +151,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.5345763999503106
+          "skipped": false,
+          "wall_time_seconds": 1.4993810000014491
         },
         "provenance_idxs": [
           0
@@ -165,7 +172,7 @@
         "llm_calls": 1,
         "usage": {
           "prompt_tokens": 783,
-          "cached_tokens": 148,
+          "cached_tokens": 759,
           "completion_tokens": 4,
           "model": "qwen3:4b-instruct"
         }
@@ -185,6 +192,7 @@
         "answer": "Margaret Thatcher",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -194,12 +202,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.9300030544400215e-05
+        "wall_time_seconds": 2.0799998310394585e-05
       },
       "text_diff": {
         "answer": "Margaret Thatcher",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -209,27 +218,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.499955922365189e-06
+        "wall_time_seconds": 1.1299998732283711e-05
       },
       "distance": {
         "answer": "Margaret Thatcher",
         "recomputed": false,
         "reason": "Normalized distance 0.004610824378677432 is within threshold 0.1",
+        "normalized_distance": 0.004610824378677432,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.0800001695752144e-05
+        "wall_time_seconds": 3.500000457279384e-05
       },
       "provenance": {
         "answer": "Margaret Thatcher",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 9.899958968162537e-06,
+        "wall_time_seconds": 1.0899995686486363e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -252,7 +263,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.5246783000184223
+          "skipped": false,
+          "wall_time_seconds": 1.4948502999905031
         },
         "provenance_idxs": [
           17
@@ -262,11 +274,12 @@
         "answer": "Margaret Thatcher",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.7200014553964138e-05,
+        "wall_time_seconds": 1.7499987734481692e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -289,7 +302,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.5246783000184223
+          "skipped": false,
+          "wall_time_seconds": 1.4948502999905031
         },
         "provenance_idxs": [
           17

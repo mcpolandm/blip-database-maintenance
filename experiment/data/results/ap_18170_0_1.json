@@ -31,6 +31,7 @@
         "answer": "May 2016",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.3399985618889332e-05
+        "wall_time_seconds": 1.819999306462705e-05
       },
       "text_diff": {
         "answer": "May 2016",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,12 +57,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 6.800051778554916e-06
+        "wall_time_seconds": 9.60000033956021e-06
       },
       "distance": {
         "answer": "May 2016",
         "recomputed": true,
         "reason": "Normalized distance 0.11237824509002255 exceeds threshold 0.1",
+        "normalized_distance": 0.11237824509002255,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -70,17 +73,18 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.259989898651838e-05
+        "wall_time_seconds": 3.229999856557697e-05
       },
       "provenance": {
         "answer": "May 2016",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 8.300063200294971e-06,
+        "wall_time_seconds": 1.1399999493733048e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.6727634000126272
+          "skipped": false,
+          "wall_time_seconds": 1.6671688000060385
         },
         "provenance_idxs": [
           15
@@ -113,11 +118,12 @@
         "answer": "May 2016",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.279998105019331e-05,
+        "wall_time_seconds": 1.7400001524947584e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -140,7 +146,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.6727634000126272
+          "skipped": false,
+          "wall_time_seconds": 1.6671688000060385
         },
         "provenance_idxs": [
           15
@@ -153,7 +160,7 @@
     "task_id": "bool_001",
     "task": "Is Marian Tone the attorney who filed the lawsuit mentioned in the statement? Answer Yes or No.",
     "task_type": "boolean",
-    "old_answer": "Yes.",
+    "old_answer": "Yes",
     "true_new_answer": "Yes.",
     "shared_cost": {
       "old_task": {
@@ -161,7 +168,7 @@
         "usage": {
           "prompt_tokens": 637,
           "cached_tokens": 611,
-          "completion_tokens": 3,
+          "completion_tokens": 2,
           "model": "qwen3:4b-instruct"
         }
       },
@@ -180,6 +187,7 @@
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -189,12 +197,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.1999934688210487e-05
+        "wall_time_seconds": 2.0199993741698563e-05
       },
       "text_diff": {
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -204,12 +213,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.0199961252510548e-05
+        "wall_time_seconds": 6.799993570894003e-06
       },
       "distance": {
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Normalized distance 0.11237824509002255 exceeds threshold 0.1",
+        "normalized_distance": 0.11237824509002255,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -219,12 +229,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.850006032735109e-05
+        "wall_time_seconds": 2.3300002794712782e-05
       },
       "provenance": {
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [8]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -234,7 +245,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.9100105166435242e-05,
+        "wall_time_seconds": 1.440000778529793e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -257,7 +268,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.1580799999646842
+          "skipped": false,
+          "wall_time_seconds": 1.147105999989435
         },
         "provenance_idxs": [
           8
@@ -267,6 +279,7 @@
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [8]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -276,7 +289,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.830005880445242e-05,
+        "wall_time_seconds": 2.4900000425986946e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -299,7 +312,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.1580799999646842
+          "skipped": false,
+          "wall_time_seconds": 1.147105999989435
         },
         "provenance_idxs": [
           8

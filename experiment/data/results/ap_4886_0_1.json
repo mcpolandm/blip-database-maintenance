@@ -31,6 +31,7 @@
         "answer": "The theater closed and was replaced by a multiplex.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.1499930880963802e-05
+        "wall_time_seconds": 2.0400009816512465e-05
       },
       "text_diff": {
         "answer": "The theater closed and was replaced by a multiplex.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,27 +57,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.699957445263863e-06
+        "wall_time_seconds": 8.799994247965515e-06
       },
       "distance": {
         "answer": "The theater closed and was replaced by a multiplex.",
         "recomputed": false,
         "reason": "Normalized distance 0.006917564414254229 is within threshold 0.1",
+        "normalized_distance": 0.006917564414254229,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.370002377778292e-05
+        "wall_time_seconds": 3.029999788850546e-05
       },
       "provenance": {
         "answer": "The theater closed and was replaced by a multiplex.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.079996582120657e-05,
+        "wall_time_seconds": 1.0199990356341004e-05,
         "provenance_usage": {
           "llm_calls": 24,
           "usage": [
@@ -224,7 +228,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 9.369500700035132
+          "skipped": false,
+          "wall_time_seconds": 8.859073700004956
         },
         "provenance_idxs": [
           1,
@@ -235,11 +240,12 @@
         "answer": "The theater closed and was replaced by a multiplex.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.7300015315413475e-05,
+        "wall_time_seconds": 1.619999238755554e-05,
         "provenance_usage": {
           "llm_calls": 24,
           "usage": [
@@ -388,7 +394,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 9.369500700035132
+          "skipped": false,
+          "wall_time_seconds": 8.859073700004956
         },
         "provenance_idxs": [
           1,
@@ -429,6 +436,7 @@
         "answer": "Since 1979.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -438,12 +446,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.1699932403862476e-05
+        "wall_time_seconds": 2.030000905506313e-05
       },
       "text_diff": {
         "answer": "Since 1979.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -453,27 +462,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.399955160915852e-06
+        "wall_time_seconds": 9.900002623908222e-06
       },
       "distance": {
         "answer": "Since 1979.",
         "recomputed": false,
         "reason": "Normalized distance 0.006917564414254229 is within threshold 0.1",
+        "normalized_distance": 0.006917564414254229,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.4800032153725624e-05
+        "wall_time_seconds": 3.5899996873922646e-05
       },
       "provenance": {
         "answer": "Since 1979.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.0899966582655907e-05,
+        "wall_time_seconds": 1.1600001016631722e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -496,7 +507,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.7631011999910697
+          "skipped": false,
+          "wall_time_seconds": 1.6491359999927226
         },
         "provenance_idxs": [
           3
@@ -506,11 +518,12 @@
         "answer": "Since 1979.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.850002445280552e-05,
+        "wall_time_seconds": 1.960000372491777e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -533,7 +546,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.7631011999910697
+          "skipped": false,
+          "wall_time_seconds": 1.6491359999927226
         },
         "provenance_idxs": [
           3

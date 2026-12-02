@@ -31,6 +31,7 @@
         "answer": "320 kilometers",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.430002834647894e-05
+        "wall_time_seconds": 2.0499996026046574e-05
       },
       "text_diff": {
         "answer": "320 kilometers",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.1599971912801266e-05
+        "wall_time_seconds": 9.700001101009548e-06
       },
       "distance": {
         "answer": "322 kilometers",
         "recomputed": false,
         "reason": "Normalized distance 0.001321963667951415 is within threshold 0.1",
+        "normalized_distance": 0.001321963667951415,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.139996599406004e-05
+        "wall_time_seconds": 3.850000211969018e-05
       },
       "provenance": {
         "answer": "320 kilometers",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [2]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.080004196614027e-05,
+        "wall_time_seconds": 1.930000144056976e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.9337397000053898
+          "skipped": false,
+          "wall_time_seconds": 1.8159293000062462
         },
         "provenance_idxs": [
           2
@@ -113,6 +118,7 @@
         "answer": "320 kilometers",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [2]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -122,7 +128,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.010003663599491e-05,
+        "wall_time_seconds": 2.230000973213464e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -145,7 +151,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.9337397000053898
+          "skipped": false,
+          "wall_time_seconds": 1.8159293000062462
         },
         "provenance_idxs": [
           2

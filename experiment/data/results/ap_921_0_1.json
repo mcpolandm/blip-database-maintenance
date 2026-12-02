@@ -31,6 +31,7 @@
         "answer": "650,000 refugees.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.8399983420968056e-05
+        "wall_time_seconds": 2.8299997211433947e-05
       },
       "text_diff": {
         "answer": "650,000 refugees.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,27 +57,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.5199999324977398e-05
+        "wall_time_seconds": 1.5300000086426735e-05
       },
       "distance": {
         "answer": "650,000 refugees.",
         "recomputed": false,
         "reason": "Normalized distance 0.0023405453877466324 is within threshold 0.1",
+        "normalized_distance": 0.0023405453877466324,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.7499936297535896e-05
+        "wall_time_seconds": 4.8999994760379195e-05
       },
       "provenance": {
         "answer": "650,000 refugees.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.610000617802143e-05,
+        "wall_time_seconds": 1.6999998479150236e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -94,11 +98,12 @@
             {
               "prompt_tokens": 130,
               "cached_tokens": 129,
-              "completion_tokens": 9,
+              "completion_tokens": 13,
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.265741000068374
+          "skipped": false,
+          "wall_time_seconds": 2.4965797000040766
         },
         "provenance_idxs": [
           30
@@ -108,11 +113,12 @@
         "answer": "650,000 refugees.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.119992859661579e-05,
+        "wall_time_seconds": 2.7000001864507794e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -131,11 +137,12 @@
             {
               "prompt_tokens": 130,
               "cached_tokens": 129,
-              "completion_tokens": 9,
+              "completion_tokens": 13,
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.265741000068374
+          "skipped": false,
+          "wall_time_seconds": 2.4965797000040766
         },
         "provenance_idxs": [
           30

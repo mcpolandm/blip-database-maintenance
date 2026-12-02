@@ -31,6 +31,7 @@
         "answer": "Psychiatrist",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4199991710484028e-05
+        "wall_time_seconds": 1.850000990089029e-05
       },
       "text_diff": {
         "answer": "Psychiatrist",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 6.200047209858894e-06
+        "wall_time_seconds": 8.799994247965515e-06
       },
       "distance": {
         "answer": "Psychiatrist",
         "recomputed": false,
         "reason": "Normalized distance 0.009893852250423284 is within threshold 0.1",
+        "normalized_distance": 0.009893852250423284,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.2500054910779e-05
+        "wall_time_seconds": 4.2100000428035855e-05
       },
       "provenance": {
         "answer": "Psychiatrist",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2500095181167126e-05,
+        "wall_time_seconds": 1.7700003809295595e-05,
         "provenance_usage": {
           "llm_calls": 7,
           "usage": [
@@ -127,7 +131,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.602920199977234
+          "skipped": false,
+          "wall_time_seconds": 2.5375131000037072
         },
         "provenance_idxs": [
           0
@@ -137,6 +142,7 @@
         "answer": "Psychiatrist",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -146,7 +152,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4099990949034691e-05,
+        "wall_time_seconds": 1.8400009139440954e-05,
         "provenance_usage": {
           "llm_calls": 7,
           "usage": [
@@ -193,7 +199,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.602920199977234
+          "skipped": false,
+          "wall_time_seconds": 2.5375131000037072
         },
         "provenance_idxs": [
           0
@@ -213,7 +220,7 @@
         "llm_calls": 1,
         "usage": {
           "prompt_tokens": 749,
-          "cached_tokens": 124,
+          "cached_tokens": 726,
           "completion_tokens": 7,
           "model": "qwen3:4b-instruct"
         }
@@ -233,6 +240,7 @@
         "answer": "December 2015",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -242,12 +250,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.010003663599491e-05
+        "wall_time_seconds": 1.8699996871873736e-05
       },
       "text_diff": {
         "answer": "December 2015",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -257,33 +266,35 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.5099998563528061e-05
+        "wall_time_seconds": 8.600007276982069e-06
       },
       "distance": {
         "answer": "December 2015",
         "recomputed": false,
         "reason": "Normalized distance 0.009893852250423284 is within threshold 0.1",
+        "normalized_distance": 0.009893852250423284,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.2400013878941536e-05
+        "wall_time_seconds": 3.1100003980100155e-05
       },
       "provenance": {
         "answer": "December 2015",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.009996049106121e-05,
+        "wall_time_seconds": 9.700001101009548e-06,
         "provenance_usage": {
           "llm_calls": 20,
           "usage": [
             {
               "prompt_tokens": 114,
-              "cached_tokens": 1,
+              "cached_tokens": 64,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -402,7 +413,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 6.097347700037062
+          "skipped": false,
+          "wall_time_seconds": 5.879084000000148
         },
         "provenance_idxs": [
           8,
@@ -413,17 +425,18 @@
         "answer": "December 2015",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.7600017599761486e-05,
+        "wall_time_seconds": 1.6300007700920105e-05,
         "provenance_usage": {
           "llm_calls": 20,
           "usage": [
             {
               "prompt_tokens": 114,
-              "cached_tokens": 1,
+              "cached_tokens": 64,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -542,7 +555,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 6.097347700037062
+          "skipped": false,
+          "wall_time_seconds": 5.879084000000148
         },
         "provenance_idxs": [
           8,

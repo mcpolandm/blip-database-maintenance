@@ -31,6 +31,7 @@
         "answer": "Critically endangered",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.0400038920342922e-05
+        "wall_time_seconds": 2.0899999071843922e-05
       },
       "text_diff": {
         "answer": "Critically endangered",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.699957445263863e-06
+        "wall_time_seconds": 9.800001862458885e-06
       },
       "distance": {
         "answer": "Endangered",
         "recomputed": false,
         "reason": "Normalized distance 0.0033169240568864744 is within threshold 0.1",
+        "normalized_distance": 0.0033169240568864744,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.67000063508749e-05
+        "wall_time_seconds": 3.500000457279384e-05
       },
       "provenance": {
         "answer": "Critically endangered",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [1]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.880002673715353e-05,
+        "wall_time_seconds": 1.819999306462705e-05,
         "provenance_usage": {
           "llm_calls": 42,
           "usage": [
@@ -337,7 +341,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 11.390393599984236
+          "skipped": false,
+          "wall_time_seconds": 10.991980999999214
         },
         "provenance_idxs": [
           0,
@@ -351,6 +356,7 @@
         "answer": "Critically endangered",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [1]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -360,7 +366,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.8099904991686344e-05,
+        "wall_time_seconds": 1.790000533219427e-05,
         "provenance_usage": {
           "llm_calls": 42,
           "usage": [
@@ -617,7 +623,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 11.390393599984236
+          "skipped": false,
+          "wall_time_seconds": 10.991980999999214
         },
         "provenance_idxs": [
           0,

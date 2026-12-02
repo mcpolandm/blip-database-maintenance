@@ -31,6 +31,7 @@
         "answer": "An executive order targeting Obamacare.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4299992471933365e-05
+        "wall_time_seconds": 1.720000000204891e-05
       },
       "text_diff": {
         "answer": "An executive order targeting Obamacare.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 7.899943739175797e-06
+        "wall_time_seconds": 6.600006599910557e-06
       },
       "distance": {
         "answer": "An executive order targeting Obamacare.",
         "recomputed": false,
         "reason": "Normalized distance 0.00490633683136743 is within threshold 0.1",
+        "normalized_distance": 0.00490633683136743,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.619996666908264e-05
+        "wall_time_seconds": 2.9100003303028643e-05
       },
       "provenance": {
         "answer": "An executive order targeting Obamacare.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,66 +84,18 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.6200006939470768e-05,
+        "wall_time_seconds": 1.650000922381878e-05,
         "provenance_usage": {
           "llm_calls": 15,
           "usage": [
             {
               "prompt_tokens": 216,
               "cached_tokens": 189,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 159,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 197,
-              "cached_tokens": 170,
               "completion_tokens": 5,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 158,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 154,
-              "cached_tokens": 127,
-              "completion_tokens": 3,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 156,
-              "cached_tokens": 113,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 180,
-              "cached_tokens": 111,
-              "completion_tokens": 6,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 158,
-              "cached_tokens": 113,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 133,
-              "cached_tokens": 64,
-              "completion_tokens": 11,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 163,
+              "prompt_tokens": 157,
               "cached_tokens": 111,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
@@ -157,8 +113,56 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 133,
-              "cached_tokens": 132,
+              "prompt_tokens": 207,
+              "cached_tokens": 110,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 248,
+              "cached_tokens": 111,
+              "completion_tokens": 7,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 151,
+              "completion_tokens": 10,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 162,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 207,
+              "cached_tokens": 111,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 201,
+              "cached_tokens": 64,
               "completion_tokens": 11,
               "model": "qwen3:4b-instruct"
             },
@@ -169,23 +173,26 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 180,
-              "cached_tokens": 110,
-              "completion_tokens": 6,
+              "prompt_tokens": 248,
+              "cached_tokens": 111,
+              "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 6.155986900092103
+          "skipped": false,
+          "wall_time_seconds": 5.6411150000058115
         },
         "provenance_idxs": [
           0,
-          2
+          5,
+          13
         ]
       },
       "provenance_aware": {
         "answer": "An executive order targeting Obamacare.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -195,66 +202,18 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.6700010746717453e-05,
+        "wall_time_seconds": 1.8000006093643606e-05,
         "provenance_usage": {
           "llm_calls": 15,
           "usage": [
             {
               "prompt_tokens": 216,
               "cached_tokens": 189,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 159,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 197,
-              "cached_tokens": 170,
               "completion_tokens": 5,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 158,
-              "cached_tokens": 111,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 154,
-              "cached_tokens": 127,
-              "completion_tokens": 3,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 156,
-              "cached_tokens": 113,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 180,
-              "cached_tokens": 111,
-              "completion_tokens": 6,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 158,
-              "cached_tokens": 113,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 133,
-              "cached_tokens": 64,
-              "completion_tokens": 11,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 163,
+              "prompt_tokens": 157,
               "cached_tokens": 111,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
@@ -272,8 +231,56 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 133,
-              "cached_tokens": 132,
+              "prompt_tokens": 207,
+              "cached_tokens": 110,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 248,
+              "cached_tokens": 111,
+              "completion_tokens": 7,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 151,
+              "completion_tokens": 10,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 162,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 207,
+              "cached_tokens": 111,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 201,
+              "cached_tokens": 64,
               "completion_tokens": 11,
               "model": "qwen3:4b-instruct"
             },
@@ -284,17 +291,19 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 180,
-              "cached_tokens": 110,
-              "completion_tokens": 6,
+              "prompt_tokens": 248,
+              "cached_tokens": 111,
+              "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 6.155986900092103
+          "skipped": false,
+          "wall_time_seconds": 5.6411150000058115
         },
         "provenance_idxs": [
           0,
-          2
+          5,
+          13
         ]
       }
     }
@@ -331,6 +340,7 @@
         "answer": "2018",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -340,12 +350,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.9799917936325073e-05
+        "wall_time_seconds": 1.6600009985268116e-05
       },
       "text_diff": {
         "answer": "2018",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -355,27 +366,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.09995287656784e-06
+        "wall_time_seconds": 6.699992809444666e-06
       },
       "distance": {
         "answer": "2018",
         "recomputed": false,
         "reason": "Normalized distance 0.00490633683136743 is within threshold 0.1",
+        "normalized_distance": 0.00490633683136743,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.260009154677391e-05
+        "wall_time_seconds": 2.819999644998461e-05
       },
       "provenance": {
         "answer": "2018",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.0800082236528397e-05,
+        "wall_time_seconds": 7.90000194683671e-06,
         "provenance_usage": {
           "llm_calls": 5,
           "usage": [
@@ -410,7 +423,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.357670500059612
+          "skipped": false,
+          "wall_time_seconds": 2.0996460000023944
         },
         "provenance_idxs": [
           9
@@ -420,11 +434,12 @@
         "answer": "2018",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.9099912606179714e-05,
+        "wall_time_seconds": 2.5200002710334957e-05,
         "provenance_usage": {
           "llm_calls": 5,
           "usage": [
@@ -459,7 +474,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.357670500059612
+          "skipped": false,
+          "wall_time_seconds": 2.0996460000023944
         },
         "provenance_idxs": [
           9

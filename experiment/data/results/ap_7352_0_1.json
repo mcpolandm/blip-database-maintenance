@@ -31,6 +31,7 @@
         "answer": "30 to 39 minutes.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.6999972760677338e-05
+        "wall_time_seconds": 3.720000677276403e-05
       },
       "text_diff": {
         "answer": "30 to 39 minutes.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,45 +57,47 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.480007242411375e-05
+        "wall_time_seconds": 1.619999238755554e-05
       },
       "distance": {
         "answer": "30 to 39 minutes.",
         "recomputed": false,
         "reason": "Normalized distance 0.001639501864962208 is within threshold 0.1",
+        "normalized_distance": 0.001639501864962208,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.370009992271662e-05
+        "wall_time_seconds": 4.339999577496201e-05
       },
       "provenance": {
         "answer": "30 to 39 minutes.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.089992631226778e-05,
+        "wall_time_seconds": 1.7800004570744932e-05,
         "provenance_usage": {
           "llm_calls": 76,
           "usage": [
             {
-              "prompt_tokens": 550,
+              "prompt_tokens": 209,
               "cached_tokens": 64,
-              "completion_tokens": 4,
+              "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 161,
+              "prompt_tokens": 162,
               "cached_tokens": 111,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 233,
-              "cached_tokens": 1,
+              "cached_tokens": 64,
               "completion_tokens": 11,
               "model": "qwen3:4b-instruct"
             },
@@ -536,7 +540,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 33.209044600022025
+          "skipped": false,
+          "wall_time_seconds": 30.6386949000007
         },
         "provenance_idxs": [
           3,
@@ -547,29 +552,30 @@
         "answer": "30 to 39 minutes.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.429995220154524e-05,
+        "wall_time_seconds": 2.3899992811493576e-05,
         "provenance_usage": {
           "llm_calls": 76,
           "usage": [
             {
-              "prompt_tokens": 550,
+              "prompt_tokens": 209,
               "cached_tokens": 64,
-              "completion_tokens": 4,
+              "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 161,
+              "prompt_tokens": 162,
               "cached_tokens": 111,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 233,
-              "cached_tokens": 1,
+              "cached_tokens": 64,
               "completion_tokens": 11,
               "model": "qwen3:4b-instruct"
             },
@@ -1012,7 +1018,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 33.209044600022025
+          "skipped": false,
+          "wall_time_seconds": 30.6386949000007
         },
         "provenance_idxs": [
           3,
@@ -1053,6 +1060,7 @@
         "answer": "A little more than 20 minutes.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -1062,12 +1070,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 4.2899977415800095e-05
+        "wall_time_seconds": 3.399999695830047e-05
       },
       "text_diff": {
         "answer": "A little more than 20 minutes.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -1077,27 +1086,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.659996971487999e-05
+        "wall_time_seconds": 1.8400009139440954e-05
       },
       "distance": {
         "answer": "A little more than 20 minutes.",
         "recomputed": false,
         "reason": "Normalized distance 0.001639501864962208 is within threshold 0.1",
+        "normalized_distance": 0.001639501864962208,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 5.010003224015236e-05
+        "wall_time_seconds": 5.520001286640763e-05
       },
       "provenance": {
         "answer": "A little more than 20 minutes.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.5199918784201145e-05,
+        "wall_time_seconds": 2.2400010493583977e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -1120,7 +1131,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.9896357998950407
+          "skipped": false,
+          "wall_time_seconds": 2.871637699994608
         },
         "provenance_idxs": [
           29
@@ -1130,11 +1142,12 @@
         "answer": "A little more than 20 minutes.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.530003596097231e-05,
+        "wall_time_seconds": 3.239999932702631e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -1157,7 +1170,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.9896357998950407
+          "skipped": false,
+          "wall_time_seconds": 2.871637699994608
         },
         "provenance_idxs": [
           29

@@ -31,6 +31,7 @@
         "answer": "$30 million",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.379998866468668e-05
+        "wall_time_seconds": 2.720000338740647e-05
       },
       "text_diff": {
         "answer": "$30 million",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,27 +57,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 6.4999330788850784e-06
+        "wall_time_seconds": 1.4800010831095278e-05
       },
       "distance": {
         "answer": "$30 million",
         "recomputed": false,
         "reason": "Normalized distance 0.001383674869727075 is within threshold 0.1",
+        "normalized_distance": 0.001383674869727075,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.0600040443241596e-05
+        "wall_time_seconds": 4.289999196771532e-05
       },
       "provenance": {
         "answer": "$30 million",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 7.3999399319291115e-06,
+        "wall_time_seconds": 1.6700010746717453e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -98,7 +102,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.3297625000122935
+          "skipped": false,
+          "wall_time_seconds": 2.089177000001655
         },
         "provenance_idxs": [
           38
@@ -108,11 +113,12 @@
         "answer": "$30 million",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.0900082997977734e-05,
+        "wall_time_seconds": 2.3600005079060793e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -135,7 +141,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.3297625000122935
+          "skipped": false,
+          "wall_time_seconds": 2.089177000001655
         },
         "provenance_idxs": [
           38

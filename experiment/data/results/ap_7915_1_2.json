@@ -31,6 +31,7 @@
         "answer": "Leadership",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2699980288743973e-05
+        "wall_time_seconds": 2.239999594166875e-05
       },
       "text_diff": {
         "answer": "Leadership",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,27 +57,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 7.00005330145359e-06
+        "wall_time_seconds": 1.1299998732283711e-05
       },
       "distance": {
         "answer": "Leadership",
         "recomputed": false,
         "reason": "Normalized distance 0.0023163097194120116 is within threshold 0.1",
+        "normalized_distance": 0.0023163097194120116,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.1799933165311813e-05
+        "wall_time_seconds": 3.959999594371766e-05
       },
       "provenance": {
         "answer": "Leadership",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 8.100061677396297e-06,
+        "wall_time_seconds": 1.3200013199821115e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -98,7 +102,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.9154622999485582
+          "skipped": false,
+          "wall_time_seconds": 1.939346099999966
         },
         "provenance_idxs": [
           0
@@ -108,11 +113,12 @@
         "answer": "Leadership",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.2399978004395962e-05,
+        "wall_time_seconds": 2.130000211764127e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -135,7 +141,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.9154622999485582
+          "skipped": false,
+          "wall_time_seconds": 1.939346099999966
         },
         "provenance_idxs": [
           0

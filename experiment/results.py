@@ -29,7 +29,7 @@ NOT_FOUND_MARKERS = (
     "not available",
 )
 
-BOOLEAN_TASK_TYPES = {"boolean", "filter"}
+BOOLEAN_TASK_TYPES = {"boolean", "filter", "boolean_reasoning"}
 EXTRACTION_F1_THRESHOLD = 0.5
 DISTANCE_THRESHOLDS = [0.0, 0.002, 0.005, 0.01, 0.015, 0.02, 0.025, 0.03, 0.04, 0.05, 0.075, 0.1]
 
@@ -168,7 +168,51 @@ def get_call_count(usage_data):
     if not usage_data:
         return 0
 
-    return usage_data.get("llm_calls", 0)
+    return usage_data.get("llm_calls") or 0
+
+DISTANCE_THRESHOLDS = [0.0, 0.002, 0.005, 0.01, 0.015, 0.02, 0.025, 0.03, 0.04, 0.05, 0.075, 0.1]
+
+
+def sweep_distance_thresholds(rows):
+    distance_rows = [r for r in rows if r["policy"] == "distance" and r.get("distance") is not None]
+
+    if not distance_rows:
+        print("No distance values available for threshold sweep.")
+        return []
+
+    changed_count = sum(r["answer_changed"] for r in distance_rows)
+    unchanged_count = len(distance_rows) - changed_count
+    results = []
+
+    for threshold in DISTANCE_THRESHOLDS:
+        false_skips = 0
+        false_recomputes = 0
+        recomputed_count = 0
+        correct_decisions = 0
+
+        for row in distance_rows:
+            recomputed = row["distance"] > threshold
+            changed = row["answer_changed"]
+
+            recomputed_count += recomputed
+            false_skips += changed and not recomputed
+            false_recomputes += not changed and recomputed
+            correct_decisions += recomputed == changed
+
+        results.append({
+            "threshold": threshold,
+            "n": len(distance_rows),
+            "accuracy": correct_decisions / len(distance_rows),
+            "recompute_rate": recomputed_count / len(distance_rows),
+            "false_skip_rate": false_skips / changed_count if changed_count else None,
+            "false_recompute_rate": false_recomputes / unchanged_count if unchanged_count else None,
+            "false_skip_count": false_skips,
+            "false_recompute_count": false_recomputes,
+            "changed_count": changed_count,
+            "unchanged_count": unchanged_count
+        })
+
+    return results
 
 
 def get_cost(record):
@@ -198,11 +242,12 @@ def get_cost(record):
 
     policy = record["policy_result"]
 
-    answer_usage = policy.get("usage", {})
+    answer_usage = policy.get("usage") or {}
     answer_tokens = get_usage_totals(answer_usage.get("usage", {}))
     answer_calls = get_call_count(answer_usage)
 
-    provenance_usage = policy.get("provenance_usage", {})
+    answer_usage = policy.get("usage") or {}
+    provenance_usage = policy.get("provenance_usage") or {}
 
     provenance_tokens = get_usage_totals(provenance_usage.get("usage", []))
 
@@ -344,6 +389,7 @@ def analyze_results(records):
 
                 "normalized_expected": expected_normalized,
                 "normalized_predicted": predicted_normalized,
+                "provenance_available": policy_result.get("provenance_idxs") is not None,
 
                 "answer_changed": answer_changed,
                 "false_skip": false_skip,
@@ -358,6 +404,7 @@ def analyze_results(records):
 
                 "recomputed": policy_result["recomputed"],
                 "reason": policy_result["reason"],
+                "distance": policy_result.get("normalized_distance"),
 
                 # This is policy decision time, not answer-generation time.
                 "policy_decision_time_seconds": (
@@ -461,6 +508,7 @@ def summarize(rows):
             "median_provenance_time_seconds": safe_median(
                 [r["provenance_time_seconds"] for r in group]
             ),
+            "provenance_failure_count": sum(not r["provenance_available"] for r in group),
             "false_skip_count": false_skip_count,
             "false_skip_rate": false_skip_count / changed_count if changed_count else 0,
             "false_recompute_count": false_recompute_count,
@@ -553,6 +601,9 @@ def main():
     summaries = summarize(per_task_rows)
     confusion = make_boolean_confusion(per_task_rows)
     save_outputs(per_task_rows, summaries, confusion)
+
+    distance_sweep = sweep_distance_thresholds(per_task_rows)
+    save_csv(OUTPUT_DIR / "distance_threshold_sweep.csv", distance_sweep)
 
     print("\nSummary:")
     for summary in summaries:

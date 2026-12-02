@@ -31,6 +31,7 @@
         "answer": "Trump declined the invitation.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.9499991796910763e-05
+        "wall_time_seconds": 2.0400009816512465e-05
       },
       "text_diff": {
         "answer": "Trump declined the invitation.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.610000617802143e-05
+        "wall_time_seconds": 1.0499992640689015e-05
       },
       "distance": {
         "answer": "Trump declined the invitation.",
         "recomputed": false,
         "reason": "Normalized distance 0.04676454936308221 is within threshold 0.1",
+        "normalized_distance": 0.04676454936308221,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 5.139992572367191e-05
+        "wall_time_seconds": 3.4199998481199145e-05
       },
       "provenance": {
         "answer": "Trump declined the invitation.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [25]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.829998265951872e-05,
+        "wall_time_seconds": 1.9799990695901215e-05,
         "provenance_usage": {
           "llm_calls": 16,
           "usage": [
@@ -99,12 +103,12 @@
             {
               "prompt_tokens": 101,
               "cached_tokens": 100,
-              "completion_tokens": 5,
+              "completion_tokens": 6,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 156,
-              "cached_tokens": 113,
+              "prompt_tokens": 157,
+              "cached_tokens": 156,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -181,7 +185,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 6.7724707999732345
+          "skipped": false,
+          "wall_time_seconds": 5.498396599999978
         },
         "provenance_idxs": [
           4,
@@ -192,6 +197,7 @@
         "answer": "Trump declined the invitation.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [25]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -201,7 +207,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.029999788850546e-05,
+        "wall_time_seconds": 1.920000067912042e-05,
         "provenance_usage": {
           "llm_calls": 16,
           "usage": [
@@ -220,12 +226,12 @@
             {
               "prompt_tokens": 101,
               "cached_tokens": 100,
-              "completion_tokens": 5,
+              "completion_tokens": 6,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 156,
-              "cached_tokens": 113,
+              "prompt_tokens": 157,
+              "cached_tokens": 156,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -302,7 +308,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 6.7724707999732345
+          "skipped": false,
+          "wall_time_seconds": 5.498396599999978
         },
         "provenance_idxs": [
           4,
@@ -343,6 +350,7 @@
         "answer": "Phony and a fraud.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -352,12 +360,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.759997732937336e-05
+        "wall_time_seconds": 2.0199993741698563e-05
       },
       "text_diff": {
         "answer": "Phony and a fraud.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -367,27 +376,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.3999990187585354e-05
+        "wall_time_seconds": 1.0899995686486363e-05
       },
       "distance": {
         "answer": "Phony and a fraud.",
         "recomputed": false,
         "reason": "Normalized distance 0.04676454936308221 is within threshold 0.1",
+        "normalized_distance": 0.04676454936308221,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.75000124424696e-05
+        "wall_time_seconds": 3.37999954354018e-05
       },
       "provenance": {
         "answer": "Phony and a fraud.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.5400000847876072e-05,
+        "wall_time_seconds": 1.2100004823878407e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -410,7 +421,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.4141592000378296
+          "skipped": false,
+          "wall_time_seconds": 1.9423268999962602
         },
         "provenance_idxs": [
           3
@@ -420,11 +432,12 @@
         "answer": "Phony and a fraud.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.4999957531690598e-05,
+        "wall_time_seconds": 1.8800012185238302e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -447,7 +460,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.4141592000378296
+          "skipped": false,
+          "wall_time_seconds": 1.9423268999962602
         },
         "provenance_idxs": [
           3
@@ -487,6 +501,7 @@
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -496,12 +511,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.0800001695752144e-05
+        "wall_time_seconds": 2.160000440198928e-05
       },
       "text_diff": {
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -511,27 +527,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.3399985618889332e-05
+        "wall_time_seconds": 9.799987310543656e-06
       },
       "distance": {
         "answer": "Yes.",
         "recomputed": false,
         "reason": "Normalized distance 0.04676454936308221 is within threshold 0.1",
+        "normalized_distance": 0.04676454936308221,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.130008164793253e-05
+        "wall_time_seconds": 3.2899988582357764e-05
       },
       "provenance": {
         "answer": "Yes.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.4400109648704529e-05,
+        "wall_time_seconds": 1.1500000255182385e-05,
         "provenance_usage": {
           "llm_calls": 66,
           "usage": [
@@ -682,7 +700,7 @@
             {
               "prompt_tokens": 524,
               "cached_tokens": 349,
-              "completion_tokens": 3,
+              "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
@@ -932,7 +950,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 16.795991099905223
+          "skipped": false,
+          "wall_time_seconds": 15.38148419999925
         },
         "provenance_idxs": [
           0,
@@ -945,11 +964,12 @@
         "answer": "Yes.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.920006565749645e-05,
+        "wall_time_seconds": 3.100000321865082e-05,
         "provenance_usage": {
           "llm_calls": 66,
           "usage": [
@@ -1100,7 +1120,7 @@
             {
               "prompt_tokens": 524,
               "cached_tokens": 349,
-              "completion_tokens": 3,
+              "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
@@ -1350,7 +1370,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 16.795991099905223
+          "skipped": false,
+          "wall_time_seconds": 15.38148419999925
         },
         "provenance_idxs": [
           0,

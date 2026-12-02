@@ -31,6 +31,7 @@
         "answer": "Arab Spring uprising began weeks before the attacks increased.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 4.429998807609081e-05
+        "wall_time_seconds": 2.0199993741698563e-05
       },
       "text_diff": {
         "answer": "Arab Spring uprising began weeks before the attacks increased.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,29 +57,36 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.600073099136353e-06
+        "wall_time_seconds": 1.2199991033412516e-05
       },
       "distance": {
         "answer": "Arab Spring uprising began weeks before the attacks increased.",
         "recomputed": false,
         "reason": "Normalized distance 0.003664096786118065 is within threshold 0.1",
+        "normalized_distance": 0.003664096786118065,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.9200025387108326e-05
+        "wall_time_seconds": 4.230000195093453e-05
       },
       "provenance": {
         "answer": "Arab Spring uprising began weeks before the attacks increased.",
-        "recomputed": false,
-        "reason": "No changed old sentences overlap with provenance",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [7]",
+        "normalized_distance": null,
         "usage": {
-          "llm_calls": 0,
-          "usage": {}
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 840,
+            "cached_tokens": 367,
+            "completion_tokens": 12,
+            "model": "qwen3:4b-instruct"
+          }
         },
-        "wall_time_seconds": 1.1999974958598614e-05,
+        "wall_time_seconds": 2.6699999580159783e-05,
         "provenance_usage": {
-          "llm_calls": 114,
+          "llm_calls": 96,
           "usage": [
             {
               "prompt_tokens": 224,
@@ -130,12 +139,12 @@
             {
               "prompt_tokens": 328,
               "cached_tokens": 221,
-              "completion_tokens": 7,
+              "completion_tokens": 5,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 162,
-              "cached_tokens": 114,
+              "prompt_tokens": 161,
+              "cached_tokens": 160,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -147,7 +156,7 @@
             },
             {
               "prompt_tokens": 161,
-              "cached_tokens": 114,
+              "cached_tokens": 160,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -202,12 +211,12 @@
             {
               "prompt_tokens": 569,
               "cached_tokens": 1,
-              "completion_tokens": 6,
+              "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 161,
-              "cached_tokens": 114,
+              "prompt_tokens": 162,
+              "cached_tokens": 115,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -219,7 +228,7 @@
             },
             {
               "prompt_tokens": 166,
-              "cached_tokens": 114,
+              "cached_tokens": 115,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -394,17 +403,29 @@
             {
               "prompt_tokens": 557,
               "cached_tokens": 295,
+              "completion_tokens": 11,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 115,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 496,
+              "cached_tokens": 278,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 162,
-              "cached_tokens": 161,
+              "cached_tokens": 115,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 567,
+              "prompt_tokens": 540,
               "cached_tokens": 278,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
@@ -416,7 +437,7 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 481,
+              "prompt_tokens": 454,
               "cached_tokens": 175,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
@@ -428,8 +449,8 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 529,
-              "cached_tokens": 385,
+              "prompt_tokens": 502,
+              "cached_tokens": 240,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -440,7 +461,7 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 528,
+              "prompt_tokens": 501,
               "cached_tokens": 1,
               "completion_tokens": 11,
               "model": "qwen3:4b-instruct"
@@ -452,7 +473,7 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 473,
+              "prompt_tokens": 446,
               "cached_tokens": 167,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
@@ -464,44 +485,56 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 490,
-              "cached_tokens": 460,
+              "prompt_tokens": 463,
+              "cached_tokens": 433,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 463,
+              "cached_tokens": 396,
+              "completion_tokens": 12,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 385,
+              "cached_tokens": 355,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 423,
+              "cached_tokens": 355,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 162,
-              "cached_tokens": 161,
+              "cached_tokens": 114,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 490,
-              "cached_tokens": 423,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 161,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 488,
-              "cached_tokens": 384,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 161,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 481,
-              "cached_tokens": 336,
+              "prompt_tokens": 416,
+              "cached_tokens": 309,
               "completion_tokens": 12,
               "model": "qwen3:4b-instruct"
             },
@@ -512,8 +545,20 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 415,
-              "cached_tokens": 311,
+              "prompt_tokens": 350,
+              "cached_tokens": 283,
+              "completion_tokens": 12,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 166,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 132,
+              "cached_tokens": 1,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -524,8 +569,8 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 455,
-              "cached_tokens": 311,
+              "prompt_tokens": 333,
+              "cached_tokens": 222,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -536,8 +581,8 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 437,
-              "cached_tokens": 266,
+              "prompt_tokens": 247,
+              "cached_tokens": 64,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -548,44 +593,44 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 454,
+              "prompt_tokens": 295,
+              "cached_tokens": 228,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 312,
+              "cached_tokens": 222,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 160,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 306,
               "cached_tokens": 239,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 162,
-              "cached_tokens": 161,
+              "cached_tokens": 114,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 464,
+              "prompt_tokens": 333,
               "cached_tokens": 222,
-              "completion_tokens": 11,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 166,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 334,
-              "cached_tokens": 119,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 361,
-              "cached_tokens": 119,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -596,8 +641,8 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 409,
-              "cached_tokens": 167,
+              "prompt_tokens": 247,
+              "cached_tokens": 246,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -608,180 +653,46 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 426,
-              "cached_tokens": 119,
-              "completion_tokens": 5,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 161,
-              "cached_tokens": 114,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 426,
-              "cached_tokens": 359,
-              "completion_tokens": 12,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 167,
-              "cached_tokens": 114,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 348,
-              "cached_tokens": 318,
-              "completion_tokens": 5,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 161,
-              "cached_tokens": 114,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 386,
-              "cached_tokens": 318,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 114,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 400,
+              "prompt_tokens": 295,
               "cached_tokens": 294,
-              "completion_tokens": 12,
+              "completion_tokens": 5,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 167,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 316,
-              "cached_tokens": 249,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 356,
-              "cached_tokens": 249,
-              "completion_tokens": 12,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 167,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 289,
-              "cached_tokens": 222,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 329,
-              "cached_tokens": 222,
-              "completion_tokens": 12,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 167,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 186,
-              "cached_tokens": 119,
-              "completion_tokens": 11,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 166,
-              "cached_tokens": 117,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 132,
-              "cached_tokens": 64,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 148,
-              "cached_tokens": 64,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 161,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 132,
-              "cached_tokens": 64,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 161,
+              "prompt_tokens": 161,
+              "cached_tokens": 114,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 40.66152990004048
+          "skipped": false,
+          "wall_time_seconds": 33.16792960000748
         },
         "provenance_idxs": [
           1,
+          3,
+          5,
+          7,
           19
         ]
       },
       "provenance_aware": {
         "answer": "Arab Spring uprising began weeks before the attacks increased.",
-        "recomputed": false,
-        "reason": "No changed old sentences overlap with provenance",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [7]",
+        "normalized_distance": null,
         "usage": {
-          "llm_calls": 0,
-          "usage": {}
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 840,
+            "cached_tokens": 367,
+            "completion_tokens": 12,
+            "model": "qwen3:4b-instruct"
+          }
         },
-        "wall_time_seconds": 3.0199997127056122e-05,
+        "wall_time_seconds": 2.5999994250014424e-05,
         "provenance_usage": {
-          "llm_calls": 114,
+          "llm_calls": 96,
           "usage": [
             {
               "prompt_tokens": 224,
@@ -834,12 +745,12 @@
             {
               "prompt_tokens": 328,
               "cached_tokens": 221,
-              "completion_tokens": 7,
+              "completion_tokens": 5,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 162,
-              "cached_tokens": 114,
+              "prompt_tokens": 161,
+              "cached_tokens": 160,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -851,7 +762,7 @@
             },
             {
               "prompt_tokens": 161,
-              "cached_tokens": 114,
+              "cached_tokens": 160,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -906,12 +817,12 @@
             {
               "prompt_tokens": 569,
               "cached_tokens": 1,
-              "completion_tokens": 6,
+              "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 161,
-              "cached_tokens": 114,
+              "prompt_tokens": 162,
+              "cached_tokens": 115,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -923,7 +834,7 @@
             },
             {
               "prompt_tokens": 166,
-              "cached_tokens": 114,
+              "cached_tokens": 115,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -1098,17 +1009,29 @@
             {
               "prompt_tokens": 557,
               "cached_tokens": 295,
+              "completion_tokens": 11,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 115,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 496,
+              "cached_tokens": 278,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 162,
-              "cached_tokens": 161,
+              "cached_tokens": 115,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 567,
+              "prompt_tokens": 540,
               "cached_tokens": 278,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
@@ -1120,7 +1043,7 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 481,
+              "prompt_tokens": 454,
               "cached_tokens": 175,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
@@ -1132,8 +1055,8 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 529,
-              "cached_tokens": 385,
+              "prompt_tokens": 502,
+              "cached_tokens": 240,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -1144,7 +1067,7 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 528,
+              "prompt_tokens": 501,
               "cached_tokens": 1,
               "completion_tokens": 11,
               "model": "qwen3:4b-instruct"
@@ -1156,7 +1079,7 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 473,
+              "prompt_tokens": 446,
               "cached_tokens": 167,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
@@ -1168,44 +1091,56 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 490,
-              "cached_tokens": 460,
+              "prompt_tokens": 463,
+              "cached_tokens": 433,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 463,
+              "cached_tokens": 396,
+              "completion_tokens": 12,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 385,
+              "cached_tokens": 355,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 423,
+              "cached_tokens": 355,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 162,
-              "cached_tokens": 161,
+              "cached_tokens": 114,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 490,
-              "cached_tokens": 423,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 161,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 488,
-              "cached_tokens": 384,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 161,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 481,
-              "cached_tokens": 336,
+              "prompt_tokens": 416,
+              "cached_tokens": 309,
               "completion_tokens": 12,
               "model": "qwen3:4b-instruct"
             },
@@ -1216,8 +1151,20 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 415,
-              "cached_tokens": 311,
+              "prompt_tokens": 350,
+              "cached_tokens": 283,
+              "completion_tokens": 12,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 166,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 132,
+              "cached_tokens": 1,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -1228,8 +1175,8 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 455,
-              "cached_tokens": 311,
+              "prompt_tokens": 333,
+              "cached_tokens": 222,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -1240,8 +1187,8 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 437,
-              "cached_tokens": 266,
+              "prompt_tokens": 247,
+              "cached_tokens": 64,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -1252,44 +1199,44 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 454,
+              "prompt_tokens": 295,
+              "cached_tokens": 228,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 312,
+              "cached_tokens": 222,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 160,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 306,
               "cached_tokens": 239,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 162,
-              "cached_tokens": 161,
+              "cached_tokens": 114,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 464,
+              "prompt_tokens": 333,
               "cached_tokens": 222,
-              "completion_tokens": 11,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 166,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 334,
-              "cached_tokens": 119,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 361,
-              "cached_tokens": 119,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -1300,8 +1247,8 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 409,
-              "cached_tokens": 167,
+              "prompt_tokens": 247,
+              "cached_tokens": 246,
               "completion_tokens": 7,
               "model": "qwen3:4b-instruct"
             },
@@ -1312,166 +1259,26 @@
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 426,
-              "cached_tokens": 119,
-              "completion_tokens": 5,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 161,
-              "cached_tokens": 114,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 426,
-              "cached_tokens": 359,
-              "completion_tokens": 12,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 167,
-              "cached_tokens": 114,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 348,
-              "cached_tokens": 318,
-              "completion_tokens": 5,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 161,
-              "cached_tokens": 114,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 386,
-              "cached_tokens": 318,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 114,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 400,
+              "prompt_tokens": 295,
               "cached_tokens": 294,
-              "completion_tokens": 12,
+              "completion_tokens": 5,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 167,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 316,
-              "cached_tokens": 249,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 356,
-              "cached_tokens": 249,
-              "completion_tokens": 12,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 167,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 289,
-              "cached_tokens": 222,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 329,
-              "cached_tokens": 222,
-              "completion_tokens": 12,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 167,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 186,
-              "cached_tokens": 119,
-              "completion_tokens": 11,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 166,
-              "cached_tokens": 117,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 132,
-              "cached_tokens": 64,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 115,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 148,
-              "cached_tokens": 64,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 161,
-              "completion_tokens": 2,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 132,
-              "cached_tokens": 64,
-              "completion_tokens": 7,
-              "model": "qwen3:4b-instruct"
-            },
-            {
-              "prompt_tokens": 162,
-              "cached_tokens": 161,
+              "prompt_tokens": 161,
+              "cached_tokens": 114,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 40.66152990004048
+          "skipped": false,
+          "wall_time_seconds": 33.16792960000748
         },
         "provenance_idxs": [
           1,
+          3,
+          5,
+          7,
           19
         ]
       }

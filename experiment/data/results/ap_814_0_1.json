@@ -31,6 +31,7 @@
         "answer": "Gulbuddin Hekmatyar",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.0200037397444248e-05
+        "wall_time_seconds": 1.6300007700920105e-05
       },
       "text_diff": {
         "answer": "Gulbuddin Hekmatyar",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,27 +57,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.079996582120657e-05
+        "wall_time_seconds": 1.8300008377991617e-05
       },
       "distance": {
         "answer": "Gulbuddin Hekmatyar",
         "recomputed": false,
         "reason": "Normalized distance 0.037037037037037035 is within threshold 0.1",
+        "normalized_distance": 0.037037037037037035,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.450002986937761e-05
+        "wall_time_seconds": 3.460000152699649e-05
       },
       "provenance": {
         "answer": "Gulbuddin Hekmatyar",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.2999982573091984e-05,
+        "wall_time_seconds": 1.170000177808106e-05,
         "provenance_usage": {
           "llm_calls": 5,
           "usage": [
@@ -110,7 +114,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 3.2051513000624254
+          "skipped": false,
+          "wall_time_seconds": 2.9457877000095323
         },
         "provenance_idxs": [
           1
@@ -120,11 +125,12 @@
         "answer": "Gulbuddin Hekmatyar",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.059992402791977e-05,
+        "wall_time_seconds": 2.230000973213464e-05,
         "provenance_usage": {
           "llm_calls": 5,
           "usage": [
@@ -159,7 +165,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 3.2051513000624254
+          "skipped": false,
+          "wall_time_seconds": 2.9457877000095323
         },
         "provenance_idxs": [
           1
@@ -199,6 +206,7 @@
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -208,12 +216,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.289994154125452e-05
+        "wall_time_seconds": 1.5199999324977398e-05
       },
       "text_diff": {
         "answer": "Yes.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -223,27 +232,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.079996582120657e-05
+        "wall_time_seconds": 9.700001101009548e-06
       },
       "distance": {
         "answer": "No",
         "recomputed": false,
         "reason": "Normalized distance 0.037037037037037035 is within threshold 0.1",
+        "normalized_distance": 0.037037037037037035,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.770001396536827e-05
+        "wall_time_seconds": 3.9000005926936865e-05
       },
       "provenance": {
         "answer": "No",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.1399970389902592e-05,
+        "wall_time_seconds": 2.0499996026046574e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -266,7 +277,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.7032345000188798
+          "skipped": false,
+          "wall_time_seconds": 1.5794976000033785
         },
         "provenance_idxs": [
           10
@@ -275,7 +287,8 @@
       "provenance_aware": {
         "answer": "Yes.",
         "recomputed": true,
-        "reason": "Old answer was not found; document contains changes",
+        "reason": "Old answer was negative or not found; document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -285,7 +298,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.460003063082695e-05,
+        "wall_time_seconds": 2.5000001187436283e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -308,7 +321,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.7032345000188798
+          "skipped": false,
+          "wall_time_seconds": 1.5794976000033785
         },
         "provenance_idxs": [
           10

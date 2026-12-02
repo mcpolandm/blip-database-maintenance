@@ -31,6 +31,7 @@
         "answer": "More than 30 books.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.2000051103532314e-05
+        "wall_time_seconds": 2.5000001187436283e-05
       },
       "text_diff": {
         "answer": "More than 30 books.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.100008375942707e-05
+        "wall_time_seconds": 1.1900003300979733e-05
       },
       "distance": {
         "answer": "More than 30 books.",
         "recomputed": false,
         "reason": "Normalized distance 0.0012937414386494925 is within threshold 0.1",
+        "normalized_distance": 0.0012937414386494925,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.629992716014385e-05
+        "wall_time_seconds": 3.91000066883862e-05
       },
       "provenance": {
         "answer": "More than 30 books.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [2]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.98000343516469e-05,
+        "wall_time_seconds": 2.8099995688535273e-05,
         "provenance_usage": {
           "llm_calls": 7,
           "usage": [
@@ -127,7 +131,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 3.9289492999669164
+          "skipped": false,
+          "wall_time_seconds": 3.6743252000014763
         },
         "provenance_idxs": [
           2
@@ -137,6 +142,7 @@
         "answer": "More than 30 books.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [2]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -146,7 +152,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.1900050342082977e-05,
+        "wall_time_seconds": 2.2499996703118086e-05,
         "provenance_usage": {
           "llm_calls": 7,
           "usage": [
@@ -193,7 +199,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 3.9289492999669164
+          "skipped": false,
+          "wall_time_seconds": 3.6743252000014763
         },
         "provenance_idxs": [
           2
@@ -233,6 +240,7 @@
         "answer": "Not Exactly a Memoir",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -242,12 +250,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.5999965146183968e-05
+        "wall_time_seconds": 1.6099991626106203e-05
       },
       "text_diff": {
         "answer": "Not Exactly a Memoir",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -257,33 +266,35 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.1299969628453255e-05
+        "wall_time_seconds": 7.700000423938036e-06
       },
       "distance": {
         "answer": "Not Exactly a Memoir",
         "recomputed": false,
         "reason": "Normalized distance 0.0012937414386494925 is within threshold 0.1",
+        "normalized_distance": 0.0012937414386494925,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.0199956856667995e-05
+        "wall_time_seconds": 2.7400004910305142e-05
       },
       "provenance": {
         "answer": "Not Exactly a Memoir",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.309998333454132e-05,
+        "wall_time_seconds": 9.399998816661537e-06,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
             {
               "prompt_tokens": 157,
-              "cached_tokens": 65,
+              "cached_tokens": 64,
               "completion_tokens": 6,
               "model": "qwen3:4b-instruct"
             },
@@ -300,7 +311,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.11018379998859
+          "skipped": false,
+          "wall_time_seconds": 2.000162900003488
         },
         "provenance_idxs": [
           21
@@ -310,17 +322,18 @@
         "answer": "Not Exactly a Memoir",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.2500054910779e-05,
+        "wall_time_seconds": 2.1200001356191933e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
             {
               "prompt_tokens": 157,
-              "cached_tokens": 65,
+              "cached_tokens": 64,
               "completion_tokens": 6,
               "model": "qwen3:4b-instruct"
             },
@@ -337,7 +350,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.11018379998859
+          "skipped": false,
+          "wall_time_seconds": 2.000162900003488
         },
         "provenance_idxs": [
           21

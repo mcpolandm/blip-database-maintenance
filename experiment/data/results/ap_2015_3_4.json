@@ -31,6 +31,7 @@
         "answer": "Director of Banke International.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.7700018361210823e-05
+        "wall_time_seconds": 2.3200002033263445e-05
       },
       "text_diff": {
         "answer": "Director of Banke International.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 7.2999391704797745e-06
+        "wall_time_seconds": 1.610000617802143e-05
       },
       "distance": {
         "answer": "Director of Banke International.",
         "recomputed": false,
         "reason": "Normalized distance 0.0013459519520748926 is within threshold 0.1",
+        "normalized_distance": 0.0013459519520748926,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.9499951526522636e-05
+        "wall_time_seconds": 3.7299992982298136e-05
       },
       "provenance": {
         "answer": "Director of Banke International.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [4]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.610000617802143e-05,
+        "wall_time_seconds": 2.0799998310394585e-05,
         "provenance_usage": {
           "llm_calls": 7,
           "usage": [
@@ -127,7 +131,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 3.292865499970503
+          "skipped": false,
+          "wall_time_seconds": 3.1897414999984903
         },
         "provenance_idxs": [
           3,
@@ -138,6 +143,7 @@
         "answer": "Director of Banke International.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [4]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -147,7 +153,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4999997802078724e-05,
+        "wall_time_seconds": 2.139998832717538e-05,
         "provenance_usage": {
           "llm_calls": 7,
           "usage": [
@@ -194,7 +200,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 3.292865499970503
+          "skipped": false,
+          "wall_time_seconds": 3.1897414999984903
         },
         "provenance_idxs": [
           3,

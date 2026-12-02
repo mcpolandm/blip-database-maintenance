@@ -31,6 +31,7 @@
         "answer": "Arkansas' indecent exposure law.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.9000028260052204e-05
+        "wall_time_seconds": 2.1100000594742596e-05
       },
       "text_diff": {
         "answer": "Arkansas' indecent exposure law.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.109996810555458e-05
+        "wall_time_seconds": 9.700001101009548e-06
       },
       "distance": {
         "answer": "The state's indecent exposure law.",
         "recomputed": false,
         "reason": "Normalized distance 0.004605791527754046 is within threshold 0.1",
+        "normalized_distance": 0.004605791527754046,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 3.23000131174922e-05
+        "wall_time_seconds": 3.5299992305226624e-05
       },
       "provenance": {
         "answer": "Arkansas' indecent exposure law.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [1]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.98000343516469e-05,
+        "wall_time_seconds": 1.9800005247816443e-05,
         "provenance_usage": {
           "llm_calls": 22,
           "usage": [
@@ -99,12 +103,12 @@
             {
               "prompt_tokens": 129,
               "cached_tokens": 64,
-              "completion_tokens": 6,
+              "completion_tokens": 12,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 161,
-              "cached_tokens": 111,
+              "prompt_tokens": 165,
+              "cached_tokens": 164,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -116,18 +120,18 @@
             },
             {
               "prompt_tokens": 162,
-              "cached_tokens": 111,
+              "cached_tokens": 112,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 144,
               "cached_tokens": 116,
-              "completion_tokens": 7,
+              "completion_tokens": 6,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 162,
+              "prompt_tokens": 161,
               "cached_tokens": 111,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
@@ -217,7 +221,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 8.97596969990991
+          "skipped": false,
+          "wall_time_seconds": 8.882628899998963
         },
         "provenance_idxs": [
           1,
@@ -228,6 +233,7 @@
         "answer": "Arkansas' indecent exposure law.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [1]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -237,7 +243,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.9299914129078388e-05,
+        "wall_time_seconds": 1.930000144056976e-05,
         "provenance_usage": {
           "llm_calls": 22,
           "usage": [
@@ -256,12 +262,12 @@
             {
               "prompt_tokens": 129,
               "cached_tokens": 64,
-              "completion_tokens": 6,
+              "completion_tokens": 12,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 161,
-              "cached_tokens": 111,
+              "prompt_tokens": 165,
+              "cached_tokens": 164,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
@@ -273,18 +279,18 @@
             },
             {
               "prompt_tokens": 162,
-              "cached_tokens": 111,
+              "cached_tokens": 112,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
             },
             {
               "prompt_tokens": 144,
               "cached_tokens": 116,
-              "completion_tokens": 7,
+              "completion_tokens": 6,
               "model": "qwen3:4b-instruct"
             },
             {
-              "prompt_tokens": 162,
+              "prompt_tokens": 161,
               "cached_tokens": 111,
               "completion_tokens": 2,
               "model": "qwen3:4b-instruct"
@@ -374,7 +380,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 8.97596969990991
+          "skipped": false,
+          "wall_time_seconds": 8.882628899998963
         },
         "provenance_idxs": [
           1,
@@ -415,6 +422,7 @@
         "answer": "Seven convictions.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -424,12 +432,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.4099990949034691e-05
+        "wall_time_seconds": 2.4100008886307478e-05
       },
       "text_diff": {
         "answer": "Seven convictions.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -439,27 +448,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 7.300055585801601e-06
+        "wall_time_seconds": 1.1099997209385037e-05
       },
       "distance": {
         "answer": "Seven convictions.",
         "recomputed": false,
         "reason": "Normalized distance 0.004605791527754046 is within threshold 0.1",
+        "normalized_distance": 0.004605791527754046,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.4099950678646564e-05
+        "wall_time_seconds": 3.850000211969018e-05
       },
       "provenance": {
         "answer": "Seven convictions.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 8.200062438845634e-06,
+        "wall_time_seconds": 1.2899996363557875e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -482,7 +493,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.5101957999868318
+          "skipped": false,
+          "wall_time_seconds": 1.5173944999987725
         },
         "provenance_idxs": [
           11
@@ -492,11 +504,12 @@
         "answer": "Seven convictions.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.6300007700920105e-05,
+        "wall_time_seconds": 2.030000905506313e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -519,7 +532,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 1.5101957999868318
+          "skipped": false,
+          "wall_time_seconds": 1.5173944999987725
         },
         "provenance_idxs": [
           11

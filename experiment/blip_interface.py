@@ -1,5 +1,6 @@
 
 from dataclasses import asdict, is_dataclass
+from blip.algo.prune import SkipPair
 from blip.pipeline import StrategySpec, run as blip_run
 from blip._types import Pair, Sentence
 from blip.text.segmenter import segment
@@ -101,7 +102,15 @@ def get_answer(document, task, llm):
 
 def get_provenance(pair_data, task, old_answer, llm, strategy, ranker):
     blip_pair = make_blip_pair(pair_data, task, old_answer)
-    result = blip_run(blip_pair, strategy, ranker, llm)
+    try:
+        result = blip_run(blip_pair, strategy, ranker, llm)
+    except SkipPair as e:
+        return None, {
+            "llm_calls": None,
+            "usage": [],
+            "skipped": True,
+            "reason": str(e),
+        }
 
     return (
         set(result.provenance_idxs),
@@ -111,4 +120,5 @@ def get_provenance(pair_data, task, old_answer, llm, strategy, ranker):
                 usage_to_dict(u)
                 for u in result.usages
             ],
+            "skipped": False,
         },)

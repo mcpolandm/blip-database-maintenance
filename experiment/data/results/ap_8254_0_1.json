@@ -31,6 +31,7 @@
         "answer": "Amro Tozan",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.6899971999228e-05
+        "wall_time_seconds": 3.130000550299883e-05
       },
       "text_diff": {
         "answer": "Amro Tozan",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.2599979527294636e-05
+        "wall_time_seconds": 1.239999255631119e-05
       },
       "distance": {
         "answer": "Amro Touzani",
         "recomputed": false,
         "reason": "Normalized distance 0.0023987188139219786 is within threshold 0.1",
+        "normalized_distance": 0.0023987188139219786,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 4.1800085455179214e-05
+        "wall_time_seconds": 3.989999822806567e-05
       },
       "provenance": {
         "answer": "Amro Tozan",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [21]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.4900073185563087e-05,
+        "wall_time_seconds": 2.3600005079060793e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.1580158999422565
+          "skipped": false,
+          "wall_time_seconds": 2.1028599999990547
         },
         "provenance_idxs": [
           21
@@ -113,6 +118,7 @@
         "answer": "Amro Tozan",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [21]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -122,7 +128,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 2.359994687139988e-05,
+        "wall_time_seconds": 2.230000973213464e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -145,7 +151,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.1580158999422565
+          "skipped": false,
+          "wall_time_seconds": 2.1028599999990547
         },
         "provenance_idxs": [
           21
@@ -185,6 +192,7 @@
         "answer": "Alya is a teacher.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -194,12 +202,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.7000013031065464e-05
+        "wall_time_seconds": 2.3800006601959467e-05
       },
       "text_diff": {
         "answer": "Alya is a teacher.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -209,27 +218,29 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 9.09995287656784e-06
+        "wall_time_seconds": 1.2899996363557875e-05
       },
       "distance": {
         "answer": "Alya is a teacher.",
         "recomputed": false,
         "reason": "Normalized distance 0.0023987188139219786 is within threshold 0.1",
+        "normalized_distance": 0.0023987188139219786,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.8699985705316067e-05
+        "wall_time_seconds": 3.700000524986535e-05
       },
       "provenance": {
         "answer": "Alya is a teacher.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.0400079190731049e-05,
+        "wall_time_seconds": 1.410000550094992e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -252,7 +263,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.2622861000709236
+          "skipped": false,
+          "wall_time_seconds": 2.2722825999953784
         },
         "provenance_idxs": [
           4
@@ -262,11 +274,12 @@
         "answer": "Alya is a teacher.",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.6400008462369442e-05,
+        "wall_time_seconds": 2.099999983329326e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -289,7 +302,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.2622861000709236
+          "skipped": false,
+          "wall_time_seconds": 2.2722825999953784
         },
         "provenance_idxs": [
           4

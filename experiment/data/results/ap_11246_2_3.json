@@ -31,6 +31,7 @@
         "answer": "Russian ambassador to the U.S.",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -40,12 +41,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.6600009985268116e-05
+        "wall_time_seconds": 4.089999129064381e-05
       },
       "text_diff": {
         "answer": "Russian ambassador to the U.S.",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -55,22 +57,24 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 7.900060154497623e-06
+        "wall_time_seconds": 1.2200005585327744e-05
       },
       "distance": {
         "answer": "Former Russian ambassador to the U.S.",
         "recomputed": false,
         "reason": "Normalized distance 0.004572658905943651 is within threshold 0.1",
+        "normalized_distance": 0.004572658905943651,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 2.7399975806474686e-05
+        "wall_time_seconds": 4.050000279676169e-05
       },
       "provenance": {
         "answer": "Russian ambassador to the U.S.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [12]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -80,7 +84,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.5600002370774746e-05,
+        "wall_time_seconds": 2.2999985958449543e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -103,7 +107,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.311647900030948
+          "skipped": false,
+          "wall_time_seconds": 2.1835471000085818
         },
         "provenance_idxs": [
           12
@@ -113,6 +118,7 @@
         "answer": "Russian ambassador to the U.S.",
         "recomputed": true,
         "reason": "Changed sentences overlap with provenance: [12]",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -122,7 +128,7 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 3.4199911169707775e-05,
+        "wall_time_seconds": 2.3200002033263445e-05,
         "provenance_usage": {
           "llm_calls": 3,
           "usage": [
@@ -145,7 +151,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 2.311647900030948
+          "skipped": false,
+          "wall_time_seconds": 2.1835471000085818
         },
         "provenance_idxs": [
           12
@@ -185,6 +192,7 @@
         "answer": "Bijan Kian",
         "recomputed": true,
         "reason": "Always recompute",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -194,12 +202,13 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 1.0399962775409222e-05
+        "wall_time_seconds": 2.8599999495781958e-05
       },
       "text_diff": {
         "answer": "Bijan Kian",
         "recomputed": true,
         "reason": "Document contains changes",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 1,
           "usage": {
@@ -209,33 +218,35 @@
             "model": "qwen3:4b-instruct"
           }
         },
-        "wall_time_seconds": 5.100038833916187e-06
+        "wall_time_seconds": 1.2899996363557875e-05
       },
       "distance": {
         "answer": "Bijan Kian",
         "recomputed": false,
         "reason": "Normalized distance 0.004572658905943651 is within threshold 0.1",
+        "normalized_distance": 0.004572658905943651,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.7700018361210823e-05
+        "wall_time_seconds": 4.290000651963055e-05
       },
       "provenance": {
         "answer": "Bijan Kian",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 1.4399993233382702e-05,
+        "wall_time_seconds": 1.479999627918005e-05,
         "provenance_usage": {
           "llm_calls": 40,
           "usage": [
             {
               "prompt_tokens": 122,
-              "cached_tokens": 66,
+              "cached_tokens": 64,
               "completion_tokens": 3,
               "model": "qwen3:4b-instruct"
             },
@@ -474,7 +485,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 11.522441899986006
+          "skipped": false,
+          "wall_time_seconds": 11.335036500007845
         },
         "provenance_idxs": [
           19,
@@ -485,17 +497,18 @@
         "answer": "Bijan Kian",
         "recomputed": false,
         "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
         "usage": {
           "llm_calls": 0,
           "usage": {}
         },
-        "wall_time_seconds": 9.7999582067132e-06,
+        "wall_time_seconds": 2.3500004317611456e-05,
         "provenance_usage": {
           "llm_calls": 40,
           "usage": [
             {
               "prompt_tokens": 122,
-              "cached_tokens": 66,
+              "cached_tokens": 64,
               "completion_tokens": 3,
               "model": "qwen3:4b-instruct"
             },
@@ -734,7 +747,8 @@
               "model": "qwen3:4b-instruct"
             }
           ],
-          "wall_time_seconds": 11.522441899986006
+          "skipped": false,
+          "wall_time_seconds": 11.335036500007845
         },
         "provenance_idxs": [
           19,

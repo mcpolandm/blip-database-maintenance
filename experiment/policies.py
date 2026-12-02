@@ -92,13 +92,15 @@ def distance(pair, threshold=DISTANCE_THRESHOLD):
         else f"Normalized distance {value} is within threshold {threshold}"
     )
 
-    return recompute, reason
+    return recompute, reason, value
 
 def provenance_overlap(provenance, edit):
     """
     Recompute if an edited or deleted old sentence was part of
     the answer's BLIP provenance.
     """
+    if provenance is None:
+        return True, "Provenance unavailable; recomputing"
 
     changed_old = edit["edited_old"] | edit["deleted_old"]
     overlap = provenance & changed_old
@@ -121,7 +123,7 @@ def is_positive(task_type, old_answer):
     a = str(old_answer).strip().lower()
     if any(a.startswith(m) for m in NOT_FOUND_MARKERS):
         return False
-    if task_type == "boolean":
+    if task_type == "boolean" or task_type== "boolean_reasoning":
         first = re.match(r"[a-z]+", a)
         return bool(first) and first.group(0) == "yes"
     return bool(a) # extraction: any non-refusal answer is “found”
@@ -149,9 +151,9 @@ def provenance_answer_aware(provenance, edit, task, old_answer):
     changed = bool(edit["edited_old"] or edit["deleted_old"] or edit["edited_new"] or edit["added_new"])
 
     reason = (
-        "Old answer was not found; document contains changes"
+        "Old answer was negative or not found; document contains changes"
         if changed
-        else "Old answer was not found; document has no changes"
+        else "Old answer was negative or not found; document has no changes"
     )
 
     return changed, reason
@@ -160,6 +162,7 @@ def run_policy(policy, pair, task, old_answer, provenance, true_new_answer, new_
     """
     Apply one update policy and return its resulting answer and costs.
     """
+    calc_dist = None
 
     start = time.perf_counter()
 
@@ -172,7 +175,7 @@ def run_policy(policy, pair, task, old_answer, provenance, true_new_answer, new_
         should_recompute, reason = text_diff(edit)
 
     elif policy == "distance":
-        should_recompute, reason = distance(pair)
+        should_recompute, reason, calc_dist = distance(pair)
 
     elif policy == "provenance":
         should_recompute, reason = provenance_overlap(provenance, edit)
@@ -197,6 +200,7 @@ def run_policy(policy, pair, task, old_answer, provenance, true_new_answer, new_
         "answer": answer,
         "recomputed": should_recompute,
         "reason": reason,
+        "normalized_distance": calc_dist,
         "usage": usage,
         "wall_time_seconds": elapsed,
     }
