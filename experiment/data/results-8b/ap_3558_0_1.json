@@ -1,0 +1,314 @@
+{
+  "task_001": {
+    "pair_id": "ap_3558_0_1",
+    "task_id": "task_001",
+    "task": "What did Shields say could help her become the type of star the sport could use? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Her brash-but-engaging attitude.",
+    "true_new_answer": "Her brash-but-engaging attitude.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 996,
+          "cached_tokens": 64,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 996,
+          "cached_tokens": 696,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Her brash-but-engaging attitude.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 996,
+            "cached_tokens": 696,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.7700003809295595e-05
+      },
+      "text_diff": {
+        "answer": "Her brash-but-engaging attitude.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 996,
+            "cached_tokens": 696,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.199989679269493e-06
+      },
+      "distance": {
+        "answer": "Her brash-but-engaging attitude.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.0014518045678618078 is within threshold 0.1",
+        "normalized_distance": 0.0014518045678618078,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.8300000596791506e-05
+      },
+      "provenance": {
+        "answer": "Her brash-but-engaging attitude.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [22]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 996,
+            "cached_tokens": 696,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.4999997802078724e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 147,
+              "cached_tokens": 64,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 171,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 147,
+              "cached_tokens": 146,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.109600700001465
+        },
+        "provenance_idxs": [
+          22
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Her brash-but-engaging attitude.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [22]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 996,
+            "cached_tokens": 696,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.5199999324977398e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 147,
+              "cached_tokens": 64,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 171,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 147,
+              "cached_tokens": 146,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.109600700001465
+        },
+        "provenance_idxs": [
+          22
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_3558_0_1",
+    "task_id": "task_002",
+    "task": "When did the referee stop the fight? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "The referee stopped the fight 1:30 into the fourth round.",
+    "true_new_answer": "The referee stopped the fight 1:30 into the fourth round.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 987,
+          "cached_tokens": 696,
+          "completion_tokens": 16,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 987,
+          "cached_tokens": 696,
+          "completion_tokens": 16,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The referee stopped the fight 1:30 into the fourth round.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 987,
+            "cached_tokens": 696,
+            "completion_tokens": 16,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.400000812485814e-05
+      },
+      "text_diff": {
+        "answer": "The referee stopped the fight 1:30 into the fourth round.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 987,
+            "cached_tokens": 696,
+            "completion_tokens": 16,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 7.700000423938036e-06
+      },
+      "distance": {
+        "answer": "The referee stopped the fight 1:30 into the fourth round.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.0014518045678618078 is within threshold 0.1",
+        "normalized_distance": 0.0014518045678618078,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.649999805726111e-05
+      },
+      "provenance": {
+        "answer": "The referee stopped the fight 1:30 into the fourth round.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 8.799994247965515e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 64,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 130,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 6.104640500008827
+        },
+        "provenance_idxs": [
+          2
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The referee stopped the fight 1:30 into the fourth round.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.959998917300254e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 64,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 130,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 6.104640500008827
+        },
+        "provenance_idxs": [
+          2
+        ]
+      }
+    }
+  }
+}

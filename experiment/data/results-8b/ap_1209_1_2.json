@@ -1,0 +1,788 @@
+{
+  "task_001": {
+    "pair_id": "ap_1209_1_2",
+    "task_id": "task_001",
+    "task": "What are Abbott and Republican legislative leaders pushing for in Texas? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Abbott and Republican legislative leaders are pushing for a ban on sanctuary cities in Texas.",
+    "true_new_answer": "Abbott and Republican legislative leaders are pushing for a ban on sanctuary cities in Texas.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 842,
+          "cached_tokens": 64,
+          "completion_tokens": 18,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 843,
+          "cached_tokens": 462,
+          "completion_tokens": 18,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Abbott and Republican legislative leaders are pushing for a ban on sanctuary cities in Texas.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 843,
+            "cached_tokens": 462,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.790000533219427e-05
+      },
+      "text_diff": {
+        "answer": "Abbott and Republican legislative leaders are pushing for a ban on sanctuary cities in Texas.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 843,
+            "cached_tokens": 462,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.899995009414852e-06
+      },
+      "distance": {
+        "answer": "Abbott and Republican legislative leaders are pushing for a ban on sanctuary cities in Texas.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.002944210139051791 is within threshold 0.1",
+        "normalized_distance": 0.002944210139051791,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.0000010156072676e-05
+      },
+      "provenance": {
+        "answer": "Abbott and Republican legislative leaders are pushing for a ban on sanctuary cities in Texas.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [14]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 843,
+            "cached_tokens": 462,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.9500002963468432e-05,
+        "provenance_usage": {
+          "llm_calls": 42,
+          "usage": [
+            {
+              "prompt_tokens": 253,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 118,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 181,
+              "cached_tokens": 116,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 247,
+              "cached_tokens": 139,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 315,
+              "cached_tokens": 140,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 379,
+              "cached_tokens": 208,
+              "completion_tokens": 10,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 335,
+              "cached_tokens": 296,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 310,
+              "cached_tokens": 271,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 310,
+              "cached_tokens": 309,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 182,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 314,
+              "cached_tokens": 251,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 246,
+              "cached_tokens": 207,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 271,
+              "cached_tokens": 207,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 280,
+              "cached_tokens": 174,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 203,
+              "cached_tokens": 140,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 246,
+              "cached_tokens": 140,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 181,
+              "cached_tokens": 118,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 224,
+              "cached_tokens": 118,
+              "completion_tokens": 19,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 117,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 192,
+              "cached_tokens": 64,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 221,
+              "cached_tokens": 64,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 203,
+              "cached_tokens": 140,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 224,
+              "cached_tokens": 118,
+              "completion_tokens": 19,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 117,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 192,
+              "cached_tokens": 64,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 45.02994960000797
+        },
+        "provenance_idxs": [
+          0,
+          1,
+          10,
+          14
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Abbott and Republican legislative leaders are pushing for a ban on sanctuary cities in Texas.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [14]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 843,
+            "cached_tokens": 462,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.720000000204891e-05,
+        "provenance_usage": {
+          "llm_calls": 42,
+          "usage": [
+            {
+              "prompt_tokens": 253,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 118,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 181,
+              "cached_tokens": 116,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 247,
+              "cached_tokens": 139,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 315,
+              "cached_tokens": 140,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 379,
+              "cached_tokens": 208,
+              "completion_tokens": 10,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 335,
+              "cached_tokens": 296,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 310,
+              "cached_tokens": 271,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 310,
+              "cached_tokens": 309,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 182,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 314,
+              "cached_tokens": 251,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 246,
+              "cached_tokens": 207,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 271,
+              "cached_tokens": 207,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 280,
+              "cached_tokens": 174,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 203,
+              "cached_tokens": 140,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 246,
+              "cached_tokens": 140,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 181,
+              "cached_tokens": 118,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 224,
+              "cached_tokens": 118,
+              "completion_tokens": 19,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 117,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 192,
+              "cached_tokens": 64,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 221,
+              "cached_tokens": 64,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 203,
+              "cached_tokens": 140,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 224,
+              "cached_tokens": 118,
+              "completion_tokens": 19,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 117,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 192,
+              "cached_tokens": 64,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 45.02994960000797
+        },
+        "provenance_idxs": [
+          0,
+          1,
+          10,
+          14
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_1209_1_2",
+    "task_id": "task_002",
+    "task": "What must the two sides do before sending a bill to Abbott? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Compromise on the bill's differences.",
+    "true_new_answer": "Compromise on the bill's differences.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 843,
+          "cached_tokens": 462,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 844,
+          "cached_tokens": 462,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Compromise on the bill's differences.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 844,
+            "cached_tokens": 462,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.19999928958714e-05
+      },
+      "text_diff": {
+        "answer": "Compromise on the bill's differences.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 844,
+            "cached_tokens": 462,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 6.700007361359894e-06
+      },
+      "distance": {
+        "answer": "Compromise on the bill's differences.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.002944210139051791 is within threshold 0.1",
+        "normalized_distance": 0.002944210139051791,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.1100000594742596e-05
+      },
+      "provenance": {
+        "answer": "Compromise on the bill's differences.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 8.000002708286047e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 126,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 126,
+              "cached_tokens": 125,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.623322300001746
+        },
+        "provenance_idxs": [
+          28
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Compromise on the bill's differences.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.1900003300979733e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 126,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 126,
+              "cached_tokens": 125,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.623322300001746
+        },
+        "provenance_idxs": [
+          28
+        ]
+      }
+    }
+  }
+}

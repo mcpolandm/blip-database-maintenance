@@ -1,0 +1,362 @@
+{
+  "task_001": {
+    "pair_id": "ap_22873_0_1",
+    "task_id": "task_001",
+    "task": "What day is the article focusing on? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Saturday",
+    "true_new_answer": "The article focuses on Friday.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 645,
+          "cached_tokens": 64,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 645,
+          "cached_tokens": 73,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The article focuses on Friday.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 645,
+            "cached_tokens": 73,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.9899991457350552e-05
+      },
+      "text_diff": {
+        "answer": "The article focuses on Friday.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 645,
+            "cached_tokens": 73,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.700008038431406e-06
+      },
+      "distance": {
+        "answer": "Saturday",
+        "recomputed": false,
+        "reason": "Normalized distance 0.00729675420728106 is within threshold 0.1",
+        "normalized_distance": 0.00729675420728106,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.440000000409782e-05
+      },
+      "provenance": {
+        "answer": "The article focuses on Friday.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 645,
+            "cached_tokens": 73,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.930000144056976e-05,
+        "provenance_usage": {
+          "llm_calls": 7,
+          "usage": [
+            {
+              "prompt_tokens": 210,
+              "cached_tokens": 64,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 137,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 96,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 130,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.264866400000756
+        },
+        "provenance_idxs": [
+          0
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The article focuses on Friday.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [0]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 645,
+            "cached_tokens": 73,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.920000067912042e-05,
+        "provenance_usage": {
+          "llm_calls": 7,
+          "usage": [
+            {
+              "prompt_tokens": 210,
+              "cached_tokens": 64,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 137,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 96,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 130,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.264866400000756
+        },
+        "provenance_idxs": [
+          0
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_22873_0_1",
+    "task_id": "task_002",
+    "task": "What was his batting average during the rehab assignment? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": ".171",
+    "true_new_answer": ".171",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 647,
+          "cached_tokens": 615,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 647,
+          "cached_tokens": 615,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": ".171",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 647,
+            "cached_tokens": 615,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.440000778529793e-05
+      },
+      "text_diff": {
+        "answer": ".171",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 647,
+            "cached_tokens": 615,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 7.90000194683671e-06
+      },
+      "distance": {
+        "answer": ".171",
+        "recomputed": false,
+        "reason": "Normalized distance 0.00729675420728106 is within threshold 0.1",
+        "normalized_distance": 0.00729675420728106,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.5899996873922646e-05
+      },
+      "provenance": {
+        "answer": ".171",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 9.499999578110874e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 152,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 152,
+              "cached_tokens": 151,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.6484168999886606
+        },
+        "provenance_idxs": [
+          13
+        ]
+      },
+      "provenance_aware": {
+        "answer": ".171",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.6399993910454214e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 152,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 152,
+              "cached_tokens": 151,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.6484168999886606
+        },
+        "provenance_idxs": [
+          13
+        ]
+      }
+    }
+  }
+}

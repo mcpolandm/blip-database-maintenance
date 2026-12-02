@@ -1,0 +1,163 @@
+{
+  "task_001": {
+    "pair_id": "ap_11924_0_1",
+    "task_id": "task_001",
+    "task": "What kind of toy could trigger the explosives hidden by IS fighters? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "A children's toy.",
+    "true_new_answer": "A child's toy.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1259,
+          "cached_tokens": 64,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1259,
+          "cached_tokens": 312,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "A child's toy.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1259,
+            "cached_tokens": 312,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.789999078027904e-05
+      },
+      "text_diff": {
+        "answer": "A child's toy.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1259,
+            "cached_tokens": 312,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 9.800001862458885e-06
+      },
+      "distance": {
+        "answer": "A children's toy.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.0015784244561764173 is within threshold 0.1",
+        "normalized_distance": 0.0015784244561764173,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.820001100189984e-05
+      },
+      "provenance": {
+        "answer": "A child's toy.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [10]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1259,
+            "cached_tokens": 312,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.610000617802143e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 143,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 143,
+              "cached_tokens": 142,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 4.912240400008159
+        },
+        "provenance_idxs": [
+          10
+        ]
+      },
+      "provenance_aware": {
+        "answer": "A child's toy.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [10]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1259,
+            "cached_tokens": 312,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.6599995433352888e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 143,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 143,
+              "cached_tokens": 142,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 4.912240400008159
+        },
+        "provenance_idxs": [
+          10
+        ]
+      }
+    }
+  }
+}

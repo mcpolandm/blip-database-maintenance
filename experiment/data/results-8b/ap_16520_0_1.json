@@ -1,0 +1,479 @@
+{
+  "task_002": {
+    "pair_id": "ap_16520_0_1",
+    "task_id": "task_002",
+    "task": "How much money has the Ryan-aligned American Action Network spent on ads since fall? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "The Ryan-aligned American Action Network has spent $30 million on ads since fall.",
+    "true_new_answer": "The Ryan-aligned American Action Network has spent $30 million on ads since fall.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1218,
+          "cached_tokens": 64,
+          "completion_tokens": 18,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1218,
+          "cached_tokens": 212,
+          "completion_tokens": 18,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The Ryan-aligned American Action Network has spent $30 million on ads since fall.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1218,
+            "cached_tokens": 212,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.8999999156221747e-05
+      },
+      "text_diff": {
+        "answer": "The Ryan-aligned American Action Network has spent $30 million on ads since fall.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1218,
+            "cached_tokens": 212,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.600007276982069e-06
+      },
+      "distance": {
+        "answer": "The Ryan-aligned American Action Network has spent $30 million on ads since fall.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.001383674869727075 is within threshold 0.1",
+        "normalized_distance": 0.001383674869727075,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.8700000257231295e-05
+      },
+      "provenance": {
+        "answer": "The Ryan-aligned American Action Network has spent $30 million on ads since fall.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.0100004146806896e-05,
+        "provenance_usage": {
+          "llm_calls": 30,
+          "usage": [
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 140,
+              "cached_tokens": 92,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 239,
+              "cached_tokens": 64,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 234,
+              "cached_tokens": 191,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 188,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 205,
+              "cached_tokens": 162,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 205,
+              "cached_tokens": 204,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 181,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 211,
+              "cached_tokens": 140,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 132,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 204,
+              "cached_tokens": 132,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 146,
+              "cached_tokens": 103,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 103,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 146,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 34.06003610001062
+        },
+        "provenance_idxs": [
+          34,
+          38
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The Ryan-aligned American Action Network has spent $30 million on ads since fall.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.4999997802078724e-05,
+        "provenance_usage": {
+          "llm_calls": 30,
+          "usage": [
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 140,
+              "cached_tokens": 92,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 239,
+              "cached_tokens": 64,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 234,
+              "cached_tokens": 191,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 188,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 205,
+              "cached_tokens": 162,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 205,
+              "cached_tokens": 204,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 181,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 211,
+              "cached_tokens": 140,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 132,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 204,
+              "cached_tokens": 132,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 146,
+              "cached_tokens": 103,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 103,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 146,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 34.06003610001062
+        },
+        "provenance_idxs": [
+          34,
+          38
+        ]
+      }
+    }
+  }
+}

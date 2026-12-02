@@ -1,0 +1,550 @@
+{
+  "task_001": {
+    "pair_id": "ap_15968_2_3",
+    "task_id": "task_001",
+    "task": "Who criticized Loesch's appearance at the town hall? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Shannon Watts criticized Loesch's appearance at the town hall.",
+    "true_new_answer": "Shannon Watts and David Hogg criticized Loesch's appearance at the town hall.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1077,
+          "cached_tokens": 64,
+          "completion_tokens": 14,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1196,
+          "cached_tokens": 657,
+          "completion_tokens": 18,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Shannon Watts and David Hogg criticized Loesch's appearance at the town hall.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1196,
+            "cached_tokens": 657,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.300000051036477e-05
+      },
+      "text_diff": {
+        "answer": "Shannon Watts and David Hogg criticized Loesch's appearance at the town hall.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1196,
+            "cached_tokens": 657,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.1299998732283711e-05
+      },
+      "distance": {
+        "answer": "Shannon Watts and David Hogg criticized Loesch's appearance at the town hall.",
+        "recomputed": true,
+        "reason": "Normalized distance 0.1323821638538394 exceeds threshold 0.1",
+        "normalized_distance": 0.1323821638538394,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1196,
+            "cached_tokens": 657,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 3.5200006095692515e-05
+      },
+      "provenance": {
+        "answer": "Shannon Watts and David Hogg criticized Loesch's appearance at the town hall.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [14]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1196,
+            "cached_tokens": 657,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.02999945031479e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 64,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 173,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 6.335412800006452
+        },
+        "provenance_idxs": [
+          14
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Shannon Watts and David Hogg criticized Loesch's appearance at the town hall.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [14]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1196,
+            "cached_tokens": 657,
+            "completion_tokens": 18,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.1400002879090607e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 64,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 173,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 6.335412800006452
+        },
+        "provenance_idxs": [
+          14
+        ]
+      }
+    }
+  },
+  "bool_001": {
+    "pair_id": "ap_15968_2_3",
+    "task_id": "bool_001",
+    "task": "Was David Hogg the one who criticized Loesch's appearance at the town hall? Answer Yes or No.",
+    "task_type": "boolean",
+    "old_answer": "No.",
+    "true_new_answer": "Yes.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1080,
+          "cached_tokens": 657,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1199,
+          "cached_tokens": 657,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Yes.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1199,
+            "cached_tokens": 657,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.8700000257231295e-05
+      },
+      "text_diff": {
+        "answer": "Yes.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1199,
+            "cached_tokens": 657,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.610000617802143e-05
+      },
+      "distance": {
+        "answer": "Yes.",
+        "recomputed": true,
+        "reason": "Normalized distance 0.1323821638538394 exceeds threshold 0.1",
+        "normalized_distance": 0.1323821638538394,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1199,
+            "cached_tokens": 657,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 3.6600002204068005e-05
+      },
+      "provenance": {
+        "answer": "Yes.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [14]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1199,
+            "cached_tokens": 657,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.6599998818710446e-05,
+        "provenance_usage": {
+          "llm_calls": 21,
+          "usage": [
+            {
+              "prompt_tokens": 448,
+              "cached_tokens": 136,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 407,
+              "cached_tokens": 366,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 364,
+              "cached_tokens": 323,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 276,
+              "cached_tokens": 235,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 1,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 247,
+              "cached_tokens": 137,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 141,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 166,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 209,
+              "cached_tokens": 64,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 136,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 19.732584600002156
+        },
+        "provenance_idxs": [
+          14
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Yes.",
+        "recomputed": true,
+        "reason": "Old answer was negative or not found; document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1199,
+            "cached_tokens": 657,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 3.1400006264448166e-05,
+        "provenance_usage": {
+          "llm_calls": 21,
+          "usage": [
+            {
+              "prompt_tokens": 448,
+              "cached_tokens": 136,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 407,
+              "cached_tokens": 366,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 364,
+              "cached_tokens": 323,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 276,
+              "cached_tokens": 235,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 1,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 247,
+              "cached_tokens": 137,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 141,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 166,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 209,
+              "cached_tokens": 64,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 136,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 19.732584600002156
+        },
+        "provenance_idxs": [
+          14
+        ]
+      }
+    }
+  }
+}

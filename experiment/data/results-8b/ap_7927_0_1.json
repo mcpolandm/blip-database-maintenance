@@ -1,0 +1,201 @@
+{
+  "task_001": {
+    "pair_id": "ap_7927_0_1",
+    "task_id": "task_001",
+    "task": "What event began weeks before the attacks increased in Egypt? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "The Arab Spring uprising.",
+    "true_new_answer": "The Arab Spring uprising.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 848,
+          "cached_tokens": 64,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 848,
+          "cached_tokens": 367,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The Arab Spring uprising.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 848,
+            "cached_tokens": 367,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.6600009985268116e-05
+      },
+      "text_diff": {
+        "answer": "The Arab Spring uprising.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 848,
+            "cached_tokens": 367,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 9.199997293762863e-06
+      },
+      "distance": {
+        "answer": "The Arab Spring uprising.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.003664096786118065 is within threshold 0.1",
+        "normalized_distance": 0.003664096786118065,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.6200010324828327e-05
+      },
+      "provenance": {
+        "answer": "The Arab Spring uprising.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.0200004908256233e-05,
+        "provenance_usage": {
+          "llm_calls": 7,
+          "usage": [
+            {
+              "prompt_tokens": 227,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 151,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 164,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 156,
+              "cached_tokens": 118,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 164,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 156,
+              "cached_tokens": 155,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 7.158782999991672
+        },
+        "provenance_idxs": [
+          1
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The Arab Spring uprising.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.5900004655122757e-05,
+        "provenance_usage": {
+          "llm_calls": 7,
+          "usage": [
+            {
+              "prompt_tokens": 227,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 151,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 164,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 156,
+              "cached_tokens": 118,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 164,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 156,
+              "cached_tokens": 155,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 7.158782999991672
+        },
+        "provenance_idxs": [
+          1
+        ]
+      }
+    }
+  }
+}

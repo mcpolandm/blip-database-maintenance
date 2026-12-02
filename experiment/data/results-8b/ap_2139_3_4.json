@@ -1,0 +1,412 @@
+{
+  "task_001": {
+    "pair_id": "ap_2139_3_4",
+    "task_id": "task_001",
+    "task": "Where did the friend drop the bombshell? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "In Los Angeles Superior Court.",
+    "true_new_answer": "In court.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1134,
+          "cached_tokens": 64,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1135,
+          "cached_tokens": 94,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "In court.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1135,
+            "cached_tokens": 94,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.8799997633323073e-05
+      },
+      "text_diff": {
+        "answer": "In court.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1135,
+            "cached_tokens": 94,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 9.700001101009548e-06
+      },
+      "distance": {
+        "answer": "In Los Angeles Superior Court.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.003996386115567209 is within threshold 0.1",
+        "normalized_distance": 0.003996386115567209,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.1799994758330286e-05
+      },
+      "provenance": {
+        "answer": "In Los Angeles Superior Court.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.1099997209385037e-05,
+        "provenance_usage": {
+          "llm_calls": 8,
+          "usage": [
+            {
+              "prompt_tokens": 615,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 171,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 197,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 140,
+              "cached_tokens": 104,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 19.22726239998883
+        },
+        "provenance_idxs": [
+          1
+        ]
+      },
+      "provenance_aware": {
+        "answer": "In Los Angeles Superior Court.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.649999467190355e-05,
+        "provenance_usage": {
+          "llm_calls": 8,
+          "usage": [
+            {
+              "prompt_tokens": 615,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 171,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 197,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 140,
+              "cached_tokens": 104,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 114,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 19.22726239998883
+        },
+        "provenance_idxs": [
+          1
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_2139_3_4",
+    "task_id": "task_002",
+    "task": "What did Durst admit to doing with the body? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Durst admitted to chopping up the body and tossing it in the sea.",
+    "true_new_answer": "Durst admitted to chopping up the body and tossing it in the sea.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1136,
+          "cached_tokens": 1102,
+          "completion_tokens": 16,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1137,
+          "cached_tokens": 1103,
+          "completion_tokens": 16,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Durst admitted to chopping up the body and tossing it in the sea.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1137,
+            "cached_tokens": 1103,
+            "completion_tokens": 16,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.4599994756281376e-05
+      },
+      "text_diff": {
+        "answer": "Durst admitted to chopping up the body and tossing it in the sea.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1137,
+            "cached_tokens": 1103,
+            "completion_tokens": 16,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.0400006431154907e-05
+      },
+      "distance": {
+        "answer": "Durst admitted to chopping up the body and tossing it in the sea.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.003996386115567209 is within threshold 0.1",
+        "normalized_distance": 0.003996386115567209,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.8399997972883284e-05
+      },
+      "provenance": {
+        "answer": "Durst admitted to chopping up the body and tossing it in the sea.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.1399999493733048e-05,
+        "provenance_usage": {
+          "llm_calls": 7,
+          "usage": [
+            {
+              "prompt_tokens": 228,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 168,
+              "cached_tokens": 130,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 160,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 11.35392920000595
+        },
+        "provenance_idxs": [
+          23
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Durst admitted to chopping up the body and tossing it in the sea.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.6599995433352888e-05,
+        "provenance_usage": {
+          "llm_calls": 7,
+          "usage": [
+            {
+              "prompt_tokens": 228,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 168,
+              "cached_tokens": 130,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 160,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 11.35392920000595
+        },
+        "provenance_idxs": [
+          23
+        ]
+      }
+    }
+  }
+}

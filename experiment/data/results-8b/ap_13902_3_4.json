@@ -1,0 +1,213 @@
+{
+  "task_001": {
+    "pair_id": "ap_13902_3_4",
+    "task_id": "task_001",
+    "task": "Who did the group choose as its chair? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Anita Hill.",
+    "true_new_answer": "Anita Hill.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 667,
+          "cached_tokens": 64,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 685,
+          "cached_tokens": 254,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Anita Hill.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 685,
+            "cached_tokens": 254,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.829999382607639e-05
+      },
+      "text_diff": {
+        "answer": "Anita Hill.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 685,
+            "cached_tokens": 254,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.90000956133008e-06
+      },
+      "distance": {
+        "answer": "Anita Hill.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.07112097712499153 is within threshold 0.1",
+        "normalized_distance": 0.07112097712499153,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.169999399688095e-05
+      },
+      "provenance": {
+        "answer": "Anita Hill.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.0399991879239678e-05,
+        "provenance_usage": {
+          "llm_calls": 8,
+          "usage": [
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 65,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 138,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 165,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 191,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 151,
+              "cached_tokens": 115,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 160,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 9.461106199989445
+        },
+        "provenance_idxs": [
+          0
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Anita Hill.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.680001150816679e-05,
+        "provenance_usage": {
+          "llm_calls": 8,
+          "usage": [
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 65,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 138,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 165,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 191,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 151,
+              "cached_tokens": 115,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 160,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 9.461106199989445
+        },
+        "provenance_idxs": [
+          0
+        ]
+      }
+    }
+  }
+}

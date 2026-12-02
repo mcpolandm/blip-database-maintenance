@@ -1,0 +1,513 @@
+{
+  "task_001": {
+    "pair_id": "ap_17471_3_4",
+    "task_id": "task_001",
+    "task": "How many kilometers does the Lower Mississippi River Physical Model reproduce? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "The Lower Mississippi River Physical Model reproduces 322 kilometers.",
+    "true_new_answer": "The Lower Mississippi River Physical Model reproduces 320 kilometers.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 983,
+          "cached_tokens": 64,
+          "completion_tokens": 15,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 983,
+          "cached_tokens": 153,
+          "completion_tokens": 15,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The Lower Mississippi River Physical Model reproduces 320 kilometers.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 983,
+            "cached_tokens": 153,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.8399994587525725e-05
+      },
+      "text_diff": {
+        "answer": "The Lower Mississippi River Physical Model reproduces 320 kilometers.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 983,
+            "cached_tokens": 153,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.899995009414852e-06
+      },
+      "distance": {
+        "answer": "The Lower Mississippi River Physical Model reproduces 322 kilometers.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.001321963667951415 is within threshold 0.1",
+        "normalized_distance": 0.001321963667951415,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.8400012524798512e-05
+      },
+      "provenance": {
+        "answer": "The Lower Mississippi River Physical Model reproduces 320 kilometers.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [2]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 983,
+            "cached_tokens": 153,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.5600002370774746e-05,
+        "provenance_usage": {
+          "llm_calls": 32,
+          "usage": [
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 203,
+              "cached_tokens": 136,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 174,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 303,
+              "cached_tokens": 164,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 174,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 343,
+              "cached_tokens": 64,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 318,
+              "cached_tokens": 279,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 182,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 243,
+              "cached_tokens": 204,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 182,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 105,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 210,
+              "cached_tokens": 71,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 235,
+              "cached_tokens": 64,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 186,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 203,
+              "cached_tokens": 164,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 207,
+              "cached_tokens": 168,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 186,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 134,
+              "cached_tokens": 95,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 134,
+              "cached_tokens": 133,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 136,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 134,
+              "cached_tokens": 133,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 174,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 32.97959520001314
+        },
+        "provenance_idxs": [
+          1,
+          2
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The Lower Mississippi River Physical Model reproduces 320 kilometers.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [2]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 983,
+            "cached_tokens": 153,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.6599995433352888e-05,
+        "provenance_usage": {
+          "llm_calls": 32,
+          "usage": [
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 203,
+              "cached_tokens": 136,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 174,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 303,
+              "cached_tokens": 164,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 174,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 343,
+              "cached_tokens": 64,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 318,
+              "cached_tokens": 279,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 182,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 243,
+              "cached_tokens": 204,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 182,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 105,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 210,
+              "cached_tokens": 71,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 235,
+              "cached_tokens": 64,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 186,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 203,
+              "cached_tokens": 164,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 207,
+              "cached_tokens": 168,
+              "completion_tokens": 18,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 186,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 134,
+              "cached_tokens": 95,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 134,
+              "cached_tokens": 133,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 136,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 134,
+              "cached_tokens": 133,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 174,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 32.97959520001314
+        },
+        "provenance_idxs": [
+          1,
+          2
+        ]
+      }
+    }
+  }
+}

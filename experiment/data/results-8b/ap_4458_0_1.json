@@ -1,0 +1,482 @@
+{
+  "task_001": {
+    "pair_id": "ap_4458_0_1",
+    "task_id": "task_001",
+    "task": "What does the Arkansas lawmaker want to expand? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "The Arkansas lawmaker wants to expand indecent exposure laws.",
+    "true_new_answer": "The Arkansas lawmaker wants to expand the state's indecent exposure law.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 722,
+          "cached_tokens": 64,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 723,
+          "cached_tokens": 86,
+          "completion_tokens": 15,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The Arkansas lawmaker wants to expand the state's indecent exposure law.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 723,
+            "cached_tokens": 86,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.1499989088624716e-05
+      },
+      "text_diff": {
+        "answer": "The Arkansas lawmaker wants to expand the state's indecent exposure law.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 723,
+            "cached_tokens": 86,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.4899997040629387e-05
+      },
+      "distance": {
+        "answer": "The Arkansas lawmaker wants to expand indecent exposure laws.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.004605791527754046 is within threshold 0.1",
+        "normalized_distance": 0.004605791527754046,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.569999535102397e-05
+      },
+      "provenance": {
+        "answer": "The Arkansas lawmaker wants to expand the state's indecent exposure law.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [1]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 723,
+            "cached_tokens": 86,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.9099999917671084e-05,
+        "provenance_usage": {
+          "llm_calls": 17,
+          "usage": [
+            {
+              "prompt_tokens": 299,
+              "cached_tokens": 66,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 285,
+              "cached_tokens": 249,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 253,
+              "cached_tokens": 217,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 237,
+              "cached_tokens": 201,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 209,
+              "cached_tokens": 173,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 176,
+              "cached_tokens": 120,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 191,
+              "cached_tokens": 155,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 176,
+              "cached_tokens": 175,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 129,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 176,
+              "cached_tokens": 175,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 130,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 176,
+              "cached_tokens": 175,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 130,
+              "cached_tokens": 129,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 20.63046669999312
+        },
+        "provenance_idxs": [
+          1
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The Arkansas lawmaker wants to expand the state's indecent exposure law.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [1]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 723,
+            "cached_tokens": 86,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.2099993657320738e-05,
+        "provenance_usage": {
+          "llm_calls": 17,
+          "usage": [
+            {
+              "prompt_tokens": 299,
+              "cached_tokens": 66,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 285,
+              "cached_tokens": 249,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 253,
+              "cached_tokens": 217,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 237,
+              "cached_tokens": 201,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 176,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 209,
+              "cached_tokens": 173,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 176,
+              "cached_tokens": 120,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 191,
+              "cached_tokens": 155,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 176,
+              "cached_tokens": 175,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 129,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 176,
+              "cached_tokens": 175,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 130,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 176,
+              "cached_tokens": 175,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 130,
+              "cached_tokens": 129,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 20.63046669999312
+        },
+        "provenance_idxs": [
+          1
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_4458_0_1",
+    "task_id": "task_002",
+    "task": "How many convictions were there for violations of Arkansas' current indecent exposure law from 2013 to 2015? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Seven convictions.",
+    "true_new_answer": "Seven convictions.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 741,
+          "cached_tokens": 690,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 742,
+          "cached_tokens": 691,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Seven convictions.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 742,
+            "cached_tokens": 691,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.8499995348975062e-05
+      },
+      "text_diff": {
+        "answer": "Seven convictions.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 742,
+            "cached_tokens": 691,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.0399991879239678e-05
+      },
+      "distance": {
+        "answer": "Seven convictions.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.004605791527754046 is within threshold 0.1",
+        "normalized_distance": 0.004605791527754046,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.269998705945909e-05
+      },
+      "provenance": {
+        "answer": "Seven convictions.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.0799994925037026e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 173,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.5775501000025542
+        },
+        "provenance_idxs": [
+          11
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Seven convictions.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.820000761654228e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 173,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.5775501000025542
+        },
+        "provenance_idxs": [
+          11
+        ]
+      }
+    }
+  }
+}

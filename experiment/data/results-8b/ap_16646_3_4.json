@@ -1,0 +1,496 @@
+{
+  "task_001": {
+    "pair_id": "ap_16646_3_4",
+    "task_id": "task_001",
+    "task": "What is the fact-checking website similar to Snopes.com that the embassy partners with? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "AfricaCheck",
+    "true_new_answer": "AfricaCheck",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1001,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1001,
+          "cached_tokens": 868,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "AfricaCheck",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1001,
+            "cached_tokens": 868,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.2899996363557875e-05
+      },
+      "text_diff": {
+        "answer": "AfricaCheck",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1001,
+            "cached_tokens": 868,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 7.299997378140688e-06
+      },
+      "distance": {
+        "answer": "AfricaCheck",
+        "recomputed": false,
+        "reason": "Normalized distance 0.005151805268704051 is within threshold 0.1",
+        "normalized_distance": 0.005151805268704051,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.2899999748915434e-05
+      },
+      "provenance": {
+        "answer": "AfricaCheck",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [23]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1001,
+            "cached_tokens": 868,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.3600001693703234e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 146,
+              "cached_tokens": 64,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 146,
+              "cached_tokens": 145,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.9989617000101134
+        },
+        "provenance_idxs": [
+          23
+        ]
+      },
+      "provenance_aware": {
+        "answer": "AfricaCheck",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [23]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1001,
+            "cached_tokens": 868,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.5199999324977398e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 146,
+              "cached_tokens": 64,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 161,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 146,
+              "cached_tokens": 145,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.9989617000101134
+        },
+        "provenance_idxs": [
+          23
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_16646_3_4",
+    "task_id": "task_002",
+    "task": "Where is the U.S. government focusing its efforts to combat fake news? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "The U.S. government is focusing its efforts in Kenya.",
+    "true_new_answer": "The U.S. government is focusing its efforts in Kenya.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 998,
+          "cached_tokens": 868,
+          "completion_tokens": 13,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 998,
+          "cached_tokens": 868,
+          "completion_tokens": 13,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The U.S. government is focusing its efforts in Kenya.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 998,
+            "cached_tokens": 868,
+            "completion_tokens": 13,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.6699996194802225e-05
+      },
+      "text_diff": {
+        "answer": "The U.S. government is focusing its efforts in Kenya.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 998,
+            "cached_tokens": 868,
+            "completion_tokens": 13,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.800008799880743e-06
+      },
+      "distance": {
+        "answer": "The U.S. government is focusing its efforts in Kenya.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.005151805268704051 is within threshold 0.1",
+        "normalized_distance": 0.005151805268704051,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.9499991796910763e-05
+      },
+      "provenance": {
+        "answer": "The U.S. government is focusing its efforts in Kenya.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 9.499999578110874e-06,
+        "provenance_usage": {
+          "llm_calls": 18,
+          "usage": [
+            {
+              "prompt_tokens": 482,
+              "cached_tokens": 66,
+              "completion_tokens": 17,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 149,
+              "cached_tokens": 1,
+              "completion_tokens": 21,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 187,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 268,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 294,
+              "cached_tokens": 226,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 268,
+              "cached_tokens": 226,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 224,
+              "cached_tokens": 182,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 158,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 171,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 158,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 26.615413999999873
+        },
+        "provenance_idxs": [
+          2,
+          3
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The U.S. government is focusing its efforts in Kenya.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.580000389367342e-05,
+        "provenance_usage": {
+          "llm_calls": 18,
+          "usage": [
+            {
+              "prompt_tokens": 482,
+              "cached_tokens": 66,
+              "completion_tokens": 17,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 149,
+              "cached_tokens": 1,
+              "completion_tokens": 21,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 187,
+              "cached_tokens": 112,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 268,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 294,
+              "cached_tokens": 226,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 268,
+              "cached_tokens": 226,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 224,
+              "cached_tokens": 182,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 158,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 171,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 158,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 26.615413999999873
+        },
+        "provenance_idxs": [
+          2,
+          3
+        ]
+      }
+    }
+  }
+}

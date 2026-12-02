@@ -1,0 +1,724 @@
+{
+  "task_001": {
+    "pair_id": "ap_5865_0_1",
+    "task_id": "task_001",
+    "task": "What kind of behavior did the New York Times report detail? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "The New York Times report detailed alleged unpleasant behavior.",
+    "true_new_answer": "The New York Times reported detailed allegations of abusive behavior.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1408,
+          "cached_tokens": 64,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1408,
+          "cached_tokens": 186,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The New York Times reported detailed allegations of abusive behavior.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1408,
+            "cached_tokens": 186,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.4900000425986946e-05
+      },
+      "text_diff": {
+        "answer": "The New York Times reported detailed allegations of abusive behavior.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1408,
+            "cached_tokens": 186,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.3199998647905886e-05
+      },
+      "distance": {
+        "answer": "The New York Times report detailed alleged unpleasant behavior.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.00128276640255486 is within threshold 0.1",
+        "normalized_distance": 0.00128276640255486,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.9700011257082224e-05
+      },
+      "provenance": {
+        "answer": "The New York Times reported detailed allegations of abusive behavior.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [2]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1408,
+            "cached_tokens": 186,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.2299995180219412e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 1,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 165,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.5923439000034705
+        },
+        "provenance_idxs": [
+          2
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The New York Times reported detailed allegations of abusive behavior.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [2]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1408,
+            "cached_tokens": 186,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.1900006686337292e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 1,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 166,
+              "cached_tokens": 165,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.5923439000034705
+        },
+        "provenance_idxs": [
+          2
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_5865_0_1",
+    "task_id": "task_002",
+    "task": "Which company announced Ailes' departure last summer? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "21st Century Fox",
+    "true_new_answer": "21st Century Fox",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1406,
+          "cached_tokens": 1373,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1406,
+          "cached_tokens": 1373,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "21st Century Fox",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1406,
+            "cached_tokens": 1373,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.2800010154023767e-05
+      },
+      "text_diff": {
+        "answer": "21st Century Fox",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1406,
+            "cached_tokens": 1373,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 7.999988156370819e-06
+      },
+      "distance": {
+        "answer": "21st Century Fox",
+        "recomputed": false,
+        "reason": "Normalized distance 0.00128276640255486 is within threshold 0.1",
+        "normalized_distance": 0.00128276640255486,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.2899999748915434e-05
+      },
+      "provenance": {
+        "answer": "21st Century Fox",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 9.200011845678091e-06,
+        "provenance_usage": {
+          "llm_calls": 37,
+          "usage": [
+            {
+              "prompt_tokens": 1173,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 1147,
+              "cached_tokens": 1110,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 1129,
+              "cached_tokens": 1092,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 950,
+              "cached_tokens": 913,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 755,
+              "cached_tokens": 668,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 307,
+              "cached_tokens": 202,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 256,
+              "cached_tokens": 219,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 247,
+              "cached_tokens": 210,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 194,
+              "cached_tokens": 149,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 117,
+              "cached_tokens": 80,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 126,
+              "cached_tokens": 80,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 163,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 117,
+              "cached_tokens": 80,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 117,
+              "cached_tokens": 116,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 163,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 168,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 117,
+              "cached_tokens": 64,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 168,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 47.997961299988674
+        },
+        "provenance_idxs": [
+          6,
+          8
+        ]
+      },
+      "provenance_aware": {
+        "answer": "21st Century Fox",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.270000939257443e-05,
+        "provenance_usage": {
+          "llm_calls": 37,
+          "usage": [
+            {
+              "prompt_tokens": 1173,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 1147,
+              "cached_tokens": 1110,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 1129,
+              "cached_tokens": 1092,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 950,
+              "cached_tokens": 913,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 755,
+              "cached_tokens": 668,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 307,
+              "cached_tokens": 202,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 256,
+              "cached_tokens": 219,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 247,
+              "cached_tokens": 210,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 194,
+              "cached_tokens": 149,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 117,
+              "cached_tokens": 80,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 126,
+              "cached_tokens": 80,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 163,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 117,
+              "cached_tokens": 80,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 117,
+              "cached_tokens": 116,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 163,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 168,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 117,
+              "cached_tokens": 64,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 168,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 47.997961299988674
+        },
+        "provenance_idxs": [
+          6,
+          8
+        ]
+      }
+    }
+  }
+}

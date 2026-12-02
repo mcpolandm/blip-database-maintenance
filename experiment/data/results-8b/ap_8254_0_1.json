@@ -1,0 +1,314 @@
+{
+  "task_001": {
+    "pair_id": "ap_8254_0_1",
+    "task_id": "task_001",
+    "task": "What is the full name of the person who opened four pubs in Bab Sharqi? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Amro Touzani",
+    "true_new_answer": "Amro Tozan",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1311,
+          "cached_tokens": 64,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1309,
+          "cached_tokens": 857,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Amro Tozan",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1309,
+            "cached_tokens": 857,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 3.2800002372823656e-05
+      },
+      "text_diff": {
+        "answer": "Amro Tozan",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1309,
+            "cached_tokens": 857,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.1900003300979733e-05
+      },
+      "distance": {
+        "answer": "Amro Touzani",
+        "recomputed": false,
+        "reason": "Normalized distance 0.0023987188139219786 is within threshold 0.1",
+        "normalized_distance": 0.0023987188139219786,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.6600002204068005e-05
+      },
+      "provenance": {
+        "answer": "Amro Tozan",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [21]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1309,
+            "cached_tokens": 857,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.160000440198928e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 188,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.122789400003967
+        },
+        "provenance_idxs": [
+          21
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Amro Tozan",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [21]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1309,
+            "cached_tokens": 857,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.1100000594742596e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 189,
+              "cached_tokens": 188,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.122789400003967
+        },
+        "provenance_idxs": [
+          21
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_8254_0_1",
+    "task_id": "task_002",
+    "task": "What is Alya's profession? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Alya is a teacher.",
+    "true_new_answer": "Alya is a teacher.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1301,
+          "cached_tokens": 857,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1299,
+          "cached_tokens": 857,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Alya is a teacher.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1299,
+            "cached_tokens": 857,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.2599994079209864e-05
+      },
+      "text_diff": {
+        "answer": "Alya is a teacher.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1299,
+            "cached_tokens": 857,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.000002708286047e-06
+      },
+      "distance": {
+        "answer": "Alya is a teacher.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.0023987188139219786 is within threshold 0.1",
+        "normalized_distance": 0.0023987188139219786,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.370000584051013e-05
+      },
+      "provenance": {
+        "answer": "Alya is a teacher.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 9.700001101009548e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 141,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 141,
+              "cached_tokens": 140,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.057476200003293
+        },
+        "provenance_idxs": [
+          4
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Alya is a teacher.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.3800003216601908e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 141,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 141,
+              "cached_tokens": 140,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.057476200003293
+        },
+        "provenance_idxs": [
+          4
+        ]
+      }
+    }
+  }
+}

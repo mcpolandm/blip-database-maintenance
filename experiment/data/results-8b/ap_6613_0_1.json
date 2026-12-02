@@ -1,0 +1,412 @@
+{
+  "task_001": {
+    "pair_id": "ap_6613_0_1",
+    "task_id": "task_001",
+    "task": "How many doses can patients take home per week when they first start receiving methadone? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "One dose per week.",
+    "true_new_answer": "One dose per week.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1314,
+          "cached_tokens": 64,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1314,
+          "cached_tokens": 834,
+          "completion_tokens": 6,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "One dose per week.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1314,
+            "cached_tokens": 834,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 3.090000245720148e-05
+      },
+      "text_diff": {
+        "answer": "One dose per week.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1314,
+            "cached_tokens": 834,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.820000761654228e-05
+      },
+      "distance": {
+        "answer": "One dose per week.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.00124835144128553 is within threshold 0.1",
+        "normalized_distance": 0.00124835144128553,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 5.23999915458262e-05
+      },
+      "provenance": {
+        "answer": "One dose per week.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [29]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1314,
+            "cached_tokens": 834,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.9800008633174002e-05,
+        "provenance_usage": {
+          "llm_calls": 9,
+          "usage": [
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 94,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 94,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 134,
+              "cached_tokens": 64,
+              "completion_tokens": 25,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 13.589848000003258
+        },
+        "provenance_idxs": [
+          29,
+          30
+        ]
+      },
+      "provenance_aware": {
+        "answer": "One dose per week.",
+        "recomputed": true,
+        "reason": "Changed sentences overlap with provenance: [29]",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1314,
+            "cached_tokens": 834,
+            "completion_tokens": 6,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 3.270000161137432e-05,
+        "provenance_usage": {
+          "llm_calls": 9,
+          "usage": [
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 64,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 94,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 94,
+              "completion_tokens": 4,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 134,
+              "cached_tokens": 64,
+              "completion_tokens": 25,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 184,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 165,
+              "cached_tokens": 64,
+              "completion_tokens": 6,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 13.589848000003258
+        },
+        "provenance_idxs": [
+          29,
+          30
+        ]
+      }
+    }
+  },
+  "task_002": {
+    "pair_id": "ap_6613_0_1",
+    "task_id": "task_002",
+    "task": "What percentage of people treated at an opioid treatment center in Georgia last year came from out of state? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "One in five.",
+    "true_new_answer": "One in five.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1316,
+          "cached_tokens": 834,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1316,
+          "cached_tokens": 834,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "One in five.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1316,
+            "cached_tokens": 834,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.610000956337899e-05
+      },
+      "text_diff": {
+        "answer": "One in five.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1316,
+            "cached_tokens": 834,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.4999997802078724e-05
+      },
+      "distance": {
+        "answer": "One in five.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.00124835144128553 is within threshold 0.1",
+        "normalized_distance": 0.00124835144128553,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 4.6600005589425564e-05
+      },
+      "provenance": {
+        "answer": "One in five.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.6900001103058457e-05,
+        "provenance_usage": {
+          "llm_calls": 5,
+          "usage": [
+            {
+              "prompt_tokens": 188,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 122,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 7.104546100003063
+        },
+        "provenance_idxs": [
+          8
+        ]
+      },
+      "provenance_aware": {
+        "answer": "One in five.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.6699999580159783e-05,
+        "provenance_usage": {
+          "llm_calls": 5,
+          "usage": [
+            {
+              "prompt_tokens": 188,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 122,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 164,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 169,
+              "cached_tokens": 168,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 7.104546100003063
+        },
+        "provenance_idxs": [
+          8
+        ]
+      }
+    }
+  }
+}
