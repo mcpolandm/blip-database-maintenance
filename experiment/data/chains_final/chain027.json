@@ -2043,14 +2043,14 @@
    "start_step": 0
   },
   {
-   "task_id": "task_s1_001",
+   "task_id": "task_s0_001",
    "type": "extraction",
    "prompt": "Which countries' citizens were temporarily barred from coming to the U.S. according to Trump's initial action? Answer in as few words as possible.",
    "start_step": 0,
    "step_labels": [
     {
      "step": 1,
-     "from_task": "task_s1_001",
+     "from_task": "task_s0_001",
      "expected_old": "Iran, Iraq, Syria, Yemen, Somalia, Sudan and Libya",
      "expected_new": "Iran, Iraq, Syria, Yemen, Somalia, Sudan and Libya",
      "expected_flip": false,
@@ -2058,7 +2058,7 @@
     },
     {
      "step": 2,
-     "from_task": "task_s2_001",
+     "from_task": "task_s0_001",
      "expected_old": "Iran, Iraq, Syria, Yemen, Somalia, Sudan and Libya",
      "expected_new": "Iran, Iraq, Syria, Yemen, Somalia, Sudan and Libya",
      "expected_flip": false,
@@ -2071,7 +2071,7 @@
    "task_id": "task_s3_001",
    "type": "extraction",
    "prompt": "When was the new order expected to be issued according to the original statement? Answer in as few words as possible.",
-   "start_step": 0,
+   "start_step": 3,
    "step_labels": [
     {
      "step": 3,
