@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth066_12_13",
+    "task_id": "task_001",
+    "task": "When were Republican governors elected? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "In the 1970s and 1980s.",
+    "true_new_answer": "Republican governors were elected in the 1990s and early 2000s.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 800,
+          "cached_tokens": 64,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 851,
+          "cached_tokens": 767,
+          "completion_tokens": 22,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Republican governors were elected in the 1990s and early 2000s.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 851,
+            "cached_tokens": 767,
+            "completion_tokens": 22,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 3.3400021493434906e-05
+      },
+      "text_diff": {
+        "answer": "Republican governors were elected in the 1990s and early 2000s.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 851,
+            "cached_tokens": 767,
+            "completion_tokens": 22,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.279998105019331e-05
+      },
+      "distance": {
+        "answer": "In the 1970s and 1980s.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.037037037037037035 is within threshold 0.1",
+        "normalized_distance": 0.037037037037037035,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 4.150002496317029e-05
+      },
+      "provenance": {
+        "answer": "In the 1970s and 1980s.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.3500044587999582e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 148,
+              "cached_tokens": 64,
+              "completion_tokens": 17,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 187,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 148,
+              "cached_tokens": 147,
+              "completion_tokens": 17,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 6.277332799974829
+        },
+        "provenance_idxs": [
+          16
+        ]
+      },
+      "provenance_aware": {
+        "answer": "In the 1970s and 1980s.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.9700033590197563e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 148,
+              "cached_tokens": 64,
+              "completion_tokens": 17,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 187,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 148,
+              "cached_tokens": 147,
+              "completion_tokens": 17,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 6.277332799974829
+        },
+        "provenance_idxs": [
+          16
+        ]
+      }
+    }
+  }
+}

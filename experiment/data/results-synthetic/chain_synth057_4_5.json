@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth057_4_5",
+    "task_id": "task_001",
+    "task": "Has Dana been involved in every major crisis in the last couple of years according to Gene Rossi's statement? Answer yes or no.",
+    "task_type": "boolean",
+    "old_answer": "Yes",
+    "true_new_answer": "Yes",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1178,
+          "cached_tokens": 1177,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1199,
+          "cached_tokens": 117,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Yes",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1199,
+            "cached_tokens": 117,
+            "completion_tokens": 2,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 4.1499966755509377e-05
+      },
+      "text_diff": {
+        "answer": "Yes",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1199,
+            "cached_tokens": 117,
+            "completion_tokens": 2,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 1.6599951777607203e-05
+      },
+      "distance": {
+        "answer": "Yes",
+        "recomputed": false,
+        "reason": "Normalized distance 0.02857142857142857 is within threshold 0.1",
+        "normalized_distance": 0.02857142857142857,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 4.830001853406429e-05
+      },
+      "provenance": {
+        "answer": "Yes",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.73999578692019e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 151,
+              "cached_tokens": 150,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 0.9448560000164434
+        },
+        "provenance_idxs": [
+          17
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Yes",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 4.2199972085654736e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 151,
+              "cached_tokens": 150,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 0.9448560000164434
+        },
+        "provenance_idxs": [
+          17
+        ]
+      }
+    }
+  }
+}

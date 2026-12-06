@@ -1,0 +1,249 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth041_1_2",
+    "task_id": "task_001",
+    "task": "Did Senate President John Cullerton of Chicago abandon his earlier commitment to hold votes on key aspects of the so-called 'grand bargain', including an income-tax increase and property tax-freeze? Answer yes or no.",
+    "task_type": "boolean",
+    "old_answer": "Yes.",
+    "true_new_answer": "No.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 804,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 835,
+          "cached_tokens": 414,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "No.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 835,
+            "cached_tokens": 414,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.9799976143985987e-05
+      },
+      "text_diff": {
+        "answer": "No.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 835,
+            "cached_tokens": 414,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.0599964298307896e-05
+      },
+      "distance": {
+        "answer": "Yes.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.037037037037037035 is within threshold 0.1",
+        "normalized_distance": 0.037037037037037035,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.490003291517496e-05
+      },
+      "provenance": {
+        "answer": "Yes.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.3100041542202234e-05,
+        "provenance_usage": {
+          "llm_calls": 11,
+          "usage": [
+            {
+              "prompt_tokens": 317,
+              "cached_tokens": 64,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 272,
+              "cached_tokens": 210,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 225,
+              "cached_tokens": 163,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 198,
+              "cached_tokens": 136,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 101,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 162,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 8.606524400005583
+        },
+        "provenance_idxs": [
+          3
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Yes.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.319996176287532e-05,
+        "provenance_usage": {
+          "llm_calls": 11,
+          "usage": [
+            {
+              "prompt_tokens": 317,
+              "cached_tokens": 64,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 272,
+              "cached_tokens": 210,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 225,
+              "cached_tokens": 163,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 198,
+              "cached_tokens": 136,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 101,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 162,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 8.606524400005583
+        },
+        "provenance_idxs": [
+          3
+        ]
+      }
+    }
+  }
+}

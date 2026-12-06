@@ -5,7 +5,7 @@ from adjustText import adjust_text
 import matplotlib.pyplot as plt
 import numpy as np
 
-file_path = Path("data/analysis/summary.json")
+file_path = Path("data/analysis-8b/summary.json")
 
 with file_path.open("r", encoding="utf-8") as f:
     file_results = json.load(f)
@@ -195,7 +195,7 @@ def plot_execution_time(task_type):
     plt.show()
 
 def plot_distance_threshold_sweep():
-    sweep_path = Path("data/analysis/distance_threshold_sweep.csv")
+    sweep_path = Path("data/analysis-8b/distance_threshold_sweep.csv")
 
     if not sweep_path.exists():
         print("Distance threshold sweep file not found.")

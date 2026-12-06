@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth050_0_1",
+    "task_id": "task_001",
+    "task": "Did traffic deaths increase by 8 percent in the first nine months of the previous year according to the statement? Answer yes or no.",
+    "task_type": "boolean",
+    "old_answer": "Yes",
+    "true_new_answer": "Yes",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 587,
+          "cached_tokens": 553,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 618,
+          "cached_tokens": 228,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Yes",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 618,
+            "cached_tokens": 228,
+            "completion_tokens": 2,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 2.050003968179226e-05
+      },
+      "text_diff": {
+        "answer": "Yes",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 618,
+            "cached_tokens": 228,
+            "completion_tokens": 2,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 8.800008799880743e-06
+      },
+      "distance": {
+        "answer": "Yes",
+        "recomputed": false,
+        "reason": "Normalized distance 0.058823529411764705 is within threshold 0.1",
+        "normalized_distance": 0.058823529411764705,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.509997623041272e-05
+      },
+      "provenance": {
+        "answer": "Yes",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 9.7999582067132e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 118,
+              "cached_tokens": 84,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 151,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 118,
+              "cached_tokens": 117,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 1.3378073999774642
+        },
+        "provenance_idxs": [
+          8
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Yes",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.1400006264448166e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 118,
+              "cached_tokens": 84,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 151,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 118,
+              "cached_tokens": 117,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 1.3378073999774642
+        },
+        "provenance_idxs": [
+          8
+        ]
+      }
+    }
+  }
+}

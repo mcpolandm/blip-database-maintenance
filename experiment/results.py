@@ -13,8 +13,8 @@ import matplotlib.pyplot as plt
 # Configuration
 # --------------------------------------------------
 
-RESULTS_DIR = Path("data/results")
-OUTPUT_DIR = Path("data/analysis")
+RESULTS_DIR = Path("data/results-synthetic-8b")
+OUTPUT_DIR = Path("data/analysis-synthetic-8b")
 
 NOT_FOUND_MARKERS = (
     "not_found",

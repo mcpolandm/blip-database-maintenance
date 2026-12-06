@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth015_2_3",
+    "task_id": "task_001",
+    "task": "What was the U.S. trade deficit with South Korea last year? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "$17 billion",
+    "true_new_answer": "$20 billion (revised) or $17 billion (original).",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 653,
+          "cached_tokens": 64,
+          "completion_tokens": 5,
+          "model": "qwen3:4b-instruct"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 682,
+          "cached_tokens": 399,
+          "completion_tokens": 17,
+          "model": "qwen3:4b-instruct"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "$20 billion (revised) or $17 billion (original).",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 682,
+            "cached_tokens": 399,
+            "completion_tokens": 17,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 2.4300010409206152e-05
+      },
+      "text_diff": {
+        "answer": "$20 billion (revised) or $17 billion (original).",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 682,
+            "cached_tokens": 399,
+            "completion_tokens": 17,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 1.1300027836114168e-05
+      },
+      "distance": {
+        "answer": "$17 billion",
+        "recomputed": false,
+        "reason": "Normalized distance 0.047619047619047616 is within threshold 0.1",
+        "normalized_distance": 0.047619047619047616,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.880000440403819e-05
+      },
+      "provenance": {
+        "answer": "$17 billion",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.090002479031682e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 124,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 124,
+              "cached_tokens": 123,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 1.7871148999547586
+        },
+        "provenance_idxs": [
+          19
+        ]
+      },
+      "provenance_aware": {
+        "answer": "$17 billion",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.92999723367393e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 124,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 124,
+              "cached_tokens": 123,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 1.7871148999547586
+        },
+        "provenance_idxs": [
+          19
+        ]
+      }
+    }
+  }
+}

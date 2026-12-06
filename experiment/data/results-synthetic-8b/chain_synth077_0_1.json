@@ -1,0 +1,201 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth077_0_1",
+    "task_id": "task_001",
+    "task": "According to University of Georgia law professor Lori Ringhand, what characterizes the current political climate? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "The current political climate is marked by extreme partisan energy.",
+    "true_new_answer": "The current political climate is marked by extreme partisan energy.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1024,
+          "cached_tokens": 1023,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1048,
+          "cached_tokens": 978,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "The current political climate is marked by extreme partisan energy.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1048,
+            "cached_tokens": 978,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.4999957531690598e-05
+      },
+      "text_diff": {
+        "answer": "The current political climate is marked by extreme partisan energy.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1048,
+            "cached_tokens": 978,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.3199984095990658e-05
+      },
+      "distance": {
+        "answer": "The current political climate is marked by extreme partisan energy.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.027777777777777776 is within threshold 0.1",
+        "normalized_distance": 0.027777777777777776,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 6.689998554065824e-05
+      },
+      "provenance": {
+        "answer": "The current political climate is marked by extreme partisan energy.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.4199991710484028e-05,
+        "provenance_usage": {
+          "llm_calls": 7,
+          "usage": [
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 75,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 169,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 152,
+              "cached_tokens": 106,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 169,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 121,
+              "cached_tokens": 75,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 169,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 121,
+              "cached_tokens": 120,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.076089299982414
+        },
+        "provenance_idxs": [
+          2
+        ]
+      },
+      "provenance_aware": {
+        "answer": "The current political climate is marked by extreme partisan energy.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.3200002033263445e-05,
+        "provenance_usage": {
+          "llm_calls": 7,
+          "usage": [
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 75,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 169,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 152,
+              "cached_tokens": 106,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 169,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 121,
+              "cached_tokens": 75,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 170,
+              "cached_tokens": 169,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 121,
+              "cached_tokens": 120,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 5.076089299982414
+        },
+        "provenance_idxs": [
+          2
+        ]
+      }
+    }
+  }
+}

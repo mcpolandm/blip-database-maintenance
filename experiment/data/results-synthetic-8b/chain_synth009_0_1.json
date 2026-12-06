@@ -1,0 +1,227 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth009_0_1",
+    "task_id": "task_001",
+    "task": "Who agreed to act as their son's sureties? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Baratov's parents agreed to act as sureties.",
+    "true_new_answer": "Baratov's grandparents.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 969,
+          "cached_tokens": 64,
+          "completion_tokens": 13,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 992,
+          "cached_tokens": 110,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Baratov's grandparents.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 992,
+            "cached_tokens": 110,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.3800046872347593e-05
+      },
+      "text_diff": {
+        "answer": "Baratov's grandparents.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 992,
+            "cached_tokens": 110,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.1800031643360853e-05
+      },
+      "distance": {
+        "answer": "Baratov's parents agreed to act as sureties.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.030303030303030304 is within threshold 0.1",
+        "normalized_distance": 0.030303030303030304,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.139998832717538e-05
+      },
+      "provenance": {
+        "answer": "Baratov's parents agreed to act as sureties.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 6.699992809444666e-06,
+        "provenance_usage": {
+          "llm_calls": 9,
+          "usage": [
+            {
+              "prompt_tokens": 138,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 173,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 194,
+              "cached_tokens": 100,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 116,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 138,
+              "cached_tokens": 100,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 173,
+              "cached_tokens": 116,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 194,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 11.647268999950029
+        },
+        "provenance_idxs": [
+          6,
+          7
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Baratov's parents agreed to act as sureties.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.279998105019331e-05,
+        "provenance_usage": {
+          "llm_calls": 9,
+          "usage": [
+            {
+              "prompt_tokens": 138,
+              "cached_tokens": 64,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 173,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 194,
+              "cached_tokens": 100,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 182,
+              "cached_tokens": 116,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 138,
+              "cached_tokens": 100,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 173,
+              "cached_tokens": 116,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 157,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 194,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 11.647268999950029
+        },
+        "provenance_idxs": [
+          6,
+          7
+        ]
+      }
+    }
+  }
+}

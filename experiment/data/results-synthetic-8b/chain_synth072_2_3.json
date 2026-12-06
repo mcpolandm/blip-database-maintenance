@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth072_2_3",
+    "task_id": "task_001",
+    "task": "What percentage of his office's convictions were drug cases according to the Brennan Center analysis? Answer with the number only.",
+    "task_type": "extraction",
+    "old_answer": "40",
+    "true_new_answer": "35",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1248,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1283,
+          "cached_tokens": 1206,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "35",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1283,
+            "cached_tokens": 1206,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.8499966245144606e-05
+      },
+      "text_diff": {
+        "answer": "35",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1283,
+            "cached_tokens": 1206,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.2399978004395962e-05
+      },
+      "distance": {
+        "answer": "40",
+        "recomputed": false,
+        "reason": "Normalized distance 0.03125 is within threshold 0.1",
+        "normalized_distance": 0.03125,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.220001235604286e-05
+      },
+      "provenance": {
+        "answer": "40",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.160003012046218e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 64,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 138,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 4.218848600052297
+        },
+        "provenance_idxs": [
+          27
+        ]
+      },
+      "provenance_aware": {
+        "answer": "40",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.3100001271814108e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 64,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 163,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 139,
+              "cached_tokens": 138,
+              "completion_tokens": 3,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 4.218848600052297
+        },
+        "provenance_idxs": [
+          27
+        ]
+      }
+    }
+  }
+}

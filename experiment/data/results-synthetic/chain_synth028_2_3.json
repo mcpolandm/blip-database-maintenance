@@ -1,0 +1,123 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth028_2_3",
+    "task_id": "task_001",
+    "task": "Does the Bureau of Prisons budget account for about one-third of the department's overall $29 billion spending plan according to the statement? Answer yes or no.",
+    "task_type": "boolean",
+    "old_answer": "Answer: yes",
+    "true_new_answer": "Answer: yes",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1250,
+          "cached_tokens": 1249,
+          "completion_tokens": 4,
+          "model": "qwen3:4b-instruct"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1277,
+          "cached_tokens": 686,
+          "completion_tokens": 4,
+          "model": "qwen3:4b-instruct"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Answer: yes",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1277,
+            "cached_tokens": 686,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 3.2800016924738884e-05
+      },
+      "text_diff": {
+        "answer": "Answer: yes",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1277,
+            "cached_tokens": 686,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 9.700015652924776e-06
+      },
+      "distance": {
+        "answer": "Answer: yes",
+        "recomputed": false,
+        "reason": "Normalized distance 0.03125 is within threshold 0.1",
+        "normalized_distance": 0.03125,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.880000440403819e-05
+      },
+      "provenance": {
+        "answer": "Answer: yes",
+        "recomputed": true,
+        "reason": "Provenance unavailable; recomputing",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1277,
+            "cached_tokens": 686,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 9.399955160915852e-06,
+        "provenance_usage": {
+          "llm_calls": null,
+          "usage": [],
+          "skipped": true,
+          "reason": "Full text answer not found for pair chain_synth028_2_3",
+          "wall_time_seconds": 5.446081599977333
+        },
+        "provenance_idxs": null
+      },
+      "provenance_aware": {
+        "answer": "Answer: yes",
+        "recomputed": true,
+        "reason": "Old answer was negative or not found; document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1277,
+            "cached_tokens": 686,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 3.789999755099416e-05,
+        "provenance_usage": {
+          "llm_calls": null,
+          "usage": [],
+          "skipped": true,
+          "reason": "Full text answer not found for pair chain_synth028_2_3",
+          "wall_time_seconds": 5.446081599977333
+        },
+        "provenance_idxs": null
+      }
+    }
+  }
+}

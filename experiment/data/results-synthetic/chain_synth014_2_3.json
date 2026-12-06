@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth014_2_3",
+    "task_id": "task_001",
+    "task": "What year's cattle grazing amount is compared to the current amount? Answer with the number only.",
+    "task_type": "extraction",
+    "old_answer": "1996",
+    "true_new_answer": "1996",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 572,
+          "cached_tokens": 571,
+          "completion_tokens": 5,
+          "model": "qwen3:4b-instruct"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 598,
+          "cached_tokens": 317,
+          "completion_tokens": 5,
+          "model": "qwen3:4b-instruct"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "1996",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 598,
+            "cached_tokens": 317,
+            "completion_tokens": 5,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 2.3800006601959467e-05
+      },
+      "text_diff": {
+        "answer": "1996",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 598,
+            "cached_tokens": 317,
+            "completion_tokens": 5,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 1.0000017937272787e-05
+      },
+      "distance": {
+        "answer": "1996",
+        "recomputed": false,
+        "reason": "Normalized distance 0.05555555555555555 is within threshold 0.1",
+        "normalized_distance": 0.05555555555555555,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 6.509997183457017e-05
+      },
+      "provenance": {
+        "answer": "1996",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.1199968867003918e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 141,
+              "cached_tokens": 140,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 141,
+              "cached_tokens": 140,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 0.9819410999771208
+        },
+        "provenance_idxs": [
+          16
+        ]
+      },
+      "provenance_aware": {
+        "answer": "1996",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.910002902150154e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 141,
+              "cached_tokens": 140,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 158,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 141,
+              "cached_tokens": 140,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 0.9819410999771208
+        },
+        "provenance_idxs": [
+          16
+        ]
+      }
+    }
+  }
+}

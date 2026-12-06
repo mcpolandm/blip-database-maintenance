@@ -1,0 +1,177 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth078_0_1",
+    "task_id": "task_001",
+    "task": "According to University of Georgia law professor Lori Ringhand, what characterizes the current political climate? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Extreme partisan energy.",
+    "true_new_answer": "Heightened ideological alignment",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1016,
+          "cached_tokens": 978,
+          "completion_tokens": 5,
+          "model": "qwen3:4b-instruct"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1052,
+          "cached_tokens": 1051,
+          "completion_tokens": 5,
+          "model": "qwen3:4b-instruct"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Heightened ideological alignment",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1052,
+            "cached_tokens": 1051,
+            "completion_tokens": 5,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 2.459995448589325e-05
+      },
+      "text_diff": {
+        "answer": "Heightened ideological alignment",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1052,
+            "cached_tokens": 1051,
+            "completion_tokens": 5,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "wall_time_seconds": 1.309998333454132e-05
+      },
+      "distance": {
+        "answer": "Extreme partisan energy.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.027777777777777776 is within threshold 0.1",
+        "normalized_distance": 0.027777777777777776,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 4.0599959902465343e-05
+      },
+      "provenance": {
+        "answer": "Extreme partisan energy.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.4399993233382702e-05,
+        "provenance_usage": {
+          "llm_calls": 5,
+          "usage": [
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 75,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 155,
+              "cached_tokens": 154,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 113,
+              "cached_tokens": 75,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 155,
+              "cached_tokens": 154,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 113,
+              "cached_tokens": 112,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 1.6580115999677218
+        },
+        "provenance_idxs": [
+          2
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Extreme partisan energy.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.2199994418770075e-05,
+        "provenance_usage": {
+          "llm_calls": 5,
+          "usage": [
+            {
+              "prompt_tokens": 131,
+              "cached_tokens": 75,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 155,
+              "cached_tokens": 154,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 113,
+              "cached_tokens": 75,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 155,
+              "cached_tokens": 154,
+              "completion_tokens": 2,
+              "model": "qwen3:4b-instruct"
+            },
+            {
+              "prompt_tokens": 113,
+              "cached_tokens": 112,
+              "completion_tokens": 5,
+              "model": "qwen3:4b-instruct"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 1.6580115999677218
+        },
+        "provenance_idxs": [
+          2
+        ]
+      }
+    }
+  }
+}

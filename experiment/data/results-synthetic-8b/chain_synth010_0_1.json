@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth010_0_1",
+    "task_id": "task_001",
+    "task": "Who agreed to act as their son's sureties? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Baratov's parents.",
+    "true_new_answer": "Baratov's parents.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 969,
+          "cached_tokens": 968,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 991,
+          "cached_tokens": 931,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Baratov's parents.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 991,
+            "cached_tokens": 931,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.7499958630651236e-05
+      },
+      "text_diff": {
+        "answer": "Baratov's parents.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 991,
+            "cached_tokens": 931,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 8.800008799880743e-06
+      },
+      "distance": {
+        "answer": "Baratov's parents.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.030303030303030304 is within threshold 0.1",
+        "normalized_distance": 0.030303030303030304,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.7499976567924023e-05
+      },
+      "provenance": {
+        "answer": "Baratov's parents.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 9.400013368576765e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 138,
+              "cached_tokens": 100,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 138,
+              "cached_tokens": 137,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 4.725171099998988
+        },
+        "provenance_idxs": [
+          6
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Baratov's parents.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.4599994756281376e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 138,
+              "cached_tokens": 100,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 138,
+              "cached_tokens": 137,
+              "completion_tokens": 7,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 4.725171099998988
+        },
+        "provenance_idxs": [
+          6
+        ]
+      }
+    }
+  }
+}

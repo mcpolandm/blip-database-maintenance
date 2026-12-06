@@ -81,7 +81,7 @@ def run_task(pair, task, strategy, ranker, llm):
 
 
 def master():
-    pairs = load_document_pairs(Path("data/initial_docs"))
+    pairs = load_document_pairs(Path("data/synthetic_pairs"))
 
     cfg = load_config()
     llm = LLMClient(cfg)
@@ -99,7 +99,7 @@ def master():
             task_result = run_task(pair, task, strategy, ranker, llm)
             results[task["task_id"]] = task_result
 
-        output_path = Path("data/results") / f"{pair['pair_id']}.json"
+        output_path = Path("data/results-synthetic-8b") / f"{pair['pair_id']}.json"
 
         with output_path.open("w", encoding="utf-8") as f:
             json.dump(results, f, indent=2, ensure_ascii=False)

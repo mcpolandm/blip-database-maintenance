@@ -1,0 +1,431 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth060_0_1",
+    "task_id": "task_001",
+    "task": "How many documents did WikiLeaks release last month according to the article? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "WikiLeaks released nearly 8,000 documents last month.",
+    "true_new_answer": "WikiLeaks released approximately 4,000 documents last month.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 785,
+          "cached_tokens": 64,
+          "completion_tokens": 15,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 822,
+          "cached_tokens": 101,
+          "completion_tokens": 15,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "WikiLeaks released approximately 4,000 documents last month.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 822,
+            "cached_tokens": 101,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.5800021830946207e-05
+      },
+      "text_diff": {
+        "answer": "WikiLeaks released approximately 4,000 documents last month.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 822,
+            "cached_tokens": 101,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.4800054486840963e-05
+      },
+      "distance": {
+        "answer": "WikiLeaks released nearly 8,000 documents last month.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.045454545454545456 is within threshold 0.1",
+        "normalized_distance": 0.045454545454545456,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 4.320003790780902e-05
+      },
+      "provenance": {
+        "answer": "WikiLeaks released nearly 8,000 documents last month.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.4099990949034691e-05,
+        "provenance_usage": {
+          "llm_calls": 26,
+          "usage": [
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 64,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 141,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 177,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 197,
+              "cached_tokens": 102,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 229,
+              "cached_tokens": 103,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 262,
+              "cached_tokens": 135,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 274,
+              "cached_tokens": 64,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 219,
+              "cached_tokens": 179,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 179,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 186,
+              "cached_tokens": 146,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 179,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 148,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 134,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 181,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 102,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 134,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 29.468665099993814
+        },
+        "provenance_idxs": [
+          7,
+          8
+        ]
+      },
+      "provenance_aware": {
+        "answer": "WikiLeaks released nearly 8,000 documents last month.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.4200009647756815e-05,
+        "provenance_usage": {
+          "llm_calls": 26,
+          "usage": [
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 64,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 141,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 177,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 197,
+              "cached_tokens": 102,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 229,
+              "cached_tokens": 103,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 262,
+              "cached_tokens": 135,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 178,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 274,
+              "cached_tokens": 64,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 219,
+              "cached_tokens": 179,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 179,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 186,
+              "cached_tokens": 146,
+              "completion_tokens": 14,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 179,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 148,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 183,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 174,
+              "cached_tokens": 134,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 181,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 102,
+              "completion_tokens": 12,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 135,
+              "cached_tokens": 134,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 178,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 29.468665099993814
+        },
+        "provenance_idxs": [
+          7,
+          8
+        ]
+      }
+    }
+  }
+}

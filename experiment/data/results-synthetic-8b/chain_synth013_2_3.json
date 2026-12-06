@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth013_2_3",
+    "task_id": "task_001",
+    "task": "What year's cattle grazing amount is compared to the current amount? Answer with the number only.",
+    "task_type": "extraction",
+    "old_answer": "1996",
+    "true_new_answer": "2005",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 580,
+          "cached_tokens": 64,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 611,
+          "cached_tokens": 137,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "2005",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 611,
+            "cached_tokens": 137,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.0400020983070135e-05
+      },
+      "text_diff": {
+        "answer": "2005",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 611,
+            "cached_tokens": 137,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 4.999979864805937e-06
+      },
+      "distance": {
+        "answer": "1996",
+        "recomputed": false,
+        "reason": "Normalized distance 0.05555555555555555 is within threshold 0.1",
+        "normalized_distance": 0.05555555555555555,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.4200009647756815e-05
+      },
+      "provenance": {
+        "answer": "1996",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 4.8999791033566e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 149,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 149,
+              "cached_tokens": 148,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.4796726999920793
+        },
+        "provenance_idxs": [
+          16
+        ]
+      },
+      "provenance_aware": {
+        "answer": "1996",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 9.400013368576765e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 149,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 149,
+              "cached_tokens": 148,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 3.4796726999920793
+        },
+        "provenance_idxs": [
+          16
+        ]
+      }
+    }
+  }
+}

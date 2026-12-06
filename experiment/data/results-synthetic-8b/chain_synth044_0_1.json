@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth044_0_1",
+    "task_id": "task_001",
+    "task": "What is the maximum cost of AFS's one-year program in the U.S.? Answer with the number only.",
+    "task_type": "extraction",
+    "old_answer": "$16,000",
+    "true_new_answer": "$16,000",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1143,
+          "cached_tokens": 1101,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1176,
+          "cached_tokens": 313,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "$16,000",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1176,
+            "cached_tokens": 313,
+            "completion_tokens": 8,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 2.1099986042827368e-05
+      },
+      "text_diff": {
+        "answer": "$16,000",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1176,
+            "cached_tokens": 313,
+            "completion_tokens": 8,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.090002479031682e-05
+      },
+      "distance": {
+        "answer": "$16,000",
+        "recomputed": false,
+        "reason": "Normalized distance 0.038461538461538464 is within threshold 0.1",
+        "normalized_distance": 0.038461538461538464,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.619998460635543e-05
+      },
+      "provenance": {
+        "answer": "$16,000",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.1699972674250603e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 136,
+              "cached_tokens": 135,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 171,
+              "cached_tokens": 170,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 136,
+              "cached_tokens": 135,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 2.782790599972941
+        },
+        "provenance_idxs": [
+          12
+        ]
+      },
+      "provenance_aware": {
+        "answer": "$16,000",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.899997005239129e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 136,
+              "cached_tokens": 135,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 171,
+              "cached_tokens": 170,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 136,
+              "cached_tokens": 135,
+              "completion_tokens": 8,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 2.782790599972941
+        },
+        "provenance_idxs": [
+          12
+        ]
+      }
+    }
+  }
+}

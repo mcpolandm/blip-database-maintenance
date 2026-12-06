@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth024_2_3",
+    "task_id": "task_001",
+    "task": "How much electricity is the Koshe waste-to-energy facility expected to generate upon completion? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "50 megawatts of electricity.",
+    "true_new_answer": "50 megawatts of electricity.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 710,
+          "cached_tokens": 709,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 731,
+          "cached_tokens": 381,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "50 megawatts of electricity.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 731,
+            "cached_tokens": 381,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.5300000086426735e-05
+      },
+      "text_diff": {
+        "answer": "50 megawatts of electricity.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 731,
+            "cached_tokens": 381,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 7.199996616691351e-06
+      },
+      "distance": {
+        "answer": "50 megawatts of electricity.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.043478260869565216 is within threshold 0.1",
+        "normalized_distance": 0.043478260869565216,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 2.6800029445439577e-05
+      },
+      "provenance": {
+        "answer": "50 megawatts of electricity.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 8.400005754083395e-06,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 141,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 173,
+              "cached_tokens": 172,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 141,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 2.966040899977088
+        },
+        "provenance_idxs": [
+          20
+        ]
+      },
+      "provenance_aware": {
+        "answer": "50 megawatts of electricity.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.3000040780752897e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 141,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 173,
+              "cached_tokens": 172,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 142,
+              "cached_tokens": 141,
+              "completion_tokens": 9,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 2.966040899977088
+        },
+        "provenance_idxs": [
+          20
+        ]
+      }
+    }
+  }
+}

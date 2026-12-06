@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth020_7_8",
+    "task_id": "task_001",
+    "task": "In what year did Fields report for basic training? Answer with the number only.",
+    "task_type": "extraction",
+    "old_answer": "2015",
+    "true_new_answer": "2015",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 935,
+          "cached_tokens": 900,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 952,
+          "cached_tokens": 111,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "2015",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 952,
+            "cached_tokens": 111,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.8199963960796595e-05
+      },
+      "text_diff": {
+        "answer": "2015",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 952,
+            "cached_tokens": 111,
+            "completion_tokens": 5,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 9.700015652924776e-06
+      },
+      "distance": {
+        "answer": "2015",
+        "recomputed": false,
+        "reason": "Normalized distance 0.041666666666666664 is within threshold 0.1",
+        "normalized_distance": 0.041666666666666664,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.0499999411404133e-05
+      },
+      "provenance": {
+        "answer": "2015",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.0400020983070135e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 160,
+              "cached_tokens": 159,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 166,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 160,
+              "cached_tokens": 159,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 2.1040981999831274
+        },
+        "provenance_idxs": [
+          18
+        ]
+      },
+      "provenance_aware": {
+        "answer": "2015",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.7200014553964138e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 160,
+              "cached_tokens": 159,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 167,
+              "cached_tokens": 166,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 160,
+              "cached_tokens": 159,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 2.1040981999831274
+        },
+        "provenance_idxs": [
+          18
+        ]
+      }
+    }
+  }
+}

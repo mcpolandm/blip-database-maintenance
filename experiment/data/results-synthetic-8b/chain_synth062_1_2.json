@@ -1,0 +1,153 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth062_1_2",
+    "task_id": "task_001",
+    "task": "How many additional tons of carbon dioxide could be released annually if withdrawal occurs? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Up to 3 billion additional tons of carbon dioxide could be released annually.",
+    "true_new_answer": "Up to 3 billion tons.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1263,
+          "cached_tokens": 64,
+          "completion_tokens": 16,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1297,
+          "cached_tokens": 113,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Up to 3 billion tons.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1297,
+            "cached_tokens": 113,
+            "completion_tokens": 8,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 3.519997699186206e-05
+      },
+      "text_diff": {
+        "answer": "Up to 3 billion tons.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1297,
+            "cached_tokens": 113,
+            "completion_tokens": 8,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.279998105019331e-05
+      },
+      "distance": {
+        "answer": "Up to 3 billion additional tons of carbon dioxide could be released annually.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.041666666666666664 is within threshold 0.1",
+        "normalized_distance": 0.041666666666666664,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.6699988413602114e-05
+      },
+      "provenance": {
+        "answer": "Up to 3 billion additional tons of carbon dioxide could be released annually.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.3899989426136017e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 140,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 140,
+              "cached_tokens": 139,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 6.641294900036883
+        },
+        "provenance_idxs": [
+          21
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Up to 3 billion additional tons of carbon dioxide could be released annually.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.9899976905435324e-05,
+        "provenance_usage": {
+          "llm_calls": 3,
+          "usage": [
+            {
+              "prompt_tokens": 140,
+              "cached_tokens": 64,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 185,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 140,
+              "cached_tokens": 139,
+              "completion_tokens": 16,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 6.641294900036883
+        },
+        "provenance_idxs": [
+          21
+        ]
+      }
+    }
+  }
+}

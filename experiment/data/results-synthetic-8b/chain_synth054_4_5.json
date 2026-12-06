@@ -1,0 +1,335 @@
+{
+  "task_001": {
+    "pair_id": "chain_synth054_4_5",
+    "task_id": "task_001",
+    "task": "How long did Gene Rossi work alongside Boente? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "old_answer": "Gene Rossi worked alongside Boente for 21 years.",
+    "true_new_answer": "Gene Rossi worked alongside Boente for 23 years.",
+    "shared_cost": {
+      "old_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1178,
+          "cached_tokens": 64,
+          "completion_tokens": 13,
+          "model": "qwen3:8b"
+        }
+      },
+      "new_task": {
+        "llm_calls": 1,
+        "usage": {
+          "prompt_tokens": 1201,
+          "cached_tokens": 117,
+          "completion_tokens": 13,
+          "model": "qwen3:8b"
+        }
+      }
+    },
+    "policies": {
+      "recompute": {
+        "answer": "Gene Rossi worked alongside Boente for 23 years.",
+        "recomputed": true,
+        "reason": "Always recompute",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1201,
+            "cached_tokens": 117,
+            "completion_tokens": 13,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.8899969290941954e-05
+      },
+      "text_diff": {
+        "answer": "Gene Rossi worked alongside Boente for 23 years.",
+        "recomputed": true,
+        "reason": "Document contains changes",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1201,
+            "cached_tokens": 117,
+            "completion_tokens": 13,
+            "model": "qwen3:8b"
+          }
+        },
+        "wall_time_seconds": 1.0499963536858559e-05
+      },
+      "distance": {
+        "answer": "Gene Rossi worked alongside Boente for 21 years.",
+        "recomputed": false,
+        "reason": "Normalized distance 0.02857142857142857 is within threshold 0.1",
+        "normalized_distance": 0.02857142857142857,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 3.1400006264448166e-05
+      },
+      "provenance": {
+        "answer": "Gene Rossi worked alongside Boente for 21 years.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.1100026313215494e-05,
+        "provenance_usage": {
+          "llm_calls": 18,
+          "usage": [
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 255,
+              "cached_tokens": 64,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 138,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 196,
+              "cached_tokens": 80,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 181,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 239,
+              "cached_tokens": 122,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 179,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 122,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 179,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 21.63279559998773
+        },
+        "provenance_idxs": [
+          17,
+          31
+        ]
+      },
+      "provenance_aware": {
+        "answer": "Gene Rossi worked alongside Boente for 21 years.",
+        "recomputed": false,
+        "reason": "No changed old sentences overlap with provenance",
+        "normalized_distance": null,
+        "usage": {
+          "llm_calls": 0,
+          "usage": {}
+        },
+        "wall_time_seconds": 1.8300022929906845e-05,
+        "provenance_usage": {
+          "llm_calls": 18,
+          "usage": [
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 64,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 113,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 64,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 255,
+              "cached_tokens": 64,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 175,
+              "cached_tokens": 138,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 196,
+              "cached_tokens": 80,
+              "completion_tokens": 15,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 181,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 239,
+              "cached_tokens": 122,
+              "completion_tokens": 13,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 179,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 179,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 159,
+              "cached_tokens": 122,
+              "completion_tokens": 5,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 172,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 180,
+              "cached_tokens": 179,
+              "completion_tokens": 11,
+              "model": "qwen3:8b"
+            },
+            {
+              "prompt_tokens": 177,
+              "cached_tokens": 111,
+              "completion_tokens": 2,
+              "model": "qwen3:8b"
+            }
+          ],
+          "skipped": false,
+          "wall_time_seconds": 21.63279559998773
+        },
+        "provenance_idxs": [
+          17,
+          31
+        ]
+      }
+    }
+  }
+}
