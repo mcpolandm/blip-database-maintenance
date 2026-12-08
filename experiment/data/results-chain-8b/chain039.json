@@ -1,0 +1,572 @@
+{
+  "task_001": {
+    "chain_id": "chain039",
+    "task_id": "task_001",
+    "task": "What event has everyone benefited from according to Noel? Answer with the number only.",
+    "task_type": "extraction",
+    "initial_answer": "420",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1425,
+        "cached_tokens": 64,
+        "completion_tokens": 4,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      48
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 11,
+      "usage": [
+        {
+          "prompt_tokens": 189,
+          "cached_tokens": 64,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 165,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 174,
+          "cached_tokens": 139,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 170,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 170,
+          "cached_tokens": 121,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 165,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 132,
+          "cached_tokens": 83,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 165,
+          "cached_tokens": 164,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 113,
+          "cached_tokens": 64,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 165,
+          "cached_tokens": 164,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 113,
+          "cached_tokens": 112,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 10.967380599933676
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "420",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1426,
+            "cached_tokens": 64,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "420",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1426,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.7400092221796513e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "420",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1426,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.6200006939470768e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "420",
+            "recomputed": false,
+            "reason": "Normalized distance 0.001358458285777285 is within threshold 0.03",
+            "normalized_distance": 0.001358458285777285,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 5.010003224015236e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "420",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.7200014553964138e-05,
+            "provenance_idxs": [
+              48
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "420",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.4400069378316402e-05,
+            "provenance_idxs": [
+              48
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 4,
+        "true_new_answer": "420",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1426,
+            "cached_tokens": 1253,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "420",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1426,
+                "cached_tokens": 1253,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.7300015315413475e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "420",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1426,
+                "cached_tokens": 1253,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 9.999959729611874e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "420",
+            "recomputed": false,
+            "reason": "Normalized distance 0.0031283885055224748 is within threshold 0.03",
+            "normalized_distance": 0.0031283885055224748,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.859998494386673e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "420",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.1999974958598614e-05,
+            "provenance_idxs": [
+              48
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "420",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.580000389367342e-05,
+            "provenance_idxs": [
+              48
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "task_s1_001": {
+    "chain_id": "chain039",
+    "task_id": "task_s1_001",
+    "task": "What is the name of the seasonal ale released by Lagunitas Brewing Co.? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "\"The Wados Special Ale\"",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1433,
+        "cached_tokens": 1395,
+        "completion_tokens": 7,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      43
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 134,
+          "cached_tokens": 64,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 169,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 134,
+          "cached_tokens": 133,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 5.399062899989076
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "\"The Wados Special Ale\"",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1434,
+            "cached_tokens": 1253,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "\"The Wados Special Ale\"",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1434,
+                "cached_tokens": 1253,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.7999980375170708e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "\"The Wados Special Ale\"",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1434,
+                "cached_tokens": 1253,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.2099935449659824e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "\"The Wados Special Ale\"",
+            "recomputed": false,
+            "reason": "Normalized distance 0.001358458285777285 is within threshold 0.03",
+            "normalized_distance": 0.001358458285777285,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 6.600003689527512e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "\"The Wados Special Ale\"",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.789990346878767e-05,
+            "provenance_idxs": [
+              43
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "\"The Wados Special Ale\"",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.3700064048171043e-05,
+            "provenance_idxs": [
+              43
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 4,
+        "true_new_answer": "\"The Waldos Special Ale\"",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1434,
+            "cached_tokens": 1253,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "\"The Waldos Special Ale\"",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1434,
+                "cached_tokens": 1253,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.3699947632849216e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "\"The Waldos Special Ale\"",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1434,
+                "cached_tokens": 1253,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.5099998563528061e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "\"The Wados Special Ale\"",
+            "recomputed": false,
+            "reason": "Normalized distance 0.0031283885055224748 is within threshold 0.03",
+            "normalized_distance": 0.0031283885055224748,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.3199979700148106e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "\"The Waldos Special Ale\"",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [43]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1434,
+                "cached_tokens": 1253,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.6999972760677338e-05,
+            "provenance_idxs": [
+              43
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 134,
+                  "cached_tokens": 84,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 169,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 134,
+                  "cached_tokens": 133,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 5.347571699996479
+            }
+          },
+          "provenance_aware": {
+            "answer": "\"The Waldos Special Ale\"",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [43]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1434,
+                "cached_tokens": 1253,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.4800032153725624e-05,
+            "provenance_idxs": [
+              43
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 134,
+                  "cached_tokens": 84,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 169,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 134,
+                  "cached_tokens": 133,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 5.347571699996479
+            }
+          }
+        }
+      }
+    ]
+  }
+}

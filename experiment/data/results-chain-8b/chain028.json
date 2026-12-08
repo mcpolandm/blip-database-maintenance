@@ -1,0 +1,2277 @@
+{
+  "task_001": {
+    "chain_id": "chain028",
+    "task_id": "task_001",
+    "task": "What is the status of Raqqa in relation to the IS group? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Raqqa is the de facto capital of the IS group.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 618,
+        "cached_tokens": 64,
+        "completion_tokens": 14,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      9
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 140,
+          "cached_tokens": 64,
+          "completion_tokens": 14,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 177,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 140,
+          "cached_tokens": 139,
+          "completion_tokens": 14,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 5.2983577999984846
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Raqqa is the de facto capital of the IS group.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 618,
+            "cached_tokens": 403,
+            "completion_tokens": 14,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 403,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.1200045011937618e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 403,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.999944500625134e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.005646346990515127 is within threshold 0.03",
+            "normalized_distance": 0.005646346990515127,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.370002377778292e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 403,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.8000020645558834e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 140,
+                  "cached_tokens": 94,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 140,
+                  "cached_tokens": 139,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.557558099972084
+            }
+          },
+          "provenance_aware": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 403,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.0299921743571758e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 140,
+                  "cached_tokens": 94,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 140,
+                  "cached_tokens": 139,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.557558099972084
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Raqqa is the de facto capital of the IS group.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 621,
+            "cached_tokens": 338,
+            "completion_tokens": 14,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 621,
+                "cached_tokens": 338,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.6700010746717453e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 621,
+                "cached_tokens": 338,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.6000578701496124e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.018354632294236926 is within threshold 0.03",
+            "normalized_distance": 0.018354632294236926,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.8499984182417393e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 9.899958968162537e-06,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Raqqa is the de facto capital of the IS group.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.5300000086426735e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "task_002": {
+    "chain_id": "chain028",
+    "task_id": "task_002",
+    "task": "When were most of the receipts from? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Most of the receipts were from early 2016.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 613,
+        "cached_tokens": 338,
+        "completion_tokens": 14,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      4
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 141,
+          "cached_tokens": 64,
+          "completion_tokens": 14,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 181,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 141,
+          "cached_tokens": 140,
+          "completion_tokens": 14,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 5.084055099985562
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Most of the receipts were from early 2016.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 613,
+            "cached_tokens": 403,
+            "completion_tokens": 14,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 613,
+                "cached_tokens": 403,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.7700018361210823e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 613,
+                "cached_tokens": 403,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.0999376475811005e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.005646346990515127 is within threshold 0.03",
+            "normalized_distance": 0.005646346990515127,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.8399983420968056e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 8.800067007541656e-06,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.4599994756281376e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Most of the receipts were from early 2016.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 616,
+            "cached_tokens": 338,
+            "completion_tokens": 14,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 616,
+                "cached_tokens": 338,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.4499993994832039e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 616,
+                "cached_tokens": 338,
+                "completion_tokens": 14,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 5.199923180043697e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.018354632294236926 is within threshold 0.03",
+            "normalized_distance": 0.018354632294236926,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.0700041204690933e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 6.9999368861317635e-06,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Most of the receipts were from early 2016.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.1500087566673756e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_001": {
+    "chain_id": "chain028",
+    "task_id": "bool_001",
+    "task": "Is Raqqa considered the de facto capital of the IS group? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 614,
+        "cached_tokens": 338,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      9
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 136,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 136,
+          "cached_tokens": 135,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 3.0417686000000685
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 614,
+            "cached_tokens": 403,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 614,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.4899997040629387e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 614,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.3999399319291115e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.005646346990515127 is within threshold 0.03",
+            "normalized_distance": 0.005646346990515127,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.8699985705316067e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 614,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.350006252527237e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 94,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 135,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.13590979995206
+            }
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 614,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.8700102120637894e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 94,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 135,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.13590979995206
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 617,
+            "cached_tokens": 338,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 617,
+                "cached_tokens": 338,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.8400023691356182e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 617,
+                "cached_tokens": 338,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.9200029782950878e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.018354632294236926 is within threshold 0.03",
+            "normalized_distance": 0.018354632294236926,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.15000070258975e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 9.200070053339005e-06,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.7499976567924023e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_002": {
+    "chain_id": "chain028",
+    "task_id": "bool_002",
+    "task": "Were most of the receipts from early 2016? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 615,
+        "cached_tokens": 338,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      4
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 143,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 143,
+          "cached_tokens": 142,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 2.781877200002782
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 615,
+            "cached_tokens": 403,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 615,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.300009898841381e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 615,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 9.00006853044033e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.005646346990515127 is within threshold 0.03",
+            "normalized_distance": 0.005646346990515127,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.4799956008791924e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 8.599949069321156e-06,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.1900050342082977e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 618,
+            "cached_tokens": 338,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 338,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.0400038920342922e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 338,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.899943739175797e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.018354632294236926 is within threshold 0.03",
+            "normalized_distance": 0.018354632294236926,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.50000336766243e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.009996049106121e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.290001768618822e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_003": {
+    "chain_id": "chain028",
+    "task_id": "bool_003",
+    "task": "Were most of the receipts from mid-2017? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "No.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 615,
+        "cached_tokens": 338,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      4
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 143,
+          "cached_tokens": 116,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 143,
+          "cached_tokens": 142,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 3.6968024000525475
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 615,
+            "cached_tokens": 403,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 615,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.729997504502535e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 615,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.8400023691356182e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.005646346990515127 is within threshold 0.03",
+            "normalized_distance": 0.005646346990515127,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.529999569058418e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.479999627918005e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 615,
+                "cached_tokens": 403,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.9599952287971973e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 143,
+                  "cached_tokens": 142,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 143,
+                  "cached_tokens": 142,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.1776644999627024
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 618,
+            "cached_tokens": 338,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 338,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.210005186498165e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 338,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.109996810555458e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.018354632294236926 is within threshold 0.03",
+            "normalized_distance": 0.018354632294236926,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.6199926398694515e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.0699965059757233e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 618,
+                "cached_tokens": 338,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.290001768618822e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 143,
+                  "cached_tokens": 142,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 143,
+                  "cached_tokens": 142,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.070513700018637
+            }
+          }
+        }
+      }
+    ]
+  },
+  "task_s1_001": {
+    "chain_id": "chain028",
+    "task_id": "task_s1_001",
+    "task": "What was the cost of the six-hour drive in Iraqi Dinars? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "The six-hour drive cost 29,000 Iraqi Dinars.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 619,
+        "cached_tokens": 338,
+        "completion_tokens": 17,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": null,
+    "initial_provenance_usage": {
+      "llm_calls": null,
+      "usage": [],
+      "skipped": true,
+      "reason": "Full text answer not found for pair chain028_0_1",
+      "wall_time_seconds": 23.654662699904293
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "The six-hour drive cost 29,000 Iraqi Dinars.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 619,
+            "cached_tokens": 403,
+            "completion_tokens": 17,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "The six-hour drive cost 29,000 Iraqi Dinars.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 619,
+                "cached_tokens": 403,
+                "completion_tokens": 17,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.7300015315413475e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "The six-hour drive cost 29,000 Iraqi Dinars.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 619,
+                "cached_tokens": 403,
+                "completion_tokens": 17,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.4999406933784485e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "The six-hour drive cost 29,000 Iraqi Dinars.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.005646346990515127 is within threshold 0.03",
+            "normalized_distance": 0.005646346990515127,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.2400013878941536e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "The six-hour drive cost 29,000 Iraqi Dinars.",
+            "recomputed": true,
+            "reason": "Provenance unavailable; recomputing",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 619,
+                "cached_tokens": 403,
+                "completion_tokens": 17,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.200054824352264e-06,
+            "provenance_idxs": null,
+            "provenance_usage": {
+              "llm_calls": null,
+              "usage": [],
+              "skipped": true,
+              "reason": "Full text answer not found for pair chain028_0_1",
+              "wall_time_seconds": 18.927003699936904
+            }
+          },
+          "provenance_aware": {
+            "answer": "The six-hour drive cost 29,000 Iraqi Dinars.",
+            "recomputed": true,
+            "reason": "Provenance unavailable; recomputing",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 619,
+                "cached_tokens": 403,
+                "completion_tokens": 17,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.6900012269616127e-05,
+            "provenance_idxs": null,
+            "provenance_usage": {
+              "llm_calls": null,
+              "usage": [],
+              "skipped": true,
+              "reason": "Full text answer not found for pair chain028_0_1",
+              "wall_time_seconds": 18.927003699936904
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "The cost was 29,000 Iraqi Dinars.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 622,
+            "cached_tokens": 338,
+            "completion_tokens": 15,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "The cost was 29,000 Iraqi Dinars.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 622,
+                "cached_tokens": 338,
+                "completion_tokens": 15,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.7300015315413475e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "The cost was 29,000 Iraqi Dinars.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 622,
+                "cached_tokens": 338,
+                "completion_tokens": 15,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 6.9999368861317635e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "The six-hour drive cost 29,000 Iraqi Dinars.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.018354632294236926 is within threshold 0.03",
+            "normalized_distance": 0.018354632294236926,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.729997504502535e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "The cost was 29,000 Iraqi Dinars.",
+            "recomputed": true,
+            "reason": "Provenance unavailable; recomputing",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 622,
+                "cached_tokens": 338,
+                "completion_tokens": 15,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 5.600042641162872e-06,
+            "provenance_idxs": [
+              7
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 129,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 180,
+                  "cached_tokens": 127,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 129,
+                  "cached_tokens": 128,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.463163699954748
+            }
+          },
+          "provenance_aware": {
+            "answer": "The cost was 29,000 Iraqi Dinars.",
+            "recomputed": true,
+            "reason": "Provenance unavailable; recomputing",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 622,
+                "cached_tokens": 338,
+                "completion_tokens": 15,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.4599994756281376e-05,
+            "provenance_idxs": [
+              7
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 129,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 180,
+                  "cached_tokens": 127,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 129,
+                  "cached_tokens": 128,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.463163699954748
+            }
+          }
+        }
+      }
+    ]
+  },
+  "task_s1_002": {
+    "chain_id": "chain028",
+    "task_id": "task_s1_002",
+    "task": "What has significantly shrunk over the past months in IS-held territory? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "The roads fighters once easily traveled by taxi in early 2016 are now dotted with government checkpoints and airstrike craters.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 619,
+        "cached_tokens": 338,
+        "completion_tokens": 28,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 61,
+      "usage": [
+        {
+          "prompt_tokens": 151,
+          "cached_tokens": 64,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 151,
+          "cached_tokens": 150,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 192,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 200,
+          "cached_tokens": 64,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 225,
+          "cached_tokens": 64,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 197,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 268,
+          "cached_tokens": 138,
+          "completion_tokens": 13,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 194,
+          "cached_tokens": 122,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 294,
+          "cached_tokens": 227,
+          "completion_tokens": 13,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 194,
+          "cached_tokens": 193,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 316,
+          "cached_tokens": 181,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 122,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 374,
+          "cached_tokens": 122,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 197,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 411,
+          "cached_tokens": 261,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 197,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 619,
+          "cached_tokens": 618,
+          "completion_tokens": 28,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 209,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 453,
+          "cached_tokens": 303,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 559,
+          "cached_tokens": 303,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 598,
+          "cached_tokens": 338,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 619,
+          "cached_tokens": 410,
+          "completion_tokens": 28,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 209,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 596,
+          "cached_tokens": 555,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 113,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 593,
+          "cached_tokens": 530,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 192,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 572,
+          "cached_tokens": 483,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 112,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 584,
+          "cached_tokens": 448,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 112,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 602,
+          "cached_tokens": 431,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 192,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 598,
+          "cached_tokens": 410,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 192,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 582,
+          "cached_tokens": 373,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 192,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 605,
+          "cached_tokens": 359,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 192,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 597,
+          "cached_tokens": 338,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 192,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 585,
+          "cached_tokens": 303,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 597,
+          "cached_tokens": 281,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 576,
+          "cached_tokens": 238,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 570,
+          "cached_tokens": 189,
+          "completion_tokens": 17,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 198,
+          "cached_tokens": 197,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 594,
+          "cached_tokens": 122,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 577,
+          "cached_tokens": 1,
+          "completion_tokens": 12,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 193,
+          "cached_tokens": 192,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 561,
+          "cached_tokens": 1,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 190,
+          "cached_tokens": 113,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 619,
+          "cached_tokens": 189,
+          "completion_tokens": 28,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 75.13555209990591
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "The roads in IS-held territory have significantly shrunk.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 619,
+            "cached_tokens": 403,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "The roads in IS-held territory have significantly shrunk.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 619,
+                "cached_tokens": 403,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.859990879893303e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "The roads in IS-held territory have significantly shrunk.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 619,
+                "cached_tokens": 403,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.400056347250938e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "The roads fighters once easily traveled by taxi in early 2016 are now dotted with government checkpoints and airstrike craters.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.005646346990515127 is within threshold 0.03",
+            "normalized_distance": 0.005646346990515127,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.5800039768218994e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "The roads in IS-held territory have significantly shrunk.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 619,
+                "cached_tokens": 403,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.780001912266016e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 1,
+                  "completion_tokens": 12,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 150,
+                  "completion_tokens": 12,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.718985399929807
+            }
+          },
+          "provenance_aware": {
+            "answer": "The roads in IS-held territory have significantly shrunk.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 619,
+                "cached_tokens": 403,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.810002140700817e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 1,
+                  "completion_tokens": 12,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 150,
+                  "completion_tokens": 12,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.718985399929807
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "The roads fighters once easily traveled by taxi in early 2016 are now dotted with government checkpoints and airstrike craters.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 622,
+            "cached_tokens": 338,
+            "completion_tokens": 28,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "The roads fighters once easily traveled by taxi in early 2016 are now dotted with government checkpoints and airstrike craters.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 622,
+                "cached_tokens": 338,
+                "completion_tokens": 28,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.1400086805224419e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "The roads fighters once easily traveled by taxi in early 2016 are now dotted with government checkpoints and airstrike craters.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 622,
+                "cached_tokens": 338,
+                "completion_tokens": 28,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 5.200039595365524e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "The roads fighters once easily traveled by taxi in early 2016 are now dotted with government checkpoints and airstrike craters.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.018354632294236926 is within threshold 0.03",
+            "normalized_distance": 0.018354632294236926,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.1700048819184303e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "The roads in IS-held territory have significantly shrunk.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 7.6000578701496124e-06,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "The roads in IS-held territory have significantly shrunk.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.0999967344105244e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  }
+}

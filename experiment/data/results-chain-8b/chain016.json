@@ -1,0 +1,1469 @@
+{
+  "task_001": {
+    "chain_id": "chain016",
+    "task_id": "task_001",
+    "task": "What channel did Mnuchin speak to? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Fox Business Channel",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1446,
+        "cached_tokens": 64,
+        "completion_tokens": 4,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      19
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 9,
+      "usage": [
+        {
+          "prompt_tokens": 204,
+          "cached_tokens": 64,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 149,
+          "cached_tokens": 113,
+          "completion_tokens": 14,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 172,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 184,
+          "cached_tokens": 94,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 155,
+          "cached_tokens": 64,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 162,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 155,
+          "cached_tokens": 154,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 9.932154800044373
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Fox Business Network",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1446,
+            "cached_tokens": 616,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Fox Business Network",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1446,
+                "cached_tokens": 616,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.4400069378316402e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Fox Business Network",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1446,
+                "cached_tokens": 616,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.2399978004395962e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Fox Business Channel",
+            "recomputed": false,
+            "reason": "Normalized distance 0.0007648698064782161 is within threshold 0.03",
+            "normalized_distance": 0.0007648698064782161,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.979991354048252e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Fox Business Network",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [19]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1446,
+                "cached_tokens": 616,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.5699962861835957e-05,
+            "provenance_idxs": [
+              19
+            ],
+            "provenance_usage": {
+              "llm_calls": 9,
+              "usage": [
+                {
+                  "prompt_tokens": 204,
+                  "cached_tokens": 94,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 163,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 149,
+                  "cached_tokens": 113,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 184,
+                  "cached_tokens": 94,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 163,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 155,
+                  "cached_tokens": 82,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 163,
+                  "cached_tokens": 162,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 155,
+                  "cached_tokens": 154,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 9.916820599930361
+            }
+          },
+          "provenance_aware": {
+            "answer": "Fox Business Network",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [19]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1446,
+                "cached_tokens": 616,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.0600040443241596e-05,
+            "provenance_idxs": [
+              19
+            ],
+            "provenance_usage": {
+              "llm_calls": 9,
+              "usage": [
+                {
+                  "prompt_tokens": 204,
+                  "cached_tokens": 94,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 163,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 149,
+                  "cached_tokens": 113,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 184,
+                  "cached_tokens": 94,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 163,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 155,
+                  "cached_tokens": 82,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 163,
+                  "cached_tokens": 162,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 155,
+                  "cached_tokens": 154,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 9.916820599930361
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Fox Business Network",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1523,
+            "cached_tokens": 1049,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Fox Business Network",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1523,
+                "cached_tokens": 1049,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.5799963623285294e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Fox Business Network",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1523,
+                "cached_tokens": 1049,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.4399993233382702e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Fox Business Network",
+            "recomputed": true,
+            "reason": "Normalized distance 0.04690907330563233 exceeds threshold 0.03",
+            "normalized_distance": 0.04690907330563233,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1523,
+                "cached_tokens": 1049,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.7900015488266945e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Fox Business Network",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.650000922381878e-05,
+            "provenance_idxs": [
+              19
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Fox Business Network",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.2400054149329662e-05,
+            "provenance_idxs": [
+              19
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "task_002": {
+    "chain_id": "chain016",
+    "task_id": "task_002",
+    "task": "Where did the Confederate flag fly for over 50 years? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "South Carolina Statehouse grounds.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1450,
+        "cached_tokens": 616,
+        "completion_tokens": 7,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      44
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 142,
+          "cached_tokens": 64,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 142,
+          "cached_tokens": 141,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 5.472652600030415
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "South Carolina Statehouse grounds.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1450,
+            "cached_tokens": 1049,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1450,
+                "cached_tokens": 1049,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.5700079277157784e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1450,
+                "cached_tokens": 1049,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.3899989426136017e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.0007648698064782161 is within threshold 0.03",
+            "normalized_distance": 0.0007648698064782161,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.469999112188816e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.650000922381878e-05,
+            "provenance_idxs": [
+              44
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.519995905458927e-05,
+            "provenance_idxs": [
+              44
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "South Carolina Statehouse grounds.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1527,
+            "cached_tokens": 1049,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1527,
+                "cached_tokens": 1049,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.3999949917197227e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1527,
+                "cached_tokens": 1049,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.5300000086426735e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.04690907330563233 exceeds threshold 0.03",
+            "normalized_distance": 0.04690907330563233,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1527,
+                "cached_tokens": 1049,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.179996903985739e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.750001683831215e-05,
+            "provenance_idxs": [
+              46
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "South Carolina Statehouse grounds.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.389994915574789e-05,
+            "provenance_idxs": [
+              46
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_001": {
+    "chain_id": "chain016",
+    "task_id": "bool_001",
+    "task": "Did Mnuchin speak to Fox Business Network? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1444,
+        "cached_tokens": 1414,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      19
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 153,
+          "cached_tokens": 82,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 153,
+          "cached_tokens": 152,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.791166799957864
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1444,
+            "cached_tokens": 1049,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1444,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.680001150816679e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1444,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.0499963536858559e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.0007648698064782161 is within threshold 0.03",
+            "normalized_distance": 0.0007648698064782161,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.5800039768218994e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [19]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1444,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.8700025975704193e-05,
+            "provenance_idxs": [
+              19
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 153,
+                  "cached_tokens": 82,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 153,
+                  "cached_tokens": 152,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.395265999948606
+            }
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [19]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1444,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.6199926398694515e-05,
+            "provenance_idxs": [
+              19
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 153,
+                  "cached_tokens": 82,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 153,
+                  "cached_tokens": 152,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.395265999948606
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1521,
+            "cached_tokens": 1049,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1521,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.729997504502535e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1521,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.5199999324977398e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.04690907330563233 exceeds threshold 0.03",
+            "normalized_distance": 0.04690907330563233,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1521,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.3199979700148106e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.750001683831215e-05,
+            "provenance_idxs": [
+              19
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.379998426884413e-05,
+            "provenance_idxs": [
+              19
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_002": {
+    "chain_id": "chain016",
+    "task_id": "bool_002",
+    "task": "Was the Confederate flag flying over the South Carolina Statehouse grounds for over 50 years? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1453,
+        "cached_tokens": 1414,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      44
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 145,
+          "cached_tokens": 106,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 145,
+          "cached_tokens": 144,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.53013440000359
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1453,
+            "cached_tokens": 1049,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1453,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.5700003132224083e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1453,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 9.400071576237679e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.0007648698064782161 is within threshold 0.03",
+            "normalized_distance": 0.0007648698064782161,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.7799978852272034e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.0899966582655907e-05,
+            "provenance_idxs": [
+              44
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.1499930880963802e-05,
+            "provenance_idxs": [
+              44
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1530,
+            "cached_tokens": 1049,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1530,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.2900057956576347e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1530,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.079996582120657e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.04690907330563233 exceeds threshold 0.03",
+            "normalized_distance": 0.04690907330563233,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1530,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.4100026823580265e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.309998333454132e-05,
+            "provenance_idxs": [
+              46
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.769993782043457e-05,
+            "provenance_idxs": [
+              46
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_003": {
+    "chain_id": "chain016",
+    "task_id": "bool_003",
+    "task": "Was the Confederate flag flown for over 50 years at the Georgia State Capitol grounds? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "No.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1452,
+        "cached_tokens": 1418,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      44
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 144,
+          "cached_tokens": 110,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 144,
+          "cached_tokens": 143,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.720524000003934
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1452,
+            "cached_tokens": 1049,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.6099965907633305e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.5600002370774746e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.0007648698064782161 is within threshold 0.03",
+            "normalized_distance": 0.0007648698064782161,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.3899985030293465e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.7300015315413475e-05,
+            "provenance_idxs": [
+              44
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.590004052966833e-05,
+            "provenance_idxs": [
+              44
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 144,
+                  "cached_tokens": 143,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 144,
+                  "cached_tokens": 143,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.1217825000640005
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1529,
+            "cached_tokens": 1049,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1529,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.510007470846176e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1529,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.479999627918005e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.04690907330563233 exceeds threshold 0.03",
+            "normalized_distance": 0.04690907330563233,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1529,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.990007098764181e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.719989813864231e-05,
+            "provenance_idxs": [
+              46
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1529,
+                "cached_tokens": 1049,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.4100026823580265e-05,
+            "provenance_idxs": [
+              46
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 144,
+                  "cached_tokens": 143,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 144,
+                  "cached_tokens": 143,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.6260388999944553
+            }
+          }
+        }
+      }
+    ]
+  }
+}

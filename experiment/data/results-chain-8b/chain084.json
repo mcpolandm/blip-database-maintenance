@@ -1,0 +1,2806 @@
+{
+  "task_001": {
+    "chain_id": "chain084",
+    "task_id": "task_001",
+    "task": "What did the judge do with the request? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "The judge has not yet ruled on the request.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 619,
+        "cached_tokens": 64,
+        "completion_tokens": 11,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      5
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 120,
+          "cached_tokens": 64,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 172,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 120,
+          "cached_tokens": 119,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.163189999992028
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "The judge denied the request.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 599,
+            "cached_tokens": 64,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "The judge denied the request.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 599,
+                "cached_tokens": 64,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.080004196614027e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "The judge denied the request.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 599,
+                "cached_tokens": 64,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 8.899951353669167e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "The judge denied the request.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.35276200015779563 exceeds threshold 0.03",
+            "normalized_distance": 0.35276200015779563,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 599,
+                "cached_tokens": 64,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.260001540184021e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "The judge denied the request.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [5]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 599,
+                "cached_tokens": 64,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.8900027498602867e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 5,
+              "usage": [
+                {
+                  "prompt_tokens": 157,
+                  "cached_tokens": 64,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 128,
+                  "cached_tokens": 92,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 165,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 128,
+                  "cached_tokens": 127,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.97383799997624
+            }
+          },
+          "provenance_aware": {
+            "answer": "The judge denied the request.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [5]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 599,
+                "cached_tokens": 64,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.9200029782950878e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 5,
+              "usage": [
+                {
+                  "prompt_tokens": 157,
+                  "cached_tokens": 64,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 128,
+                  "cached_tokens": 92,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 165,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 128,
+                  "cached_tokens": 127,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.97383799997624
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 3,
+        "version_new": 4,
+        "true_new_answer": "The judge denied the request.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 684,
+            "cached_tokens": 64,
+            "completion_tokens": 7,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "The judge denied the request.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 684,
+                "cached_tokens": 64,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.3500102795660496e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "The judge denied the request.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 684,
+                "cached_tokens": 64,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.70005863159895e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "The judge denied the request.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.16768667104329218 exceeds threshold 0.03",
+            "normalized_distance": 0.16768667104329218,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 684,
+                "cached_tokens": 64,
+                "completion_tokens": 7,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.8499984182417393e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "The judge denied the request.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 9.399955160915852e-06,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "The judge denied the request.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.4499993994832039e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "task_002": {
+    "chain_id": "chain084",
+    "task_id": "task_002",
+    "task": "What did Bruce Rauner criticize? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 617,
+        "cached_tokens": 589,
+        "completion_tokens": 12,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      7,
+      8
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 7,
+      "usage": [
+        {
+          "prompt_tokens": 152,
+          "cached_tokens": 64,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 176,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 108,
+          "cached_tokens": 64,
+          "completion_tokens": 7,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 172,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 141,
+          "cached_tokens": 64,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 174,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 152,
+          "cached_tokens": 74,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 7.95908950001467
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 597,
+            "cached_tokens": 569,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 597,
+                "cached_tokens": 569,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.8900027498602867e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 597,
+                "cached_tokens": 569,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 8.699949830770493e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.35276200015779563 exceeds threshold 0.03",
+            "normalized_distance": 0.35276200015779563,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 597,
+                "cached_tokens": 569,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.220008850097656e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [7, 8]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 597,
+                "cached_tokens": 569,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.9000104404985905e-05,
+            "provenance_idxs": [
+              6
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 132,
+                  "cached_tokens": 74,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 132,
+                  "cached_tokens": 131,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.476981599931605
+            }
+          },
+          "provenance_aware": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [7, 8]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 597,
+                "cached_tokens": 569,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.750009298324585e-05,
+            "provenance_idxs": [
+              6
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 132,
+                  "cached_tokens": 74,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 132,
+                  "cached_tokens": 131,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.476981599931605
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 3,
+        "version_new": 4,
+        "true_new_answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 682,
+            "cached_tokens": 654,
+            "completion_tokens": 12,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 682,
+                "cached_tokens": 654,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.9600032828748226e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 682,
+                "cached_tokens": 654,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 8.899951353669167e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.16768667104329218 exceeds threshold 0.03",
+            "normalized_distance": 0.16768667104329218,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 682,
+                "cached_tokens": 654,
+                "completion_tokens": 12,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.529999569058418e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.379998866468668e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Bruce Rauner criticized Lisa Madigan's legal move.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.780001912266016e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "task_003": {
+    "chain_id": "chain084",
+    "task_id": "task_003",
+    "task": "What is the AFSCME Council 31 planning to determine with the vote? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Whether members are willing to strike.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 627,
+        "cached_tokens": 588,
+        "completion_tokens": 8,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      18
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 5,
+      "usage": [
+        {
+          "prompt_tokens": 149,
+          "cached_tokens": 64,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 170,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 137,
+          "cached_tokens": 93,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 169,
+          "cached_tokens": 116,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 137,
+          "cached_tokens": 136,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 5.90712790004909
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Whether members are willing to strike.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 607,
+            "cached_tokens": 568,
+            "completion_tokens": 8,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 607,
+                "cached_tokens": 568,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.159993164241314e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 607,
+                "cached_tokens": 568,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 9.999959729611874e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.35276200015779563 exceeds threshold 0.03",
+            "normalized_distance": 0.35276200015779563,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 607,
+                "cached_tokens": 568,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.6800047382712364e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.3999990187585354e-05,
+            "provenance_idxs": [
+              17
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.019992098212242e-05,
+            "provenance_idxs": [
+              17
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 3,
+        "version_new": 4,
+        "true_new_answer": "Whether members are willing to strike.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 692,
+            "cached_tokens": 653,
+            "completion_tokens": 8,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 692,
+                "cached_tokens": 653,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.1300045773386955e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 692,
+                "cached_tokens": 653,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.0499963536858559e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.16768667104329218 exceeds threshold 0.03",
+            "normalized_distance": 0.16768667104329218,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 692,
+                "cached_tokens": 653,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.4800032153725624e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.1200085282325745e-05,
+            "provenance_idxs": [
+              20
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Whether members are willing to strike.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.889991108328104e-05,
+            "provenance_idxs": [
+              20
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_001": {
+    "chain_id": "chain084",
+    "task_id": "bool_001",
+    "task": "Did Bruce Rauner criticize Madigan's legal move? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 618,
+        "cached_tokens": 587,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      7
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 5,
+      "usage": [
+        {
+          "prompt_tokens": 153,
+          "cached_tokens": 74,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 109,
+          "cached_tokens": 74,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 109,
+          "cached_tokens": 108,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.003576699993573
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 598,
+            "cached_tokens": 567,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 598,
+                "cached_tokens": 567,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.850002445280552e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 598,
+                "cached_tokens": 567,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 9.00006853044033e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.35276200015779563 exceeds threshold 0.03",
+            "normalized_distance": 0.35276200015779563,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 598,
+                "cached_tokens": 567,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.569999873638153e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [7]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 598,
+                "cached_tokens": 567,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.059992402791977e-05,
+            "provenance_idxs": [
+              6
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 133,
+                  "cached_tokens": 74,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 133,
+                  "cached_tokens": 132,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.624855300062336
+            }
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [7]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 598,
+                "cached_tokens": 567,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.3400021493434906e-05,
+            "provenance_idxs": [
+              6
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 133,
+                  "cached_tokens": 74,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 133,
+                  "cached_tokens": 132,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.624855300062336
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 3,
+        "version_new": 4,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 683,
+            "cached_tokens": 652,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 683,
+                "cached_tokens": 652,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.259993925690651e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 683,
+                "cached_tokens": 652,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.2599979527294636e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.16768667104329218 exceeds threshold 0.03",
+            "normalized_distance": 0.16768667104329218,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 683,
+                "cached_tokens": 652,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.329998046159744e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.1499971151351929e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.4800032153725624e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_002": {
+    "chain_id": "chain084",
+    "task_id": "bool_002",
+    "task": "Did Bruce Rauner criticize Kaepernick's protests? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "No.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 616,
+        "cached_tokens": 592,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      7
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 19,
+      "usage": [
+        {
+          "prompt_tokens": 397,
+          "cached_tokens": 74,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 385,
+          "cached_tokens": 352,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 355,
+          "cached_tokens": 322,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 327,
+          "cached_tokens": 294,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 239,
+          "cached_tokens": 206,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 215,
+          "cached_tokens": 182,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 171,
+          "cached_tokens": 138,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 151,
+          "cached_tokens": 118,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 107,
+          "cached_tokens": 74,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 107,
+          "cached_tokens": 106,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 12.901486800052226
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 596,
+            "cached_tokens": 572,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 596,
+                "cached_tokens": 572,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.3400061763823032e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 596,
+                "cached_tokens": 572,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 8.800067007541656e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.35276200015779563 exceeds threshold 0.03",
+            "normalized_distance": 0.35276200015779563,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 596,
+                "cached_tokens": 572,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.560003824532032e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [7]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 596,
+                "cached_tokens": 572,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.0700041204690933e-05,
+            "provenance_idxs": [
+              6
+            ],
+            "provenance_usage": {
+              "llm_calls": 13,
+              "usage": [
+                {
+                  "prompt_tokens": 348,
+                  "cached_tokens": 74,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 336,
+                  "cached_tokens": 303,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 306,
+                  "cached_tokens": 273,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 278,
+                  "cached_tokens": 245,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 190,
+                  "cached_tokens": 157,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 131,
+                  "cached_tokens": 98,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 131,
+                  "cached_tokens": 130,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 8.970036500017159
+            }
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 596,
+                "cached_tokens": 572,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.509999416768551e-05,
+            "provenance_idxs": [
+              6
+            ],
+            "provenance_usage": {
+              "llm_calls": 13,
+              "usage": [
+                {
+                  "prompt_tokens": 348,
+                  "cached_tokens": 74,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 336,
+                  "cached_tokens": 303,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 306,
+                  "cached_tokens": 273,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 278,
+                  "cached_tokens": 245,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 190,
+                  "cached_tokens": 157,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 131,
+                  "cached_tokens": 98,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 131,
+                  "cached_tokens": 130,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 8.970036500017159
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 3,
+        "version_new": 4,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 681,
+            "cached_tokens": 657,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 681,
+                "cached_tokens": 657,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.110004425048828e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 681,
+                "cached_tokens": 657,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.3200100511312485e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.16768667104329218 exceeds threshold 0.03",
+            "normalized_distance": 0.16768667104329218,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 681,
+                "cached_tokens": 657,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.400002606213093e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.0899966582655907e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 681,
+                "cached_tokens": 657,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.070000093430281e-05,
+            "provenance_idxs": [
+              9
+            ],
+            "provenance_usage": {
+              "llm_calls": 19,
+              "usage": [
+                {
+                  "prompt_tokens": 436,
+                  "cached_tokens": 98,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 424,
+                  "cached_tokens": 391,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 394,
+                  "cached_tokens": 361,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 366,
+                  "cached_tokens": 333,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 278,
+                  "cached_tokens": 245,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 254,
+                  "cached_tokens": 221,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 210,
+                  "cached_tokens": 177,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 190,
+                  "cached_tokens": 157,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 131,
+                  "cached_tokens": 98,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 131,
+                  "cached_tokens": 130,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 12.91856799996458
+            }
+          }
+        }
+      }
+    ]
+  },
+  "bool_003": {
+    "chain_id": "chain084",
+    "task_id": "bool_003",
+    "task": "Are AFSCME Council 31 members voting if members are willing to walk out? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 625,
+        "cached_tokens": 587,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      18
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 5,
+      "usage": [
+        {
+          "prompt_tokens": 147,
+          "cached_tokens": 93,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 135,
+          "cached_tokens": 93,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 135,
+          "cached_tokens": 134,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.251031699939631
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 605,
+            "cached_tokens": 567,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 605,
+                "cached_tokens": 567,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.41999514400959e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 605,
+                "cached_tokens": 567,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 8.299946784973145e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.35276200015779563 exceeds threshold 0.03",
+            "normalized_distance": 0.35276200015779563,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 605,
+                "cached_tokens": 567,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.339998122304678e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.1899974197149277e-05,
+            "provenance_idxs": [
+              17
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.96000687032938e-05,
+            "provenance_idxs": [
+              17
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 3,
+        "version_new": 4,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 690,
+            "cached_tokens": 652,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 690,
+                "cached_tokens": 652,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.1200085282325745e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 690,
+                "cached_tokens": 652,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 5.800044164061546e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.16768667104329218 exceeds threshold 0.03",
+            "normalized_distance": 0.16768667104329218,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 690,
+                "cached_tokens": 652,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.0700041204690933e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 7.0999376475811005e-06,
+            "provenance_idxs": [
+              20
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.9400031305849552e-05,
+            "provenance_idxs": [
+              20
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_004": {
+    "chain_id": "chain084",
+    "task_id": "bool_004",
+    "task": "Are members of AFSCME Council 31 voting if members are willing to negotiate a new contract? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "No.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 628,
+        "cached_tokens": 588,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      18
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 5,
+      "usage": [
+        {
+          "prompt_tokens": 150,
+          "cached_tokens": 93,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 138,
+          "cached_tokens": 93,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 138,
+          "cached_tokens": 137,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.186777399969287
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 608,
+            "cached_tokens": 568,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 608,
+                "cached_tokens": 568,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.110004425048828e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 608,
+                "cached_tokens": 568,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 8.300063200294971e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.35276200015779563 exceeds threshold 0.03",
+            "normalized_distance": 0.35276200015779563,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 608,
+                "cached_tokens": 568,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.2100011594593525e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.1300086043775082e-05,
+            "provenance_idxs": [
+              17
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 608,
+                "cached_tokens": 568,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.8499984182417393e-05,
+            "provenance_idxs": [
+              17
+            ],
+            "provenance_usage": {
+              "llm_calls": 5,
+              "usage": [
+                {
+                  "prompt_tokens": 150,
+                  "cached_tokens": 93,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 93,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 137,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.8930607000365853
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 3,
+        "version_new": 4,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 693,
+            "cached_tokens": 653,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 693,
+                "cached_tokens": 653,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.9200029782950878e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 693,
+                "cached_tokens": 653,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 8.200062438845634e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.16768667104329218 exceeds threshold 0.03",
+            "normalized_distance": 0.16768667104329218,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 693,
+                "cached_tokens": 653,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.0099996365606785e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.009996049106121e-05,
+            "provenance_idxs": [
+              20
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 693,
+                "cached_tokens": 653,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.0099996365606785e-05,
+            "provenance_idxs": [
+              20
+            ],
+            "provenance_usage": {
+              "llm_calls": 5,
+              "usage": [
+                {
+                  "prompt_tokens": 150,
+                  "cached_tokens": 93,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 93,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 137,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.061803900054656
+            }
+          }
+        }
+      }
+    ]
+  },
+  "task_s1_001": {
+    "chain_id": "chain084",
+    "task_id": "task_s1_001",
+    "task": "What did Attorney General Lisa Madigan argue stopping pay would do? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Force lawmakers to reach a budget agreement.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 623,
+        "cached_tokens": 587,
+        "completion_tokens": 9,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      3
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 132,
+          "cached_tokens": 64,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 171,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 132,
+          "cached_tokens": 131,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.024357100017369
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Hasten a budget agreement.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 603,
+            "cached_tokens": 567,
+            "completion_tokens": 8,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 603,
+                "cached_tokens": 567,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.2799940779805183e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 603,
+                "cached_tokens": 567,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 9.399955160915852e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.35276200015779563 exceeds threshold 0.03",
+            "normalized_distance": 0.35276200015779563,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 603,
+                "cached_tokens": 567,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.660004585981369e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [3]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 603,
+                "cached_tokens": 567,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.1399930119514465e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 122,
+                  "cached_tokens": 64,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 122,
+                  "cached_tokens": 121,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.842825199943036
+            }
+          },
+          "provenance_aware": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [3]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 603,
+                "cached_tokens": 567,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.150004729628563e-05,
+            "provenance_idxs": [
+              4
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 122,
+                  "cached_tokens": 64,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 122,
+                  "cached_tokens": 121,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.842825199943036
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 3,
+        "version_new": 4,
+        "true_new_answer": "Hasten a budget agreement.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 688,
+            "cached_tokens": 652,
+            "completion_tokens": 8,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 688,
+                "cached_tokens": 652,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.0499923266470432e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 688,
+                "cached_tokens": 652,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 9.599956683814526e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.16768667104329218 exceeds threshold 0.03",
+            "normalized_distance": 0.16768667104329218,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 688,
+                "cached_tokens": 652,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.3400021493434906e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [4]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 688,
+                "cached_tokens": 652,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.8900027498602867e-05,
+            "provenance_idxs": [
+              7
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 115,
+                  "cached_tokens": 64,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 115,
+                  "cached_tokens": 114,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.716288900002837
+            }
+          },
+          "provenance_aware": {
+            "answer": "Hasten a budget agreement.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [4]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 688,
+                "cached_tokens": 652,
+                "completion_tokens": 8,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.159993164241314e-05,
+            "provenance_idxs": [
+              7
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 115,
+                  "cached_tokens": 64,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 115,
+                  "cached_tokens": 114,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.716288900002837
+            }
+          }
+        }
+      }
+    ]
+  }
+}

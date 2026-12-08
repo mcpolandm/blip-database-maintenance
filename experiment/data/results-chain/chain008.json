@@ -1,0 +1,2036 @@
+{
+  "task_001": {
+    "chain_id": "chain008",
+    "task_id": "task_001",
+    "task": "What remains in demand by hurricane victims on the island even months later? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Emergency tarps and plastic sheeting.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1447,
+        "cached_tokens": 64,
+        "completion_tokens": 9,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      0
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 18,
+      "usage": [
+        {
+          "prompt_tokens": 224,
+          "cached_tokens": 64,
+          "completion_tokens": 9,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 161,
+          "cached_tokens": 64,
+          "completion_tokens": 7,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 161,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 255,
+          "cached_tokens": 64,
+          "completion_tokens": 7,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 161,
+          "cached_tokens": 160,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 371,
+          "cached_tokens": 1,
+          "completion_tokens": 8,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 340,
+          "cached_tokens": 307,
+          "completion_tokens": 8,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 162,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 306,
+          "cached_tokens": 273,
+          "completion_tokens": 8,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 162,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 176,
+          "cached_tokens": 143,
+          "completion_tokens": 8,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 162,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 121,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 158,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 152,
+          "cached_tokens": 64,
+          "completion_tokens": 8,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 163,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 7.826838599983603
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Emergency tarps and plastic sheeting",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1440,
+            "cached_tokens": 119,
+            "completion_tokens": 8,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Emergency tarps and plastic sheeting",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1440,
+                "cached_tokens": 119,
+                "completion_tokens": 8,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.619996666908264e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Emergency tarps and plastic sheeting",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1440,
+                "cached_tokens": 119,
+                "completion_tokens": 8,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.5400000847876072e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.00913305086602252 is within threshold 0.03",
+            "normalized_distance": 0.00913305086602252,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.3899985030293465e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.650000922381878e-05,
+            "provenance_idxs": [
+              0
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.519995905458927e-05,
+            "provenance_idxs": [
+              0
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Emergency tarps and plastic sheeting.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1456,
+            "cached_tokens": 143,
+            "completion_tokens": 9,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1456,
+                "cached_tokens": 143,
+                "completion_tokens": 9,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.389994915574789e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1456,
+                "cached_tokens": 143,
+                "completion_tokens": 9,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.550000160932541e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.006042530201589648 is within threshold 0.03",
+            "normalized_distance": 0.006042530201589648,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.9899954572319984e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.6400008462369442e-05,
+            "provenance_idxs": [
+              0
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.329994458705187e-05,
+            "provenance_idxs": [
+              0
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 2,
+        "version_old": 3,
+        "version_new": 6,
+        "true_new_answer": "Emergency tarps and plastic sheeting.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1456,
+            "cached_tokens": 232,
+            "completion_tokens": 9,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1456,
+                "cached_tokens": 232,
+                "completion_tokens": 9,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.0499999411404133e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1456,
+                "cached_tokens": 232,
+                "completion_tokens": 9,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.6300007700920105e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.003118026892638565 is within threshold 0.03",
+            "normalized_distance": 0.003118026892638565,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 5.309993866831064e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.320006024092436e-05,
+            "provenance_idxs": [
+              0
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Emergency tarps and plastic sheeting.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.6399968191981316e-05,
+            "provenance_idxs": [
+              0
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_001": {
+    "chain_id": "chain008",
+    "task_id": "bool_001",
+    "task": "Do hurricane victims on the island remain in need of supplies even months later? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1445,
+        "cached_tokens": 1418,
+        "completion_tokens": 3,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      1
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 119,
+          "cached_tokens": 1,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 151,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 119,
+          "cached_tokens": 118,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 2.091255799983628
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1438,
+            "cached_tokens": 1411,
+            "completion_tokens": 3,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1438,
+                "cached_tokens": 1411,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.5399960577487946e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1438,
+                "cached_tokens": 1411,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.7900019884109497e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.00913305086602252 is within threshold 0.03",
+            "normalized_distance": 0.00913305086602252,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.780001472681761e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [1]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1438,
+                "cached_tokens": 1411,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.859998494386673e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 120,
+                  "cached_tokens": 88,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 150,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 120,
+                  "cached_tokens": 119,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.0008032000623643
+            }
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [1]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1438,
+                "cached_tokens": 1411,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.8899946957826614e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 120,
+                  "cached_tokens": 88,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 150,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 120,
+                  "cached_tokens": 119,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.0008032000623643
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1454,
+            "cached_tokens": 1427,
+            "completion_tokens": 3,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1454,
+                "cached_tokens": 1427,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.060000017285347e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1454,
+                "cached_tokens": 1427,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.7900019884109497e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.006042530201589648 is within threshold 0.03",
+            "normalized_distance": 0.006042530201589648,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 5.249993409961462e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [1]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1454,
+                "cached_tokens": 1427,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.889998722821474e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 119,
+                  "cached_tokens": 88,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 150,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 119,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.0788596000056714
+            }
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [1]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1454,
+                "cached_tokens": 1427,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 4.569999873638153e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 119,
+                  "cached_tokens": 88,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 150,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 119,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.0788596000056714
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 2,
+        "version_old": 3,
+        "version_new": 6,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1454,
+            "cached_tokens": 1427,
+            "completion_tokens": 3,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1454,
+                "cached_tokens": 1427,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.330002073198557e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1454,
+                "cached_tokens": 1427,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.0000035874545574e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.003118026892638565 is within threshold 0.03",
+            "normalized_distance": 0.003118026892638565,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 5.289993714541197e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.180004958063364e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.9200025387108326e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_002": {
+    "chain_id": "chain008",
+    "task_id": "bool_002",
+    "task": "Do hurricane victims on the island still need volunteers even months later? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "I cannot find the answer in the provided text.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1443,
+        "cached_tokens": 1424,
+        "completion_tokens": 11,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      1
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 117,
+          "cached_tokens": 98,
+          "completion_tokens": 11,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 117,
+          "cached_tokens": 116,
+          "completion_tokens": 11,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 2.7574420999735594
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "I cannot find the answer in the provided text.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1436,
+            "cached_tokens": 1417,
+            "completion_tokens": 11,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1436,
+                "cached_tokens": 1417,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.9999995604157448e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1436,
+                "cached_tokens": 1417,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.550000160932541e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.00913305086602252 is within threshold 0.03",
+            "normalized_distance": 0.00913305086602252,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 5.140004213899374e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [1]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1436,
+                "cached_tokens": 1417,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.6799971237778664e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 118,
+                  "cached_tokens": 88,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 118,
+                  "cached_tokens": 117,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.656785500003025
+            }
+          },
+          "provenance_aware": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1436,
+                "cached_tokens": 1417,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.320001997053623e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 118,
+                  "cached_tokens": 88,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 118,
+                  "cached_tokens": 117,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.656785500003025
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "I cannot find the answer in the provided text.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1452,
+            "cached_tokens": 1433,
+            "completion_tokens": 11,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1433,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.259993925690651e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1433,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.1399970389902592e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.006042530201589648 is within threshold 0.03",
+            "normalized_distance": 0.006042530201589648,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.7800054997205734e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [1]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1433,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.95999164134264e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 117,
+                  "cached_tokens": 88,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 117,
+                  "cached_tokens": 116,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.6738742999732494
+            }
+          },
+          "provenance_aware": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1433,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.5699962861835957e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 117,
+                  "cached_tokens": 88,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 117,
+                  "cached_tokens": 116,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.6738742999732494
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 2,
+        "version_old": 3,
+        "version_new": 6,
+        "true_new_answer": "I cannot find the answer in the provided text.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1452,
+            "cached_tokens": 1433,
+            "completion_tokens": 11,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1433,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.610008232295513e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1433,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.610000617802143e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.003118026892638565 is within threshold 0.03",
+            "normalized_distance": 0.003118026892638565,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.349998198449612e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.8200022168457508e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "I cannot find the answer in the provided text.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1433,
+                "completion_tokens": 11,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.899994771927595e-05,
+            "provenance_idxs": [
+              1
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 117,
+                  "cached_tokens": 116,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 117,
+                  "cached_tokens": 116,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.569536199909635
+            }
+          }
+        }
+      }
+    ]
+  },
+  "task_s1_001": {
+    "chain_id": "chain008",
+    "task_id": "task_s1_001",
+    "task": "On what date did FEMA cancel the contracts? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Nov. 6",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1442,
+        "cached_tokens": 1418,
+        "completion_tokens": 5,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      12
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 104,
+          "cached_tokens": 64,
+          "completion_tokens": 5,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 157,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 104,
+          "cached_tokens": 103,
+          "completion_tokens": 5,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 2.2560649999650195
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "November 6",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1435,
+            "cached_tokens": 1411,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "November 6",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1435,
+                "cached_tokens": 1411,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 4.700000863522291e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "November 6",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1435,
+                "cached_tokens": 1411,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.4099950678646564e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "Normalized distance 0.00913305086602252 is within threshold 0.03",
+            "normalized_distance": 0.00913305086602252,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 7.569999434053898e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.889998722821474e-05,
+            "provenance_idxs": [
+              12
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.779993858188391e-05,
+            "provenance_idxs": [
+              12
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "November 6",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1451,
+            "cached_tokens": 1427,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "November 6",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1451,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.8999911844730377e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "November 6",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1451,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.1100084520876408e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "Normalized distance 0.006042530201589648 is within threshold 0.03",
+            "normalized_distance": 0.006042530201589648,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.3400021493434906e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.2499978765845299e-05,
+            "provenance_idxs": [
+              12
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.9400031305849552e-05,
+            "provenance_idxs": [
+              12
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 2,
+        "version_old": 3,
+        "version_new": 6,
+        "true_new_answer": "November 6",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1451,
+            "cached_tokens": 1427,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "November 6",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1451,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.220001235604286e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "November 6",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1451,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.8400023691356182e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "Normalized distance 0.003118026892638565 is within threshold 0.03",
+            "normalized_distance": 0.003118026892638565,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.8200017772614956e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.9600032828748226e-05,
+            "provenance_idxs": [
+              12
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Nov. 6",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.759997732937336e-05,
+            "provenance_idxs": [
+              12
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "task_s2_001": {
+    "chain_id": "chain008",
+    "task_id": "task_s2_001",
+    "task": "When did the severe rainstorms cause widespread flooding? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Recent weeks.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1443,
+        "cached_tokens": 1418,
+        "completion_tokens": 4,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      5
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 113,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 153,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 113,
+          "cached_tokens": 112,
+          "completion_tokens": 3,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 2.0986240999773145
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Recent weeks.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1436,
+            "cached_tokens": 1411,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Recent weeks.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1436,
+                "cached_tokens": 1411,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.200001083314419e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Recent weeks.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1436,
+                "cached_tokens": 1411,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.7499900422990322e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Recent weeks.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.00913305086602252 is within threshold 0.03",
+            "normalized_distance": 0.00913305086602252,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 5.530007183551788e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Recent weeks.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.9299914129078388e-05,
+            "provenance_idxs": [
+              5
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Recent weeks.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.8199981898069382e-05,
+            "provenance_idxs": [
+              5
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Recent weeks.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1452,
+            "cached_tokens": 1427,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Recent weeks.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.1200045011937618e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Recent weeks.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.1500087566673756e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Recent weeks.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.006042530201589648 is within threshold 0.03",
+            "normalized_distance": 0.006042530201589648,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.3100095354020596e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Recent weeks.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.4299992471933365e-05,
+            "provenance_idxs": [
+              5
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Recent weeks.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.8299906514585018e-05,
+            "provenance_idxs": [
+              5
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 2,
+        "version_old": 3,
+        "version_new": 6,
+        "true_new_answer": "Recent weeks.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1452,
+            "cached_tokens": 1427,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Recent weeks.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.9200029782950878e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Recent weeks.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.109996810555458e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Recent weeks.",
+            "recomputed": false,
+            "reason": "Normalized distance 0.003118026892638565 is within threshold 0.03",
+            "normalized_distance": 0.003118026892638565,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.0800001695752144e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Recent weeks.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [5]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.7099973522126675e-05,
+            "provenance_idxs": [
+              5
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 113,
+                  "cached_tokens": 76,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 153,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 113,
+                  "cached_tokens": 112,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.1768940000329167
+            }
+          },
+          "provenance_aware": {
+            "answer": "Recent weeks.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [5]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1452,
+                "cached_tokens": 1427,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.0600040443241596e-05,
+            "provenance_idxs": [
+              5
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 113,
+                  "cached_tokens": 76,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 153,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 113,
+                  "cached_tokens": 112,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.1768940000329167
+            }
+          }
+        }
+      }
+    ]
+  }
+}

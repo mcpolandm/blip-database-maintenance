@@ -1,0 +1,1952 @@
+{
+  "task_001": {
+    "chain_id": "chain096",
+    "task_id": "task_001",
+    "task": "Where is Liu likely to be closely guarded according to Mo? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 949,
+        "cached_tokens": 0,
+        "completion_tokens": 16,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      9
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 130,
+          "cached_tokens": 1,
+          "completion_tokens": 15,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 177,
+          "cached_tokens": 1,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 130,
+          "cached_tokens": 129,
+          "completion_tokens": 15,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 2.453692700015381
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Shenyang hospital",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1013,
+            "cached_tokens": 64,
+            "completion_tokens": 5,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Shenyang hospital",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 64,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.6900012269616127e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Shenyang hospital",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 64,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 9.7999582067132e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Shenyang hospital",
+            "recomputed": true,
+            "reason": "Normalized distance 0.09097008883214006 exceeds threshold 0.03",
+            "normalized_distance": 0.09097008883214006,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 64,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 5.40000619366765e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Shenyang hospital",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 64,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 4.100007936358452e-05,
+            "provenance_idxs": [
+              10,
+              11
+            ],
+            "provenance_usage": {
+              "llm_calls": 9,
+              "usage": [
+                {
+                  "prompt_tokens": 121,
+                  "cached_tokens": 75,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 156,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 64,
+                  "completion_tokens": 5,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 157,
+                  "cached_tokens": 114,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 124,
+                  "cached_tokens": 93,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 162,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 121,
+                  "cached_tokens": 64,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 156,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 64,
+                  "completion_tokens": 5,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 6.217948199948296
+            }
+          },
+          "provenance_aware": {
+            "answer": "Shenyang hospital",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 64,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.299990203231573e-05,
+            "provenance_idxs": [
+              10,
+              11
+            ],
+            "provenance_usage": {
+              "llm_calls": 9,
+              "usage": [
+                {
+                  "prompt_tokens": 121,
+                  "cached_tokens": 75,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 156,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 64,
+                  "completion_tokens": 5,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 157,
+                  "cached_tokens": 114,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 124,
+                  "cached_tokens": 93,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 162,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 121,
+                  "cached_tokens": 64,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 156,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 64,
+                  "completion_tokens": 5,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 6.217948199948296
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Shenyang hospital",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1109,
+            "cached_tokens": 962,
+            "completion_tokens": 5,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Shenyang hospital",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1109,
+                "cached_tokens": 962,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.6700010746717453e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Shenyang hospital",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1109,
+                "cached_tokens": 962,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.0199961252510548e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Shenyang hospital",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0967741935483871 exceeds threshold 0.03",
+            "normalized_distance": 0.0967741935483871,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1109,
+                "cached_tokens": 962,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.6999972760677338e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Shenyang hospital",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 8.899951353669167e-06,
+            "provenance_idxs": [
+              10,
+              11
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Shenyang hospital",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.4599994756281376e-05,
+            "provenance_idxs": [
+              10,
+              11
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "task_003": {
+    "chain_id": "chain096",
+    "task_id": "task_003",
+    "task": "According to Mo Shaoping, where is Liu receiving treatment? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 949,
+        "cached_tokens": 922,
+        "completion_tokens": 16,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      9
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 7,
+      "usage": [
+        {
+          "prompt_tokens": 161,
+          "cached_tokens": 64,
+          "completion_tokens": 15,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 177,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 125,
+          "cached_tokens": 94,
+          "completion_tokens": 4,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 130,
+          "cached_tokens": 64,
+          "completion_tokens": 15,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 177,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 130,
+          "cached_tokens": 129,
+          "completion_tokens": 15,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 3.6488945999881253
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Shenyang",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1013,
+            "cached_tokens": 962,
+            "completion_tokens": 4,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Shenyang",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 962,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.1299969628453255e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Shenyang",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 962,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 6.600050255656242e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Shenyang",
+            "recomputed": true,
+            "reason": "Normalized distance 0.09097008883214006 exceeds threshold 0.03",
+            "normalized_distance": 0.09097008883214006,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 962,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.119992859661579e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Shenyang",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 962,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.379998866468668e-05,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": {
+              "llm_calls": 5,
+              "usage": [
+                {
+                  "prompt_tokens": 164,
+                  "cached_tokens": 64,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 155,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 125,
+                  "cached_tokens": 94,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 155,
+                  "cached_tokens": 154,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 125,
+                  "cached_tokens": 124,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.03520479996223
+            }
+          },
+          "provenance_aware": {
+            "answer": "Shenyang",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1013,
+                "cached_tokens": 962,
+                "completion_tokens": 4,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.2699980288743973e-05,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": {
+              "llm_calls": 5,
+              "usage": [
+                {
+                  "prompt_tokens": 164,
+                  "cached_tokens": 64,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 155,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 125,
+                  "cached_tokens": 94,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 155,
+                  "cached_tokens": 154,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 125,
+                  "cached_tokens": 124,
+                  "completion_tokens": 4,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 2.03520479996223
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Shenyang.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1109,
+            "cached_tokens": 962,
+            "completion_tokens": 5,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Shenyang.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1109,
+                "cached_tokens": 962,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.0200037397444248e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Shenyang.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1109,
+                "cached_tokens": 962,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.100008375942707e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Shenyang.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0967741935483871 exceeds threshold 0.03",
+            "normalized_distance": 0.0967741935483871,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1109,
+                "cached_tokens": 962,
+                "completion_tokens": 5,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.3499905839562416e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Shenyang",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 9.100069291889668e-06,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Shenyang",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.6300007700920105e-05,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_001": {
+    "chain_id": "chain096",
+    "task_id": "bool_001",
+    "task": "Is Liu receiving treatment at a hospital in the northeastern city of Shenyang according to Mo Shaoping? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 955,
+        "cached_tokens": 922,
+        "completion_tokens": 3,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      2
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 131,
+          "cached_tokens": 98,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 151,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 131,
+          "cached_tokens": 130,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 1.4624362000031397
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1019,
+            "cached_tokens": 962,
+            "completion_tokens": 3,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1019,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.550000160932541e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1019,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 8.299946784973145e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.09097008883214006 exceeds threshold 0.03",
+            "normalized_distance": 0.09097008883214006,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1019,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.3000058718025684e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 8.899951353669167e-06,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 0.00012089998926967382,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1115,
+            "cached_tokens": 962,
+            "completion_tokens": 3,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1115,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.2399978004395962e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1115,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 6.8999361246824265e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0967741935483871 exceeds threshold 0.03",
+            "normalized_distance": 0.0967741935483871,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1115,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 3.660004585981369e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 7.899943739175797e-06,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.1200045011937618e-05,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_002": {
+    "chain_id": "chain096",
+    "task_id": "bool_002",
+    "task": "Is Liu receiving treatment at a hospital in the southeastern city of Guangzhou according to Mo Shaoping? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "No.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 954,
+        "cached_tokens": 931,
+        "completion_tokens": 3,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      2
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 130,
+          "cached_tokens": 107,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 151,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 130,
+          "cached_tokens": 129,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 1.4847209000727162
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "No. Liu is receiving treatment at a hospital in the northeastern city of Shenyang.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1018,
+            "cached_tokens": 962,
+            "completion_tokens": 19,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No. Liu is receiving treatment at a hospital in the northeastern city of Shenyang.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1018,
+                "cached_tokens": 962,
+                "completion_tokens": 19,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.2599979527294636e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No. Liu is receiving treatment at a hospital in the northeastern city of Shenyang.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1018,
+                "cached_tokens": 962,
+                "completion_tokens": 19,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 5.00003807246685e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No. Liu is receiving treatment at a hospital in the northeastern city of Shenyang.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.09097008883214006 exceeds threshold 0.03",
+            "normalized_distance": 0.09097008883214006,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1018,
+                "cached_tokens": 962,
+                "completion_tokens": 19,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.9499915651977062e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 6.500049494206905e-06,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No. Liu is receiving treatment at a hospital in the northeastern city of Shenyang.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1018,
+                "cached_tokens": 962,
+                "completion_tokens": 19,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.0200037397444248e-05,
+            "provenance_idxs": null,
+            "provenance_usage": {
+              "llm_calls": null,
+              "usage": [],
+              "skipped": true,
+              "reason": "Full text answer not found for pair chain096_1_2",
+              "wall_time_seconds": 6.904803000041284
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1114,
+            "cached_tokens": 962,
+            "completion_tokens": 3,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1114,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.3600103557109833e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1114,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 7.200054824352264e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0967741935483871 exceeds threshold 0.03",
+            "normalized_distance": 0.0967741935483871,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1114,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.3699947632849216e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 8.400063961744308e-06,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1114,
+                "cached_tokens": 962,
+                "completion_tokens": 3,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.389994915574789e-05,
+            "provenance_idxs": [
+              2
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 130,
+                  "cached_tokens": 94,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 151,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 130,
+                  "cached_tokens": 129,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 1.5314079000381753
+            }
+          }
+        }
+      }
+    ]
+  },
+  "task_002": {
+    "chain_id": "chain096",
+    "task_id": "task_002",
+    "task": "What hospital is Liu likely to be closely guarded according to Mo? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "China Medical University No. 1 Affiliated Hospital",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 950,
+        "cached_tokens": 922,
+        "completion_tokens": 11,
+        "model": "qwen3:4b-instruct"
+      }
+    },
+    "initial_provenance": [
+      9
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 131,
+          "cached_tokens": 64,
+          "completion_tokens": 11,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 169,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:4b-instruct"
+        },
+        {
+          "prompt_tokens": 131,
+          "cached_tokens": 130,
+          "completion_tokens": 11,
+          "model": "qwen3:4b-instruct"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 2.2889990999829024
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1014,
+            "cached_tokens": 962,
+            "completion_tokens": 16,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1014,
+                "cached_tokens": 962,
+                "completion_tokens": 16,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.2299977242946625e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1014,
+                "cached_tokens": 962,
+                "completion_tokens": 16,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 5.100038833916187e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.09097008883214006 exceeds threshold 0.03",
+            "normalized_distance": 0.09097008883214006,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1014,
+                "cached_tokens": 962,
+                "completion_tokens": 16,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.080004196614027e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1014,
+                "cached_tokens": 962,
+                "completion_tokens": 16,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.1599971912801266e-05,
+            "provenance_idxs": [
+              8,
+              11,
+              25
+            ],
+            "provenance_usage": {
+              "llm_calls": 36,
+              "usage": [
+                {
+                  "prompt_tokens": 161,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 136,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 164,
+                  "cached_tokens": 103,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 221,
+                  "cached_tokens": 132,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 287,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 339,
+                  "cached_tokens": 255,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 121,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 287,
+                  "cached_tokens": 255,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 121,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 312,
+                  "cached_tokens": 229,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 309,
+                  "cached_tokens": 199,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 252,
+                  "cached_tokens": 169,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 279,
+                  "cached_tokens": 169,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 213,
+                  "cached_tokens": 130,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 240,
+                  "cached_tokens": 130,
+                  "completion_tokens": 6,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 244,
+                  "cached_tokens": 95,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 249,
+                  "cached_tokens": 66,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 121,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 213,
+                  "cached_tokens": 1,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 161,
+                  "cached_tokens": 129,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 121,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 186,
+                  "cached_tokens": 103,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 174,
+                  "cached_tokens": 64,
+                  "completion_tokens": 6,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 17.13716020004358
+            }
+          },
+          "provenance_aware": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [9]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1014,
+                "cached_tokens": 962,
+                "completion_tokens": 16,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.1199968867003918e-05,
+            "provenance_idxs": [
+              8,
+              11,
+              25
+            ],
+            "provenance_usage": {
+              "llm_calls": 36,
+              "usage": [
+                {
+                  "prompt_tokens": 161,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 136,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 164,
+                  "cached_tokens": 103,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 221,
+                  "cached_tokens": 132,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 287,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 339,
+                  "cached_tokens": 255,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 121,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 287,
+                  "cached_tokens": 255,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 121,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 312,
+                  "cached_tokens": 229,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 309,
+                  "cached_tokens": 199,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 252,
+                  "cached_tokens": 169,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 279,
+                  "cached_tokens": 169,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 213,
+                  "cached_tokens": 130,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 240,
+                  "cached_tokens": 130,
+                  "completion_tokens": 6,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 244,
+                  "cached_tokens": 95,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 249,
+                  "cached_tokens": 66,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 121,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 213,
+                  "cached_tokens": 1,
+                  "completion_tokens": 15,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 161,
+                  "cached_tokens": 129,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 121,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 186,
+                  "cached_tokens": 103,
+                  "completion_tokens": 11,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 174,
+                  "cached_tokens": 64,
+                  "completion_tokens": 6,
+                  "model": "qwen3:4b-instruct"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:4b-instruct"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 17.13716020004358
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 2,
+        "version_new": 3,
+        "true_new_answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1110,
+            "cached_tokens": 962,
+            "completion_tokens": 16,
+            "model": "qwen3:4b-instruct"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1110,
+                "cached_tokens": 962,
+                "completion_tokens": 16,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 1.610000617802143e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1110,
+                "cached_tokens": 962,
+                "completion_tokens": 16,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 7.3999399319291115e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0967741935483871 exceeds threshold 0.03",
+            "normalized_distance": 0.0967741935483871,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1110,
+                "cached_tokens": 962,
+                "completion_tokens": 16,
+                "model": "qwen3:4b-instruct"
+              }
+            },
+            "wall_time_seconds": 2.389994915574789e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 8.300063200294971e-06,
+            "provenance_idxs": [
+              8,
+              11,
+              25
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "China Medical University No. 1 Affiliated Hospital in Shenyang.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.1199968867003918e-05,
+            "provenance_idxs": [
+              8,
+              11,
+              25
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  }
+}

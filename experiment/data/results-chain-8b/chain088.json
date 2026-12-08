@@ -1,0 +1,6148 @@
+{
+  "task_001": {
+    "chain_id": "chain088",
+    "task_id": "task_001",
+    "task": "According to the most recent count, how many people were swept away and died? Answer with the number only.",
+    "task_type": "extraction",
+    "initial_answer": "279",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1259,
+        "cached_tokens": 64,
+        "completion_tokens": 4,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      13
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 121,
+          "cached_tokens": 64,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 165,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 121,
+          "cached_tokens": 120,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.353605300071649
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "290",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1267,
+            "cached_tokens": 64,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "290",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.5300000086426735e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "290",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 8.600065484642982e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "290",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0595382006892744 exceeds threshold 0.03",
+            "normalized_distance": 0.0595382006892744,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.090000245720148e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "290",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [13]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.7200014553964138e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 68,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 165,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 135,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.387144099920988
+            }
+          },
+          "provenance_aware": {
+            "answer": "290",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [13]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.6000005416572094e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 68,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 165,
+                  "cached_tokens": 113,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 135,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.387144099920988
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "293",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1261,
+            "cached_tokens": 64,
+            "completion_tokens": 4,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "293",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1261,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.429991193115711e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "293",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1261,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.610000617802143e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "293",
+            "recomputed": true,
+            "reason": "Normalized distance 0.030367993010002044 exceeds threshold 0.03",
+            "normalized_distance": 0.030367993010002044,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1261,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 5.1699928008019924e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "293",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [13]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1261,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.6700086891651154e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 69,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 165,
+                  "cached_tokens": 114,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 137,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.357222000020556
+            }
+          },
+          "provenance_aware": {
+            "answer": "293",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [13]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1261,
+                "cached_tokens": 64,
+                "completion_tokens": 4,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.780009526759386e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 69,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 165,
+                  "cached_tokens": 114,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 137,
+                  "completion_tokens": 4,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.357222000020556
+            }
+          }
+        }
+      }
+    ]
+  },
+  "task_002": {
+    "chain_id": "chain088",
+    "task_id": "task_002",
+    "task": "What did the mountains represent to the people in the city? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "The mountains represented a potential threat.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1257,
+        "cached_tokens": 1222,
+        "completion_tokens": 8,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7,
+      10,
+      11,
+      22,
+      23,
+      31,
+      32,
+      36,
+      37
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 82,
+      "usage": [
+        {
+          "prompt_tokens": 283,
+          "cached_tokens": 64,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 187,
+          "cached_tokens": 64,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 225,
+          "cached_tokens": 64,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 267,
+          "cached_tokens": 102,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 318,
+          "cached_tokens": 102,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 347,
+          "cached_tokens": 279,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 388,
+          "cached_tokens": 280,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 444,
+          "cached_tokens": 1,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 509,
+          "cached_tokens": 405,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 169,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 486,
+          "cached_tokens": 447,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 467,
+          "cached_tokens": 407,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 485,
+          "cached_tokens": 382,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 169,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 438,
+          "cached_tokens": 378,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 480,
+          "cached_tokens": 378,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 455,
+          "cached_tokens": 347,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 474,
+          "cached_tokens": 336,
+          "completion_tokens": 8,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 169,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 394,
+          "cached_tokens": 287,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 424,
+          "cached_tokens": 286,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 439,
+          "cached_tokens": 251,
+          "completion_tokens": 10,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 171,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 461,
+          "cached_tokens": 238,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 445,
+          "cached_tokens": 209,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 451,
+          "cached_tokens": 186,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 446,
+          "cached_tokens": 158,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 458,
+          "cached_tokens": 142,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 452,
+          "cached_tokens": 120,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 452,
+          "cached_tokens": 1,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 440,
+          "cached_tokens": 108,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 451,
+          "cached_tokens": 120,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 432,
+          "cached_tokens": 372,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 469,
+          "cached_tokens": 367,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 444,
+          "cached_tokens": 336,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 424,
+          "cached_tokens": 286,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 439,
+          "cached_tokens": 251,
+          "completion_tokens": 10,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 171,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 461,
+          "cached_tokens": 238,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 445,
+          "cached_tokens": 209,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 451,
+          "cached_tokens": 186,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 446,
+          "cached_tokens": 158,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 458,
+          "cached_tokens": 142,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 452,
+          "cached_tokens": 120,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 452,
+          "cached_tokens": 451,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 440,
+          "cached_tokens": 439,
+          "completion_tokens": 5,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 165,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 58.27305449999403
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "The mountains represented a potential threat of flooding.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1265,
+            "cached_tokens": 1230,
+            "completion_tokens": 10,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1265,
+                "cached_tokens": 1230,
+                "completion_tokens": 10,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.85999446734786e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1265,
+                "cached_tokens": 1230,
+                "completion_tokens": 10,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.3599987141788006e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0595382006892744 exceeds threshold 0.03",
+            "normalized_distance": 0.0595382006892744,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1265,
+                "cached_tokens": 1230,
+                "completion_tokens": 10,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.67000063508749e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [22]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1265,
+                "cached_tokens": 1230,
+                "completion_tokens": 10,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.6799971237778664e-05,
+            "provenance_idxs": [
+              0,
+              4,
+              26,
+              33,
+              35
+            ],
+            "provenance_usage": {
+              "llm_calls": 198,
+              "usage": [
+                {
+                  "prompt_tokens": 211,
+                  "cached_tokens": 1,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 125,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 187,
+                  "cached_tokens": 148,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 228,
+                  "cached_tokens": 64,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 267,
+                  "cached_tokens": 102,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 323,
+                  "cached_tokens": 120,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 374,
+                  "cached_tokens": 158,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 439,
+                  "cached_tokens": 335,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 468,
+                  "cached_tokens": 337,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 526,
+                  "cached_tokens": 251,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1265,
+                  "cached_tokens": 1264,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 721,
+                  "cached_tokens": 309,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1084,
+                  "cached_tokens": 836,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1259,
+                  "cached_tokens": 836,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1265,
+                  "cached_tokens": 1220,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 170,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1259,
+                  "cached_tokens": 1220,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 170,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1242,
+                  "cached_tokens": 1198,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1194,
+                  "cached_tokens": 1155,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1200,
+                  "cached_tokens": 1155,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 170,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1199,
+                  "cached_tokens": 1113,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 170,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1210,
+                  "cached_tokens": 1081,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1143,
+                  "cached_tokens": 1057,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1186,
+                  "cached_tokens": 1057,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1205,
+                  "cached_tokens": 1052,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1180,
+                  "cached_tokens": 1022,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1164,
+                  "cached_tokens": 1012,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1169,
+                  "cached_tokens": 1011,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1128,
+                  "cached_tokens": 975,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1133,
+                  "cached_tokens": 975,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1146,
+                  "cached_tokens": 952,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1082,
+                  "cached_tokens": 924,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 944,
+                  "cached_tokens": 787,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1058,
+                  "cached_tokens": 787,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 174,
+                  "cached_tokens": 119,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1039,
+                  "cached_tokens": 836,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 119,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1032,
+                  "cached_tokens": 787,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1047,
+                  "cached_tokens": 751,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 974,
+                  "cached_tokens": 729,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 804,
+                  "cached_tokens": 558,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 939,
+                  "cached_tokens": 558,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 922,
+                  "cached_tokens": 592,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 854,
+                  "cached_tokens": 558,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 889,
+                  "cached_tokens": 558,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 175,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 874,
+                  "cached_tokens": 510,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 819,
+                  "cached_tokens": 488,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 852,
+                  "cached_tokens": 488,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 791,
+                  "cached_tokens": 460,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 824,
+                  "cached_tokens": 460,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 759,
+                  "cached_tokens": 428,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 792,
+                  "cached_tokens": 428,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 733,
+                  "cached_tokens": 402,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 766,
+                  "cached_tokens": 402,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 175,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 779,
+                  "cached_tokens": 389,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 724,
+                  "cached_tokens": 360,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 610,
+                  "cached_tokens": 246,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 454,
+                  "cached_tokens": 64,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 594,
+                  "cached_tokens": 1,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 510,
+                  "cached_tokens": 1,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 572,
+                  "cached_tokens": 1,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 488,
+                  "cached_tokens": 1,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 550,
+                  "cached_tokens": 1,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 454,
+                  "cached_tokens": 453,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 516,
+                  "cached_tokens": 1,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 544,
+                  "cached_tokens": 505,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 502,
+                  "cached_tokens": 463,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 171,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 409,
+                  "cached_tokens": 370,
+                  "completion_tokens": 17,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 180,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 478,
+                  "cached_tokens": 370,
+                  "completion_tokens": 17,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 180,
+                  "cached_tokens": 179,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 497,
+                  "cached_tokens": 392,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 481,
+                  "cached_tokens": 371,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 478,
+                  "cached_tokens": 347,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 414,
+                  "cached_tokens": 305,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 435,
+                  "cached_tokens": 304,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 169,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 428,
+                  "cached_tokens": 254,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 443,
+                  "cached_tokens": 219,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 360,
+                  "cached_tokens": 186,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 171,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 238,
+                  "cached_tokens": 1,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 298,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 326,
+                  "cached_tokens": 152,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 317,
+                  "cached_tokens": 98,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 336,
+                  "cached_tokens": 255,
+                  "completion_tokens": 17,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 180,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 355,
+                  "cached_tokens": 250,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 339,
+                  "cached_tokens": 229,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 317,
+                  "cached_tokens": 186,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 169,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 334,
+                  "cached_tokens": 160,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 229,
+                  "cached_tokens": 98,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 272,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 300,
+                  "cached_tokens": 126,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 291,
+                  "cached_tokens": 99,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 310,
+                  "cached_tokens": 229,
+                  "completion_tokens": 6,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 169,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 329,
+                  "cached_tokens": 224,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 284,
+                  "cached_tokens": 203,
+                  "completion_tokens": 6,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 169,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 308,
+                  "cached_tokens": 203,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 286,
+                  "cached_tokens": 160,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 203,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 224,
+                  "cached_tokens": 99,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 252,
+                  "cached_tokens": 126,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 243,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 262,
+                  "cached_tokens": 181,
+                  "completion_tokens": 6,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 169,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 265,
+                  "cached_tokens": 161,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 224,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 252,
+                  "cached_tokens": 251,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 189.0854825999122
+            }
+          },
+          "provenance_aware": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [22]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1265,
+                "cached_tokens": 1230,
+                "completion_tokens": 10,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.5700079277157784e-05,
+            "provenance_idxs": [
+              0,
+              4,
+              26,
+              33,
+              35
+            ],
+            "provenance_usage": {
+              "llm_calls": 198,
+              "usage": [
+                {
+                  "prompt_tokens": 211,
+                  "cached_tokens": 1,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 125,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 187,
+                  "cached_tokens": 148,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 228,
+                  "cached_tokens": 64,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 267,
+                  "cached_tokens": 102,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 323,
+                  "cached_tokens": 120,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 374,
+                  "cached_tokens": 158,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 439,
+                  "cached_tokens": 335,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 468,
+                  "cached_tokens": 337,
+                  "completion_tokens": 5,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 168,
+                  "cached_tokens": 167,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 526,
+                  "cached_tokens": 251,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1265,
+                  "cached_tokens": 1264,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 721,
+                  "cached_tokens": 309,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1084,
+                  "cached_tokens": 836,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1259,
+                  "cached_tokens": 836,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1265,
+                  "cached_tokens": 1220,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 170,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1259,
+                  "cached_tokens": 1220,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 170,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1242,
+                  "cached_tokens": 1198,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1194,
+                  "cached_tokens": 1155,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1200,
+                  "cached_tokens": 1155,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 170,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1199,
+                  "cached_tokens": 1113,
+                  "completion_tokens": 8,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 171,
+                  "cached_tokens": 170,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1210,
+                  "cached_tokens": 1081,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1143,
+                  "cached_tokens": 1057,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1186,
+                  "cached_tokens": 1057,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1205,
+                  "cached_tokens": 1052,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1180,
+                  "cached_tokens": 1022,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1164,
+                  "cached_tokens": 1012,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1169,
+                  "cached_tokens": 1011,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1128,
+                  "cached_tokens": 975,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1133,
+                  "cached_tokens": 975,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1146,
+                  "cached_tokens": 952,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1082,
+                  "cached_tokens": 924,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 944,
+                  "cached_tokens": 787,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 117,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1058,
+                  "cached_tokens": 787,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 174,
+                  "cached_tokens": 119,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1039,
+                  "cached_tokens": 836,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 119,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1032,
+                  "cached_tokens": 787,
+                  "completion_tokens": 14,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 177,
+                  "cached_tokens": 176,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 1047,
+                  "cached_tokens": 751,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 974,
+                  "cached_tokens": 729,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 804,
+                  "cached_tokens": 558,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 939,
+                  "cached_tokens": 558,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 922,
+                  "cached_tokens": 592,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 854,
+                  "cached_tokens": 558,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 889,
+                  "cached_tokens": 558,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 175,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 874,
+                  "cached_tokens": 510,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 819,
+                  "cached_tokens": 488,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 852,
+                  "cached_tokens": 488,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 791,
+                  "cached_tokens": 460,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 824,
+                  "cached_tokens": 460,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 759,
+                  "cached_tokens": 428,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 792,
+                  "cached_tokens": 428,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 733,
+                  "cached_tokens": 402,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 766,
+                  "cached_tokens": 402,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 175,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 779,
+                  "cached_tokens": 389,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 724,
+                  "cached_tokens": 360,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 610,
+                  "cached_tokens": 246,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 454,
+                  "cached_tokens": 64,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 594,
+                  "cached_tokens": 1,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 510,
+                  "cached_tokens": 1,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 572,
+                  "cached_tokens": 1,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 488,
+                  "cached_tokens": 1,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 115,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 550,
+                  "cached_tokens": 1,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 454,
+                  "cached_tokens": 453,
+                  "completion_tokens": 13,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 176,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 516,
+                  "cached_tokens": 1,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 118,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 544,
+                  "cached_tokens": 505,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 502,
+                  "cached_tokens": 463,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 171,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 409,
+                  "cached_tokens": 370,
+                  "completion_tokens": 17,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 180,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 478,
+                  "cached_tokens": 370,
+                  "completion_tokens": 17,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 180,
+                  "cached_tokens": 179,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 497,
+                  "cached_tokens": 392,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 481,
+                  "cached_tokens": 371,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 478,
+                  "cached_tokens": 347,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 414,
+                  "cached_tokens": 305,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 435,
+                  "cached_tokens": 304,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 169,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 428,
+                  "cached_tokens": 254,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 443,
+                  "cached_tokens": 219,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 360,
+                  "cached_tokens": 186,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 171,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 238,
+                  "cached_tokens": 1,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 298,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 326,
+                  "cached_tokens": 152,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 317,
+                  "cached_tokens": 98,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 336,
+                  "cached_tokens": 255,
+                  "completion_tokens": 17,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 180,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 355,
+                  "cached_tokens": 250,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 112,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 339,
+                  "cached_tokens": 229,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 317,
+                  "cached_tokens": 186,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 169,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 334,
+                  "cached_tokens": 160,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 229,
+                  "cached_tokens": 98,
+                  "completion_tokens": 7,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 170,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 272,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 300,
+                  "cached_tokens": 126,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 291,
+                  "cached_tokens": 99,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 310,
+                  "cached_tokens": 229,
+                  "completion_tokens": 6,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 169,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 329,
+                  "cached_tokens": 224,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 284,
+                  "cached_tokens": 203,
+                  "completion_tokens": 6,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 169,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 308,
+                  "cached_tokens": 203,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 286,
+                  "cached_tokens": 160,
+                  "completion_tokens": 9,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 172,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 203,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 224,
+                  "cached_tokens": 99,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 252,
+                  "cached_tokens": 126,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 243,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 262,
+                  "cached_tokens": 181,
+                  "completion_tokens": 6,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 169,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 265,
+                  "cached_tokens": 161,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 224,
+                  "cached_tokens": 98,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 172,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 252,
+                  "cached_tokens": 251,
+                  "completion_tokens": 10,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 173,
+                  "cached_tokens": 116,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 189.0854825999122
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "The mountains represented a potential threat of flooding.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1259,
+            "cached_tokens": 1224,
+            "completion_tokens": 10,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1259,
+                "cached_tokens": 1224,
+                "completion_tokens": 10,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.6999972760677338e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1259,
+                "cached_tokens": 1224,
+                "completion_tokens": 10,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.2899981811642647e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.030367993010002044 exceeds threshold 0.03",
+            "normalized_distance": 0.030367993010002044,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1259,
+                "cached_tokens": 1224,
+                "completion_tokens": 10,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.3199979700148106e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.650000922381878e-05,
+            "provenance_idxs": [
+              0,
+              4,
+              26,
+              33,
+              35
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "The mountains represented a potential threat of flooding.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.359994687139988e-05,
+            "provenance_idxs": [
+              0,
+              4,
+              26,
+              33,
+              35
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "task_003": {
+    "chain_id": "chain088",
+    "task_id": "task_003",
+    "task": "What is Jaime Martinez's occupation? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Jaime Martinez is a construction worker.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1252,
+        "cached_tokens": 360,
+        "completion_tokens": 9,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      30,
+      31
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 9,
+      "usage": [
+        {
+          "prompt_tokens": 152,
+          "cached_tokens": 64,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 165,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 138,
+          "cached_tokens": 64,
+          "completion_tokens": 9,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 169,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 108,
+          "cached_tokens": 74,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 172,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 128,
+          "cached_tokens": 94,
+          "completion_tokens": 4,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 165,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 138,
+          "cached_tokens": 74,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 11.430172300082631
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Jaime Martinez is a construction worker.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1260,
+            "cached_tokens": 64,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1260,
+                "cached_tokens": 64,
+                "completion_tokens": 9,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.3800024539232254e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1260,
+                "cached_tokens": 64,
+                "completion_tokens": 9,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.2100092135369778e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0595382006892744 exceeds threshold 0.03",
+            "normalized_distance": 0.0595382006892744,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1260,
+                "cached_tokens": 64,
+                "completion_tokens": 9,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.0500075556337833e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.3999990187585354e-05,
+            "provenance_idxs": [
+              30,
+              31
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.050003968179226e-05,
+            "provenance_idxs": [
+              30,
+              31
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Jaime Martinez is a construction worker.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1254,
+            "cached_tokens": 1225,
+            "completion_tokens": 9,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1254,
+                "cached_tokens": 1225,
+                "completion_tokens": 9,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.400002606213093e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1254,
+                "cached_tokens": 1225,
+                "completion_tokens": 9,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.209997572004795e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.030367993010002044 exceeds threshold 0.03",
+            "normalized_distance": 0.030367993010002044,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1254,
+                "cached_tokens": 1225,
+                "completion_tokens": 9,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.0599959902465343e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.4599994756281376e-05,
+            "provenance_idxs": [
+              30,
+              31
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Jaime Martinez is a construction worker.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.609992563724518e-05,
+            "provenance_idxs": [
+              30,
+              31
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_001": {
+    "chain_id": "chain088",
+    "task_id": "bool_001",
+    "task": "Were more than 284 people swept away and died according to the most recent count by the relevant authorities? Answer Yes or No.",
+    "task_type": "boolean_reasoning",
+    "initial_answer": "No.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1265,
+        "cached_tokens": 1222,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      13
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 127,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 127,
+          "cached_tokens": 126,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.083918399992399
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1273,
+            "cached_tokens": 1230,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1273,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.2700056433677673e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1273,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.1499971151351929e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0595382006892744 exceeds threshold 0.03",
+            "normalized_distance": 0.0595382006892744,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1273,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.9899954572319984e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [13]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1273,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.9100064896047115e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 142,
+                  "cached_tokens": 68,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 142,
+                  "cached_tokens": 141,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.145976300002076
+            }
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1273,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.15000070258975e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 142,
+                  "cached_tokens": 68,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 142,
+                  "cached_tokens": 141,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.145976300002076
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1267,
+            "cached_tokens": 1224,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.719997428357601e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.5900004655122757e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.030367993010002044 exceeds threshold 0.03",
+            "normalized_distance": 0.030367993010002044,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.769993782043457e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [13]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.95999925583601e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 144,
+                  "cached_tokens": 69,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 144,
+                  "cached_tokens": 143,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.924189200042747
+            }
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [13]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1267,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.23000131174922e-05,
+            "provenance_idxs": [
+              13
+            ],
+            "provenance_usage": {
+              "llm_calls": 3,
+              "usage": [
+                {
+                  "prompt_tokens": 144,
+                  "cached_tokens": 69,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 144,
+                  "cached_tokens": 143,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 3.924189200042747
+            }
+          }
+        }
+      }
+    ]
+  },
+  "bool_002": {
+    "chain_id": "chain088",
+    "task_id": "bool_002",
+    "task": "Did the mountains represent a potential threat to the people in the city? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1256,
+        "cached_tokens": 1222,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      22
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 7,
+      "usage": [
+        {
+          "prompt_tokens": 210,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 186,
+          "cached_tokens": 148,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 136,
+          "cached_tokens": 98,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 136,
+          "cached_tokens": 135,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 6.414558899938129
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1264,
+            "cached_tokens": 1230,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1264,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.2699940018355846e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1264,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.309998333454132e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0595382006892744 exceeds threshold 0.03",
+            "normalized_distance": 0.0595382006892744,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1264,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.77000542357564e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [22]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1264,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.22999369725585e-05,
+            "provenance_idxs": [
+              22
+            ],
+            "provenance_usage": {
+              "llm_calls": 7,
+              "usage": [
+                {
+                  "prompt_tokens": 210,
+                  "cached_tokens": 94,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 186,
+                  "cached_tokens": 148,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 98,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 135,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 5.751546200015582
+            }
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [22]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1264,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.390002530068159e-05,
+            "provenance_idxs": [
+              22
+            ],
+            "provenance_usage": {
+              "llm_calls": 7,
+              "usage": [
+                {
+                  "prompt_tokens": 210,
+                  "cached_tokens": 94,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 186,
+                  "cached_tokens": 148,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 98,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 136,
+                  "cached_tokens": 135,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 5.751546200015582
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1258,
+            "cached_tokens": 1224,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1258,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.370002377778292e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1258,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.7999904230237007e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.030367993010002044 exceeds threshold 0.03",
+            "normalized_distance": 0.030367993010002044,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1258,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 5.610007792711258e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.220005262643099e-05,
+            "provenance_idxs": [
+              22
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.8200017772614956e-05,
+            "provenance_idxs": [
+              22
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_003": {
+    "chain_id": "chain088",
+    "task_id": "bool_003",
+    "task": "Did the mountains represent a source of natural resources to the people in the city? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "No.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1258,
+        "cached_tokens": 1227,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      6,
+      22
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 39,
+      "usage": [
+        {
+          "prompt_tokens": 959,
+          "cached_tokens": 103,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 936,
+          "cached_tokens": 896,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 894,
+          "cached_tokens": 854,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 792,
+          "cached_tokens": 752,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 532,
+          "cached_tokens": 482,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 769,
+          "cached_tokens": 482,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 705,
+          "cached_tokens": 655,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 567,
+          "cached_tokens": 517,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 275,
+          "cached_tokens": 64,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 517,
+          "cached_tokens": 409,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 459,
+          "cached_tokens": 374,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 303,
+          "cached_tokens": 190,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 177,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 126,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 131,
+          "cached_tokens": 91,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 131,
+          "cached_tokens": 130,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 166,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 138,
+          "cached_tokens": 64,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 166,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 131,
+          "cached_tokens": 64,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 166,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 138,
+          "cached_tokens": 64,
+          "completion_tokens": 11,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 167,
+          "cached_tokens": 166,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 166,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 39.84801799990237
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1266,
+            "cached_tokens": 1235,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1266,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.3099943064153194e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1266,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.1199968867003918e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0595382006892744 exceeds threshold 0.03",
+            "normalized_distance": 0.0595382006892744,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1266,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.630004357546568e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Changed sentences overlap with provenance: [22]",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1266,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.9999919459223747e-05,
+            "provenance_idxs": [
+              22,
+              23
+            ],
+            "provenance_usage": {
+              "llm_calls": 27,
+              "usage": [
+                {
+                  "prompt_tokens": 441,
+                  "cached_tokens": 122,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 418,
+                  "cached_tokens": 378,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 376,
+                  "cached_tokens": 336,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 245,
+                  "cached_tokens": 178,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 152,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 217,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 157,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 193,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 152,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 188,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 152,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 152,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 188,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 24.41553220001515
+            }
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1266,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.130008164793253e-05,
+            "provenance_idxs": [
+              22,
+              23
+            ],
+            "provenance_usage": {
+              "llm_calls": 27,
+              "usage": [
+                {
+                  "prompt_tokens": 441,
+                  "cached_tokens": 122,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 418,
+                  "cached_tokens": 378,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 376,
+                  "cached_tokens": 336,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 245,
+                  "cached_tokens": 178,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 152,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 217,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 157,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 193,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 152,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 188,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 152,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 152,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 188,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 24.41553220001515
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1260,
+            "cached_tokens": 1229,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1260,
+                "cached_tokens": 1229,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.6499968953430653e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1260,
+                "cached_tokens": 1229,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.309990279376507e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.030367993010002044 exceeds threshold 0.03",
+            "normalized_distance": 0.030367993010002044,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1260,
+                "cached_tokens": 1229,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 5.749997217208147e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.5099998563528061e-05,
+            "provenance_idxs": [
+              22,
+              23
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1260,
+                "cached_tokens": 1229,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.0100072510540485e-05,
+            "provenance_idxs": [
+              6,
+              22
+            ],
+            "provenance_usage": {
+              "llm_calls": 39,
+              "usage": [
+                {
+                  "prompt_tokens": 954,
+                  "cached_tokens": 199,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 931,
+                  "cached_tokens": 891,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 889,
+                  "cached_tokens": 849,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 787,
+                  "cached_tokens": 747,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 529,
+                  "cached_tokens": 199,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 764,
+                  "cached_tokens": 678,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 700,
+                  "cached_tokens": 479,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 564,
+                  "cached_tokens": 514,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 275,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 514,
+                  "cached_tokens": 406,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 456,
+                  "cached_tokens": 371,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 301,
+                  "cached_tokens": 190,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 175,
+                  "cached_tokens": 1,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 164,
+                  "cached_tokens": 124,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 129,
+                  "cached_tokens": 89,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 111,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 129,
+                  "cached_tokens": 128,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 129,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 138,
+                  "cached_tokens": 64,
+                  "completion_tokens": 11,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 167,
+                  "cached_tokens": 166,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 164,
+                  "cached_tokens": 64,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 39.57993750006426
+            }
+          }
+        }
+      }
+    ]
+  },
+  "bool_004": {
+    "chain_id": "chain088",
+    "task_id": "bool_004",
+    "task": "Is Jaime Martinez's occupation construction worker? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "Yes.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1250,
+        "cached_tokens": 1222,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      31
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 126,
+          "cached_tokens": 64,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 126,
+          "cached_tokens": 125,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 4.049869899987243
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1258,
+            "cached_tokens": 1230,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1258,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.7900019884109497e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1258,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.2299977242946625e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0595382006892744 exceeds threshold 0.03",
+            "normalized_distance": 0.0595382006892744,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1258,
+                "cached_tokens": 1230,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.20999713242054e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.4399993233382702e-05,
+            "provenance_idxs": [
+              31
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 3.4100026823580265e-05,
+            "provenance_idxs": [
+              31
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "Yes.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1252,
+            "cached_tokens": 1224,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1252,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.5300076231360435e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1252,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.2400094419717789e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Yes.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.030367993010002044 exceeds threshold 0.03",
+            "normalized_distance": 0.030367993010002044,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1252,
+                "cached_tokens": 1224,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.100007936358452e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.4999997802078724e-05,
+            "provenance_idxs": [
+              31
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Yes.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 4.42001037299633e-05,
+            "provenance_idxs": [
+              31
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  },
+  "bool_005": {
+    "chain_id": "chain088",
+    "task_id": "bool_005",
+    "task": "Is Jaime Martinez's occupation teacher? Answer Yes or No.",
+    "task_type": "boolean",
+    "initial_answer": "No.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 1249,
+        "cached_tokens": 1227,
+        "completion_tokens": 3,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      31
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 5,
+      "usage": [
+        {
+          "prompt_tokens": 149,
+          "cached_tokens": 94,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 125,
+          "cached_tokens": 94,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 159,
+          "cached_tokens": 158,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 125,
+          "cached_tokens": 124,
+          "completion_tokens": 3,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 5.413200999959372
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 0,
+        "version_new": 1,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1257,
+            "cached_tokens": 1235,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1257,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.5499961338937283e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1257,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.7300015315413475e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.0595382006892744 exceeds threshold 0.03",
+            "normalized_distance": 0.0595382006892744,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1257,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.9400067180395126e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.379998866468668e-05,
+            "provenance_idxs": [
+              31
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1257,
+                "cached_tokens": 1235,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.260001540184021e-05,
+            "provenance_idxs": [
+              31
+            ],
+            "provenance_usage": {
+              "llm_calls": 5,
+              "usage": [
+                {
+                  "prompt_tokens": 149,
+                  "cached_tokens": 94,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 125,
+                  "cached_tokens": 94,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 125,
+                  "cached_tokens": 124,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 4.539577699964866
+            }
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 1,
+        "version_new": 2,
+        "true_new_answer": "No.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 1251,
+            "cached_tokens": 1229,
+            "completion_tokens": 3,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1251,
+                "cached_tokens": 1229,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.6099965907633305e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1251,
+                "cached_tokens": 1229,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.850002445280552e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.030367993010002044 exceeds threshold 0.03",
+            "normalized_distance": 0.030367993010002044,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1251,
+                "cached_tokens": 1229,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 5.149992648512125e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "No.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.4699995517730713e-05,
+            "provenance_idxs": [
+              31
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "No.",
+            "recomputed": true,
+            "reason": "Old answer was negative or not found; document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 1251,
+                "cached_tokens": 1229,
+                "completion_tokens": 3,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.4100026823580265e-05,
+            "provenance_idxs": [
+              31
+            ],
+            "provenance_usage": {
+              "llm_calls": 5,
+              "usage": [
+                {
+                  "prompt_tokens": 149,
+                  "cached_tokens": 94,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 125,
+                  "cached_tokens": 94,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 159,
+                  "cached_tokens": 158,
+                  "completion_tokens": 2,
+                  "model": "qwen3:8b"
+                },
+                {
+                  "prompt_tokens": 125,
+                  "cached_tokens": 124,
+                  "completion_tokens": 3,
+                  "model": "qwen3:8b"
+                }
+              ],
+              "skipped": false,
+              "wall_time_seconds": 5.271224500029348
+            }
+          }
+        }
+      }
+    ]
+  }
+}

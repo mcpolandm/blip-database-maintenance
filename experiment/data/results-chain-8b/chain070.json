@@ -1,0 +1,538 @@
+{
+  "task_s0_001": {
+    "chain_id": "chain070",
+    "task_id": "task_s0_001",
+    "task": "Which governors saw their election oversight powers reduced? Answer in as few words as possible.",
+    "task_type": "extraction",
+    "initial_answer": "Republican governors in the 1970s and 1980s.",
+    "initial_usage": {
+      "llm_calls": 1,
+      "usage": {
+        "prompt_tokens": 803,
+        "cached_tokens": 64,
+        "completion_tokens": 19,
+        "model": "qwen3:8b"
+      }
+    },
+    "initial_provenance": [
+      16
+    ],
+    "initial_provenance_usage": {
+      "llm_calls": 3,
+      "usage": [
+        {
+          "prompt_tokens": 151,
+          "cached_tokens": 64,
+          "completion_tokens": 20,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 192,
+          "cached_tokens": 111,
+          "completion_tokens": 2,
+          "model": "qwen3:8b"
+        },
+        {
+          "prompt_tokens": 151,
+          "cached_tokens": 150,
+          "completion_tokens": 20,
+          "model": "qwen3:8b"
+        }
+      ],
+      "skipped": false,
+      "wall_time_seconds": 6.738652399973944
+    },
+    "transitions": [
+      {
+        "step_idx": 0,
+        "version_old": 12,
+        "version_new": 13,
+        "true_new_answer": "Republican governors in the 1970s and 1980s.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 724,
+            "cached_tokens": 688,
+            "completion_tokens": 19,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.5499961338937283e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.5400000847876072e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.09216504269243832 exceeds threshold 0.03",
+            "normalized_distance": 0.09216504269243832,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.7899939343333244e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.3199984095990658e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.3400061763823032e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 1,
+        "version_old": 13,
+        "version_new": 14,
+        "true_new_answer": "Republican governors in the 1970s and 1980s.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 803,
+            "cached_tokens": 688,
+            "completion_tokens": 19,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 803,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.4600070901215076e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 803,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.0300078429281712e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.08684663807722785 exceeds threshold 0.03",
+            "normalized_distance": 0.08684663807722785,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 803,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.8800062611699104e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.2499978765845299e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.1799933165311813e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 2,
+        "version_old": 14,
+        "version_new": 15,
+        "true_new_answer": "Republican governors in the 1970s and 1980s.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 724,
+            "cached_tokens": 688,
+            "completion_tokens": 19,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.850002445280552e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 7.899943739175797e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.09216504269243832 exceeds threshold 0.03",
+            "normalized_distance": 0.09216504269243832,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.859998494386673e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.009996049106121e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.350006252527237e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 3,
+        "version_old": 15,
+        "version_new": 16,
+        "true_new_answer": "Republican governors in the 1970s and 1980s.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 803,
+            "cached_tokens": 688,
+            "completion_tokens": 19,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 803,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.2000051103532314e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 803,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 9.899958968162537e-06,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.08684663807722785 exceeds threshold 0.03",
+            "normalized_distance": 0.08684663807722785,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 803,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 4.029995761811733e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.2499978765845299e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.9700033590197563e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          }
+        }
+      },
+      {
+        "step_idx": 4,
+        "version_old": 16,
+        "version_new": 17,
+        "true_new_answer": "Republican governors in the 1970s and 1980s.",
+        "new_usage": {
+          "llm_calls": 1,
+          "usage": {
+            "prompt_tokens": 724,
+            "cached_tokens": 688,
+            "completion_tokens": 19,
+            "model": "qwen3:8b"
+          }
+        },
+        "policies": {
+          "recompute": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Always recompute",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 2.9099988751113415e-05,
+            "provenance_usage": null
+          },
+          "text_diff": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Document contains changes",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 1.0499963536858559e-05,
+            "provenance_usage": null
+          },
+          "distance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": true,
+            "reason": "Normalized distance 0.09216504269243832 exceeds threshold 0.03",
+            "normalized_distance": 0.09216504269243832,
+            "usage": {
+              "llm_calls": 1,
+              "usage": {
+                "prompt_tokens": 724,
+                "cached_tokens": 688,
+                "completion_tokens": 19,
+                "model": "qwen3:8b"
+              }
+            },
+            "wall_time_seconds": 3.5800039768218994e-05,
+            "provenance_usage": null
+          },
+          "provenance": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 1.2300093658268452e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          },
+          "provenance_aware": {
+            "answer": "Republican governors in the 1970s and 1980s.",
+            "recomputed": false,
+            "reason": "No changed old sentences overlap with provenance",
+            "normalized_distance": null,
+            "usage": {
+              "llm_calls": 0,
+              "usage": {}
+            },
+            "wall_time_seconds": 2.0299921743571758e-05,
+            "provenance_idxs": [
+              16
+            ],
+            "provenance_usage": null
+          }
+        }
+      }
+    ]
+  }
+}

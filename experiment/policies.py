@@ -2,7 +2,7 @@ import blip_interface
 import time
 import re
 
-DISTANCE_THRESHOLD = 0.1
+DISTANCE_THRESHOLD = 0.03
 
 def get_edit_info(pair):
     """
